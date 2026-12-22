@@ -1,0 +1,13 @@
+{
+ "figi": "TCS00A106YF0",
+ "uid": "b71bd174-c72c-41b0-a66f-5f9073e0d1f5",
+ "ticker": "VKCO",
+ "classCode": "TQBR",
+ "lot": 1,
+ "currency": "rub",
+ "name": "ВК",
+ "exchange": "moex_mrng_evng_e_wknd_dlr",
+ "tradingStatus": "SECURITY_TRADING_STATUS_NORMAL_TRADING",
+ "minPriceIncrement": 0.05,
+ "first1MinCandleDate": ""
+}

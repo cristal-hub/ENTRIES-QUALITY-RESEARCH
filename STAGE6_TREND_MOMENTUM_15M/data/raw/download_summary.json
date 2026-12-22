@@ -1,0 +1,71 @@
+{
+ "instrument": {
+  "figi": "TCS00A106YF0",
+  "uid": "b71bd174-c72c-41b0-a66f-5f9073e0d1f5",
+  "ticker": "VKCO",
+  "classCode": "TQBR",
+  "lot": 1,
+  "currency": "rub",
+  "name": "ВК",
+  "exchange": "moex_mrng_evng_e_wknd_dlr",
+  "tradingStatus": "SECURITY_TRADING_STATUS_NORMAL_TRADING",
+  "minPriceIncrement": 0.05,
+  "first1MinCandleDate": ""
+ },
+ "timeframes": {
+  "15m": {
+   "timeframe": "15m",
+   "interval_api": "CANDLE_INTERVAL_15_MIN",
+   "rows_final": 53760,
+   "raw_candles": 53761,
+   "pages": 105,
+   "chunks": 105,
+   "total_requests_cumulative": 105,
+   "total_chunks_cumulative": 105,
+   "incomplete_dropped": 1,
+   "duplicates_removed": 1,
+   "first_candle_msk": "2024-12-20T07:00:00+03:00",
+   "last_candle_msk": "2026-12-22T21:00:00+03:00",
+   "n_trading_days": 731,
+   "timezone_storage": "Europe/Moscow (ISO 8601, +03:00)",
+   "columns": [
+    "time",
+    "open",
+    "high",
+    "low",
+    "close",
+    "volume",
+    "is_complete"
+   ],
+   "fetched_at_utc": "2026-12-22T18:26:19+00:00",
+   "file": "data/raw/VKCO_15m.csv"
+  },
+  "5m": {
+   "timeframe": "5m",
+   "interval_api": "CANDLE_INTERVAL_5_MIN",
+   "rows_final": 151174,
+   "raw_candles": 151175,
+   "pages": 367,
+   "chunks": 367,
+   "total_requests_cumulative": 367,
+   "total_chunks_cumulative": 367,
+   "incomplete_dropped": 1,
+   "duplicates_removed": 1,
+   "first_candle_msk": "2024-12-20T07:00:00+03:00",
+   "last_candle_msk": "2026-12-22T21:20:00+03:00",
+   "n_trading_days": 731,
+   "timezone_storage": "Europe/Moscow (ISO 8601, +03:00)",
+   "columns": [
+    "time",
+    "open",
+    "high",
+    "low",
+    "close",
+    "volume",
+    "is_complete"
+   ],
+   "fetched_at_utc": "2026-12-22T18:27:54+00:00",
+   "file": "data/raw/VKCO_5m.csv"
+  }
+ }
+}

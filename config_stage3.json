@@ -1,0 +1,189 @@
+{
+  "stage": 3,
+  "title": "Reverse Entry Discovery: поиск повторяемых точек входа VKCO",
+  "symbol": "VKCO",
+  "figi": "TCS00A106YF0",
+  "data_source": {
+    "file": "data/stage3/source_VKCO_5m.csv",
+    "origin": "Stage 2: data/raw/VKCO_5m.csv (VKCO-ENTRY-RESEARCH-STAGE2), T-Invest API sandbox, MarketDataService/GetCandles, CANDLE_INTERVAL_5_MIN",
+    "sha256_expected": "5ed41de0eb5e203c2682adc9a32c61a2c99a5798eb4af5a1af489ce81571de3e",
+    "note": "Файл копируется из Stage 2 без изменений, SHA256 сверяется с meta_5m.json. Повторное скачивание не выполняется."
+  },
+  "session": {
+    "tz": "Europe/Moscow",
+    "weekday_mon_to_fri": true,
+    "open_time_inclusive": "10:00",
+    "last_open_time_inclusive": "22:55",
+    "expected_slots_rule": "слоты открытия, встречающиеся в >= 60% торговых дней выборки; остальные считаются структурными пропусками источника",
+    "min_full_day_share": 0.9,
+    "short_day_rule": "день с числом свечей < 90% ожидаемого или без свечи 22:50..22:55 помечается нестандартным и исключается из основной оценки",
+    "exclude_last_incomplete_day": true
+  },
+  "costs": {
+    "commission_buy": 0.0005,
+    "commission_sell": 0.0005,
+    "slippage_side": 0.0002,
+    "stress_multipliers": [1.5, 2.0],
+    "note": "стоимость стороны = комиссия + проскальзывание = 0.07%; круг ~0.1399% (мультипликативно); стресс x1.5/x2 только проскальзывание"
+  },
+  "horizons_min": [5, 10, 15, 20, 30, 45, 60, 90, 120],
+  "primary_horizon_min": 30,
+  "secondary_horizon_min": 60,
+  "tp_levels": [0.003, 0.005, 0.01],
+  "sl_levels": [0.003, 0.005, 0.01],
+  "tpsl_window_min": 60,
+  "primary_pair": {"tp": 0.005, "sl": 0.005},
+  "atr_pair": {"atr_period": 14, "mult_tp": 1.0, "mult_sl": 1.0},
+  "events": {
+    "green_series_lens": [2, 3, 4, 5],
+    "green_series_tfs": ["5m", "15m", "30m"],
+    "green_series_extra": [
+      "close_above_prev",
+      "ge2_of_3",
+      "ge3_of_4",
+      "net_positive",
+      "volume_elevated"
+    ],
+    "growth_thresholds_pct": [0.001, 0.0015, 0.002, 0.003, 0.005, 0.0075, 0.01],
+    "growth_atr_mults": [0.5, 1.0, 1.5, 2.0, 3.0],
+    "atr_period": 14,
+    "catalog_full_sets": {
+      "note": "полные строки каталога; по остальным порогам — агрегированная статистика в EVENT_GRID_SUMMARY.csv",
+      "green_series": "все",
+      "growth_pct": [0.002, 0.005, 0.01],
+      "growth_atr": [1.0, 2.0, 3.0]
+    },
+    "episode_overlap_policy": "неперекрывающиеся эпизоды: следующий поиск начинается после конца предыдущего",
+    "movement_types_fixed_before_results": {
+      "smooth": "directness >= 0.7 И max_retrace <= 0.3 * |net| И скорость ниже медианы скорости своего (горизонт, порог)",
+      "impulse": "скорость >= p75 скорости своего (горизонт, порог) И directness >= 0.6",
+      "pullback_rise": "max_retrace > 0.35 * |net| И directness >= 0.5",
+      "sharp_breakout": "первая свеча эпизода пробивает максимум предыдущих 20 свечей этого ТФ И скорость >= p75",
+      "gradual_reversal": ">= 4 красных свечей из последних 6 перед началом И directness >= 0.6",
+      "spike_and_fall": "конец эпизода откатывает >= 50% максимума закрытий эпизода",
+      "order": ["sharp_breakout", "gradual_reversal", "spike_and_fall", "impulse", "pullback_rise", "smooth"],
+      "fallback": "other"
+    }
+  },
+  "features": {
+    "ma_types": ["sma", "ema", "wma", "hma"],
+    "ma_periods": [5, 10, 14, 20, 30, 50, 100],
+    "cross_pairs": [[5, 20], [5, 10], [10, 30], [20, 50], [14, 50]],
+    "oscillators": {
+      "rsi": [7, 14],
+      "stoch": {"k": 14, "d": 3, "smooth": 3},
+      "cci_period": 20,
+      "williams_period": 14,
+      "roc_period": 10,
+      "momentum_period": 10,
+      "mfi_period": 14
+    },
+    "trend": {
+      "macd": [12, 26, 9],
+      "adx_periods": [14],
+      "supertrend": [[10, 3.0], [14, 2.0]],
+      "psar": [0.02, 0.2],
+      "aroon_period": 25,
+      "donchian_periods": [20, 40]
+    },
+    "volatility": {
+      "atr_periods": [7, 14, 21],
+      "bollinger": [20, 2.0],
+      "keltner": {"ema": 20, "atr": 14, "mult": 2.0},
+      "realized_vol_bars": [12, 48],
+      "vol_percentile_window": 200
+    },
+    "volume": {
+      "rvol_periods": [20, 50],
+      "rvol_thresholds": [1.2, 1.5, 2.0],
+      "zscore_period": 20,
+      "srvol_days": 20,
+      "obv": true,
+      "vwap_intraday": true
+    },
+    "patterns": {
+      "small_body_atr": 0.3,
+      "large_body_atr": 1.2,
+      "shadow_ratio": 0.6,
+      "body_range_ratio": 0.3,
+      "small_series_len": 3,
+      "large_series_len": 3,
+      "breakout_lookbacks": [1, 10, 20],
+      "false_break_lookback": 20,
+      "hhll_len": 3
+    },
+    "mtf_context": {
+      "tfs": ["15m", "30m"],
+      "ema_period": 20,
+      "rsi_period": 14,
+      "donchian_period": 20,
+      "atr_period": 14,
+      "bb_period": 20
+    }
+  },
+  "splits": {
+    "is": 0.6,
+    "val": 0.2,
+    "oos": 0.2,
+    "embargo_days": 1,
+    "note": "хронологическое деление по торговым дням; purge обеспечивается внутридневными выходами (метка выхода не пересекает границу сплита), плюс embargo 1 торговый день на каждой внутренней границе исключается из оценок гипотез"
+  },
+  "control": {
+    "match_keys": ["tod_bucket", "weekday", "vol_tercile", "prior_dir"],
+    "vol_tercile_basis": "atr14_pct, границы терцилей по IS",
+    "prior_dir_rule": "доходность последних 6 свечей (30 мин): > +0.1% up, < -0.1% down, иначе flat",
+    "sample_mult": 3,
+    "max_sample": 8000,
+    "seed": 42,
+    "note": "события исключаются из собственной контрольной группы (выборка контрольных строк делается из не-сигнальных строк тех же бакетов)"
+  },
+  "hypotheses": {
+    "min_signals": {"n": 60, "days": 20, "months": 4},
+    "bootstrap_iters": 600,
+    "bh_families": ["single_feature", "pattern", "scenario", "mtf", "sequence", "combo"],
+    "status_thresholds": {
+      "uplift_promising": 0.001,
+      "q_promising": 0.1,
+      "uplift_weak": 0.0005,
+      "q_weak": 0.1,
+      "month_pos_share": 0.5,
+      "note": "пороги 0.10%/0.05% масштабированы под горизонт 30 мин (6 пяти-минутных свечей)"
+    },
+    "categories": {
+      "A_confirmed": "n/days/months OK, uplift >= 0.10%, q_global < 0.10, uplift на Validation > 0, mean_net на OOS > 0, month_pos_share >= 0.5",
+      "B_promising": "uplift >= 0.10% и q_global < 0.10 на IS+Val, но Validation или OOS не подтверждают",
+      "C_weak": "uplift > 0 (лучше контроля), но средняя чистая доходность <= 0",
+      "D_no_edge": "uplift <= 0 или не выдерживает проверку",
+      "E_insufficient": "n < 60 или дней < 20 или месяцев < 4"
+    },
+    "max_combos_total": 250
+  },
+  "sequences": {
+    "lens": [3, 4, 5, 6, 10],
+    "min_support_isval": 30,
+    "max_reported_per_len": 15,
+    "encoding": "dir(green/red/doji |body|<0.1 ATR) x size(body/ATR: <0.3 S, 0.3-1.2 M, >1.2 L) x rvol20(<0.7 L, 0.7-1.5 N, >1.5 H) = 27 символов",
+    "growth_label": "fwd_ret_30 >= +0.2%",
+    "fall_label": "fwd_ret_30 <= -0.2%",
+    "sideways_label": "остальное"
+  },
+  "ml": {
+    "label_cls": "gross_fwd_ret_30 >= 0.0064 (цель +0.5% плюс издержки ~0.14%)",
+    "label_reg": "net_fwd_ret_30",
+    "models": {
+      "logreg": {"C": 1.0, "max_iter": 500},
+      "tree": {"max_depth": 4, "min_samples_leaf": 200},
+      "rf": {"n_estimators": 200, "max_depth": 6, "min_samples_leaf": 100, "n_jobs": 2},
+      "hgb": {"max_iter": 200, "max_depth": 3, "learning_rate": 0.06, "min_samples_leaf": 200, "early_stopping": true, "validation_fraction": 0.15}
+    },
+    "note": "все преобразования (impute, scaler) обучаются только на IS; Validation для выбора модели; OOS один раз"
+  },
+  "robustness": {
+    "top_n_deep": 10,
+    "cost_multipliers": [1.0, 1.5, 2.0],
+    "drop_top_trades": [5, 10],
+    "drop_top_pct": 0.01,
+    "neighbor_params_note": "для параметрических кандидатов проверяются соседние значения порогов (±) из таблицы кандидата"
+  },
+  "seed": 42
+}

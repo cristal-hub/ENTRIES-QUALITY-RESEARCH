@@ -1,0 +1,14 @@
+{
+ "rows": 150618,
+ "duplicates_removed": 0,
+ "first": "2024-12-22 02:00:00+03:00",
+ "last": "2026-12-22 13:10:00+03:00",
+ "trading_days": 729,
+ "file": "/home/z/my-project/entries-quality-research/data/raw/VKCO_5m.csv",
+ "sha256": "ee5d49eae27174069d0bfe1c33a7858d65669066fc882f44098c63647e142069",
+ "from": "2024-12-22",
+ "till": "2026-12-22",
+ "interval": "CANDLE_INTERVAL_5_MIN",
+ "figi": "TCS00A106YF0",
+ "api": "T-Invest API sandbox (MarketDataService/GetCandles), только рыночные данные"
+}

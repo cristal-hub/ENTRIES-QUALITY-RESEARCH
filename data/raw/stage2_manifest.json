@@ -1,0 +1,740 @@
+{
+ "blocks": {
+  "2024-12-22__2024-12-28": {
+   "status": "complete",
+   "file": "/home/z/my-project/entries-quality-research/data/raw/stage2_blocks/VKCO_5m_2024-12-22_2024-12-28.csv",
+   "rows": 1429,
+   "first": "2024-12-22 02:00:00+0300",
+   "last": "2024-12-28 23:45:00+0300"
+  },
+  "2024-12-29__2025-01-04": {
+   "status": "complete",
+   "file": "/home/z/my-project/entries-quality-research/data/raw/stage2_blocks/VKCO_5m_2024-12-29_2025-01-04.csv",
+   "rows": 1355,
+   "first": "2024-12-29 02:00:00+0300",
+   "last": "2025-01-04 23:45:00+0300"
+  },
+  "2025-01-05__2025-01-11": {
+   "status": "complete",
+   "file": "/home/z/my-project/entries-quality-research/data/raw/stage2_blocks/VKCO_5m_2025-01-05_2025-01-11.csv",
+   "rows": 1513,
+   "first": "2025-01-05 02:00:00+0300",
+   "last": "2025-01-11 23:45:00+0300"
+  },
+  "2025-01-12__2025-01-18": {
+   "status": "complete",
+   "file": "/home/z/my-project/entries-quality-research/data/raw/stage2_blocks/VKCO_5m_2025-01-12_2025-01-18.csv",
+   "rows": 1481,
+   "first": "2025-01-12 02:00:00+0300",
+   "last": "2025-01-18 23:45:00+0300"
+  },
+  "2025-01-19__2025-01-25": {
+   "status": "complete",
+   "file": "/home/z/my-project/entries-quality-research/data/raw/stage2_blocks/VKCO_5m_2025-01-19_2025-01-25.csv",
+   "rows": 1485,
+   "first": "2025-01-19 02:00:00+0300",
+   "last": "2025-01-25 23:45:00+0300"
+  },
+  "2025-01-26__2025-02-01": {
+   "status": "complete",
+   "file": "/home/z/my-project/entries-quality-research/data/raw/stage2_blocks/VKCO_5m_2025-01-26_2025-02-01.csv",
+   "rows": 1489,
+   "first": "2025-01-26 02:00:00+0300",
+   "last": "2025-02-01 23:45:00+0300"
+  },
+  "2025-02-02__2025-02-08": {
+   "status": "complete",
+   "file": "/home/z/my-project/entries-quality-research/data/raw/stage2_blocks/VKCO_5m_2025-02-02_2025-02-08.csv",
+   "rows": 1497,
+   "first": "2025-02-02 02:00:00+0300",
+   "last": "2025-02-08 23:45:00+0300"
+  },
+  "2025-02-09__2025-02-15": {
+   "status": "complete",
+   "file": "/home/z/my-project/entries-quality-research/data/raw/stage2_blocks/VKCO_5m_2025-02-09_2025-02-15.csv",
+   "rows": 1459,
+   "first": "2025-02-09 02:00:00+0300",
+   "last": "2025-02-15 23:45:00+0300"
+  },
+  "2025-02-16__2025-02-22": {
+   "status": "complete",
+   "file": "/home/z/my-project/entries-quality-research/data/raw/stage2_blocks/VKCO_5m_2025-02-16_2025-02-22.csv",
+   "rows": 1502,
+   "first": "2025-02-16 02:00:00+0300",
+   "last": "2025-02-22 23:45:00+0300"
+  },
+  "2025-02-23__2025-03-01": {
+   "status": "complete",
+   "file": "/home/z/my-project/entries-quality-research/data/raw/stage2_blocks/VKCO_5m_2025-02-23_2025-03-01.csv",
+   "rows": 1482,
+   "first": "2025-02-23 02:00:00+0300",
+   "last": "2025-03-01 23:45:00+0300"
+  },
+  "2025-03-02__2025-03-08": {
+   "status": "complete",
+   "file": "/home/z/my-project/entries-quality-research/data/raw/stage2_blocks/VKCO_5m_2025-03-02_2025-03-08.csv",
+   "rows": 1467,
+   "first": "2025-03-02 02:00:00+0300",
+   "last": "2025-03-08 23:45:00+0300"
+  },
+  "2025-03-09__2025-03-15": {
+   "status": "complete",
+   "file": "/home/z/my-project/entries-quality-research/data/raw/stage2_blocks/VKCO_5m_2025-03-09_2025-03-15.csv",
+   "rows": 1458,
+   "first": "2025-03-09 02:00:00+0300",
+   "last": "2025-03-15 23:45:00+0300"
+  },
+  "2025-03-16__2025-03-22": {
+   "status": "complete",
+   "file": "/home/z/my-project/entries-quality-research/data/raw/stage2_blocks/VKCO_5m_2025-03-16_2025-03-22.csv",
+   "rows": 1479,
+   "first": "2025-03-16 02:00:00+0300",
+   "last": "2025-03-22 23:45:00+0300"
+  },
+  "2025-03-23__2025-03-29": {
+   "status": "complete",
+   "file": "/home/z/my-project/entries-quality-research/data/raw/stage2_blocks/VKCO_5m_2025-03-23_2025-03-29.csv",
+   "rows": 1495,
+   "first": "2025-03-23 02:00:00+0300",
+   "last": "2025-03-29 23:45:00+0300"
+  },
+  "2025-03-30__2025-04-05": {
+   "status": "complete",
+   "file": "/home/z/my-project/entries-quality-research/data/raw/stage2_blocks/VKCO_5m_2025-03-30_2025-04-05.csv",
+   "rows": 1490,
+   "first": "2025-03-30 02:00:00+0300",
+   "last": "2025-04-05 23:45:00+0300"
+  },
+  "2025-04-06__2025-04-12": {
+   "status": "complete",
+   "file": "/home/z/my-project/entries-quality-research/data/raw/stage2_blocks/VKCO_5m_2025-04-06_2025-04-12.csv",
+   "rows": 1484,
+   "first": "2025-04-06 02:00:00+0300",
+   "last": "2025-04-12 23:45:00+0300"
+  },
+  "2025-04-13__2025-04-19": {
+   "status": "complete",
+   "file": "/home/z/my-project/entries-quality-research/data/raw/stage2_blocks/VKCO_5m_2025-04-13_2025-04-19.csv",
+   "rows": 1471,
+   "first": "2025-04-13 02:00:00+0300",
+   "last": "2025-04-19 23:45:00+0300"
+  },
+  "2025-04-20__2025-04-26": {
+   "status": "complete",
+   "file": "/home/z/my-project/entries-quality-research/data/raw/stage2_blocks/VKCO_5m_2025-04-20_2025-04-26.csv",
+   "rows": 1481,
+   "first": "2025-04-20 02:00:00+0300",
+   "last": "2025-04-26 23:45:00+0300"
+  },
+  "2025-04-27__2025-05-03": {
+   "status": "complete",
+   "file": "/home/z/my-project/entries-quality-research/data/raw/stage2_blocks/VKCO_5m_2025-04-27_2025-05-03.csv",
+   "rows": 1516,
+   "first": "2025-04-27 02:00:00+0300",
+   "last": "2025-05-03 23:45:00+0300"
+  },
+  "2025-05-04__2025-05-10": {
+   "status": "complete",
+   "file": "/home/z/my-project/entries-quality-research/data/raw/stage2_blocks/VKCO_5m_2025-05-04_2025-05-10.csv",
+   "rows": 1457,
+   "first": "2025-05-04 02:05:00+0300",
+   "last": "2025-05-10 23:45:00+0300"
+  },
+  "2025-05-11__2025-05-17": {
+   "status": "complete",
+   "file": "/home/z/my-project/entries-quality-research/data/raw/stage2_blocks/VKCO_5m_2025-05-11_2025-05-17.csv",
+   "rows": 1480,
+   "first": "2025-05-11 02:00:00+0300",
+   "last": "2025-05-17 23:45:00+0300"
+  },
+  "2025-05-18__2025-05-24": {
+   "status": "complete",
+   "file": "/home/z/my-project/entries-quality-research/data/raw/stage2_blocks/VKCO_5m_2025-05-18_2025-05-24.csv",
+   "rows": 1452,
+   "first": "2025-05-18 02:00:00+0300",
+   "last": "2025-05-24 23:45:00+0300"
+  },
+  "2025-05-25__2025-05-31": {
+   "status": "complete",
+   "file": "/home/z/my-project/entries-quality-research/data/raw/stage2_blocks/VKCO_5m_2025-05-25_2025-05-31.csv",
+   "rows": 1425,
+   "first": "2025-05-25 02:10:00+0300",
+   "last": "2025-05-31 23:45:00+0300"
+  },
+  "2025-06-01__2025-06-07": {
+   "status": "complete",
+   "file": "/home/z/my-project/entries-quality-research/data/raw/stage2_blocks/VKCO_5m_2025-06-01_2025-06-07.csv",
+   "rows": 1455,
+   "first": "2025-06-01 02:00:00+0300",
+   "last": "2025-06-07 23:45:00+0300"
+  },
+  "2025-06-08__2025-06-14": {
+   "status": "complete",
+   "file": "/home/z/my-project/entries-quality-research/data/raw/stage2_blocks/VKCO_5m_2025-06-08_2025-06-14.csv",
+   "rows": 1480,
+   "first": "2025-06-08 02:00:00+0300",
+   "last": "2025-06-14 23:45:00+0300"
+  },
+  "2025-06-15__2025-06-21": {
+   "status": "complete",
+   "file": "/home/z/my-project/entries-quality-research/data/raw/stage2_blocks/VKCO_5m_2025-06-15_2025-06-21.csv",
+   "rows": 1461,
+   "first": "2025-06-15 02:00:00+0300",
+   "last": "2025-06-21 23:45:00+0300"
+  },
+  "2025-06-22__2025-06-28": {
+   "status": "complete",
+   "file": "/home/z/my-project/entries-quality-research/data/raw/stage2_blocks/VKCO_5m_2025-06-22_2025-06-28.csv",
+   "rows": 1467,
+   "first": "2025-06-22 02:00:00+0300",
+   "last": "2025-06-28 23:45:00+0300"
+  },
+  "2025-06-29__2025-07-05": {
+   "status": "complete",
+   "file": "/home/z/my-project/entries-quality-research/data/raw/stage2_blocks/VKCO_5m_2025-06-29_2025-07-05.csv",
+   "rows": 1447,
+   "first": "2025-06-29 02:00:00+0300",
+   "last": "2025-07-05 23:45:00+0300"
+  },
+  "2025-07-06__2025-07-12": {
+   "status": "complete",
+   "file": "/home/z/my-project/entries-quality-research/data/raw/stage2_blocks/VKCO_5m_2025-07-06_2025-07-12.csv",
+   "rows": 1470,
+   "first": "2025-07-06 02:00:00+0300",
+   "last": "2025-07-12 23:45:00+0300"
+  },
+  "2025-07-13__2025-07-19": {
+   "status": "complete",
+   "file": "/home/z/my-project/entries-quality-research/data/raw/stage2_blocks/VKCO_5m_2025-07-13_2025-07-19.csv",
+   "rows": 1479,
+   "first": "2025-07-13 02:00:00+0300",
+   "last": "2025-07-19 23:45:00+0300"
+  },
+  "2025-07-20__2025-07-26": {
+   "status": "complete",
+   "file": "/home/z/my-project/entries-quality-research/data/raw/stage2_blocks/VKCO_5m_2025-07-20_2025-07-26.csv",
+   "rows": 1471,
+   "first": "2025-07-20 02:00:00+0300",
+   "last": "2025-07-26 23:45:00+0300"
+  },
+  "2025-07-27__2025-08-02": {
+   "status": "complete",
+   "file": "/home/z/my-project/entries-quality-research/data/raw/stage2_blocks/VKCO_5m_2025-07-27_2025-08-02.csv",
+   "rows": 1452,
+   "first": "2025-07-27 02:05:00+0300",
+   "last": "2025-08-02 23:45:00+0300"
+  },
+  "2025-08-03__2025-08-09": {
+   "status": "complete",
+   "file": "/home/z/my-project/entries-quality-research/data/raw/stage2_blocks/VKCO_5m_2025-08-03_2025-08-09.csv",
+   "rows": 1465,
+   "first": "2025-08-03 02:05:00+0300",
+   "last": "2025-08-09 23:45:00+0300"
+  },
+  "2025-08-10__2025-08-16": {
+   "status": "complete",
+   "file": "/home/z/my-project/entries-quality-research/data/raw/stage2_blocks/VKCO_5m_2025-08-10_2025-08-16.csv",
+   "rows": 1481,
+   "first": "2025-08-10 02:05:00+0300",
+   "last": "2025-08-16 23:45:00+0300"
+  },
+  "2025-08-17__2025-08-23": {
+   "status": "complete",
+   "file": "/home/z/my-project/entries-quality-research/data/raw/stage2_blocks/VKCO_5m_2025-08-17_2025-08-23.csv",
+   "rows": 1456,
+   "first": "2025-08-17 02:00:00+0300",
+   "last": "2025-08-23 23:45:00+0300"
+  },
+  "2025-08-24__2025-08-30": {
+   "status": "complete",
+   "file": "/home/z/my-project/entries-quality-research/data/raw/stage2_blocks/VKCO_5m_2025-08-24_2025-08-30.csv",
+   "rows": 1425,
+   "first": "2025-08-24 02:00:00+0300",
+   "last": "2025-08-30 23:45:00+0300"
+  },
+  "2025-08-31__2025-09-06": {
+   "status": "complete",
+   "file": "/home/z/my-project/entries-quality-research/data/raw/stage2_blocks/VKCO_5m_2025-08-31_2025-09-06.csv",
+   "rows": 1428,
+   "first": "2025-08-31 02:00:00+0300",
+   "last": "2025-09-06 23:45:00+0300"
+  },
+  "2025-09-07__2025-09-13": {
+   "status": "complete",
+   "file": "/home/z/my-project/entries-quality-research/data/raw/stage2_blocks/VKCO_5m_2025-09-07_2025-09-13.csv",
+   "rows": 1420,
+   "first": "2025-09-07 02:00:00+0300",
+   "last": "2025-09-13 23:45:00+0300"
+  },
+  "2025-09-14__2025-09-20": {
+   "status": "complete",
+   "file": "/home/z/my-project/entries-quality-research/data/raw/stage2_blocks/VKCO_5m_2025-09-14_2025-09-20.csv",
+   "rows": 1431,
+   "first": "2025-09-14 02:00:00+0300",
+   "last": "2025-09-20 23:45:00+0300"
+  },
+  "2025-09-21__2025-09-27": {
+   "status": "complete",
+   "file": "/home/z/my-project/entries-quality-research/data/raw/stage2_blocks/VKCO_5m_2025-09-21_2025-09-27.csv",
+   "rows": 1399,
+   "first": "2025-09-21 02:00:00+0300",
+   "last": "2025-09-27 23:45:00+0300"
+  },
+  "2025-09-28__2025-10-04": {
+   "status": "complete",
+   "file": "/home/z/my-project/entries-quality-research/data/raw/stage2_blocks/VKCO_5m_2025-09-28_2025-10-04.csv",
+   "rows": 1432,
+   "first": "2025-09-28 02:00:00+0300",
+   "last": "2025-10-04 23:45:00+0300"
+  },
+  "2025-10-05__2025-10-11": {
+   "status": "complete",
+   "file": "/home/z/my-project/entries-quality-research/data/raw/stage2_blocks/VKCO_5m_2025-10-05_2025-10-11.csv",
+   "rows": 1458,
+   "first": "2025-10-05 02:00:00+0300",
+   "last": "2025-10-11 23:45:00+0300"
+  },
+  "2025-10-12__2025-10-18": {
+   "status": "complete",
+   "file": "/home/z/my-project/entries-quality-research/data/raw/stage2_blocks/VKCO_5m_2025-10-12_2025-10-18.csv",
+   "rows": 1445,
+   "first": "2025-10-12 02:00:00+0300",
+   "last": "2025-10-18 23:45:00+0300"
+  },
+  "2025-10-19__2025-10-25": {
+   "status": "complete",
+   "file": "/home/z/my-project/entries-quality-research/data/raw/stage2_blocks/VKCO_5m_2025-10-19_2025-10-25.csv",
+   "rows": 1417,
+   "first": "2025-10-19 02:05:00+0300",
+   "last": "2025-10-25 23:40:00+0300"
+  },
+  "2025-10-26__2025-11-01": {
+   "status": "complete",
+   "file": "/home/z/my-project/entries-quality-research/data/raw/stage2_blocks/VKCO_5m_2025-10-26_2025-11-01.csv",
+   "rows": 1396,
+   "first": "2025-10-26 02:00:00+0300",
+   "last": "2025-11-01 23:45:00+0300"
+  },
+  "2025-11-02__2025-11-08": {
+   "status": "complete",
+   "file": "/home/z/my-project/entries-quality-research/data/raw/stage2_blocks/VKCO_5m_2025-11-02_2025-11-08.csv",
+   "rows": 1441,
+   "first": "2025-11-02 02:00:00+0300",
+   "last": "2025-11-08 23:45:00+0300"
+  },
+  "2025-11-09__2025-11-15": {
+   "status": "complete",
+   "file": "/home/z/my-project/entries-quality-research/data/raw/stage2_blocks/VKCO_5m_2025-11-09_2025-11-15.csv",
+   "rows": 1413,
+   "first": "2025-11-09 02:00:00+0300",
+   "last": "2025-11-15 23:45:00+0300"
+  },
+  "2025-11-16__2025-11-22": {
+   "status": "complete",
+   "file": "/home/z/my-project/entries-quality-research/data/raw/stage2_blocks/VKCO_5m_2025-11-16_2025-11-22.csv",
+   "rows": 1402,
+   "first": "2025-11-16 02:00:00+0300",
+   "last": "2025-11-22 23:40:00+0300"
+  },
+  "2025-11-23__2025-11-29": {
+   "status": "complete",
+   "file": "/home/z/my-project/entries-quality-research/data/raw/stage2_blocks/VKCO_5m_2025-11-23_2025-11-29.csv",
+   "rows": 1415,
+   "first": "2025-11-23 02:05:00+0300",
+   "last": "2025-11-29 23:45:00+0300"
+  },
+  "2025-11-30__2025-12-06": {
+   "status": "complete",
+   "file": "/home/z/my-project/entries-quality-research/data/raw/stage2_blocks/VKCO_5m_2025-11-30_2025-12-06.csv",
+   "rows": 1451,
+   "first": "2025-11-30 02:00:00+0300",
+   "last": "2025-12-06 23:45:00+0300"
+  },
+  "2025-12-07__2025-12-13": {
+   "status": "complete",
+   "file": "/home/z/my-project/entries-quality-research/data/raw/stage2_blocks/VKCO_5m_2025-12-07_2025-12-13.csv",
+   "rows": 1455,
+   "first": "2025-12-07 02:00:00+0300",
+   "last": "2025-12-13 23:45:00+0300"
+  },
+  "2025-12-14__2025-12-20": {
+   "status": "complete",
+   "file": "/home/z/my-project/entries-quality-research/data/raw/stage2_blocks/VKCO_5m_2025-12-14_2025-12-20.csv",
+   "rows": 1436,
+   "first": "2025-12-14 02:00:00+0300",
+   "last": "2025-12-20 23:45:00+0300"
+  },
+  "2025-12-21__2025-12-27": {
+   "status": "complete",
+   "file": "/home/z/my-project/entries-quality-research/data/raw/stage2_blocks/VKCO_5m_2025-12-21_2025-12-27.csv",
+   "rows": 1449,
+   "first": "2025-12-21 02:00:00+0300",
+   "last": "2025-12-27 23:45:00+0300"
+  },
+  "2025-12-28__2026-01-03": {
+   "status": "complete",
+   "file": "/home/z/my-project/entries-quality-research/data/raw/stage2_blocks/VKCO_5m_2025-12-28_2026-01-03.csv",
+   "rows": 1238,
+   "first": "2025-12-28 02:05:00+0300",
+   "last": "2026-01-03 23:45:00+0300"
+  },
+  "2026-01-04__2026-01-10": {
+   "status": "complete",
+   "file": "/home/z/my-project/entries-quality-research/data/raw/stage2_blocks/VKCO_5m_2026-01-04_2026-01-10.csv",
+   "rows": 1395,
+   "first": "2026-01-04 02:00:00+0300",
+   "last": "2026-01-10 23:35:00+0300"
+  },
+  "2026-01-11__2026-01-17": {
+   "status": "complete",
+   "file": "/home/z/my-project/entries-quality-research/data/raw/stage2_blocks/VKCO_5m_2026-01-11_2026-01-17.csv",
+   "rows": 1389,
+   "first": "2026-01-11 02:00:00+0300",
+   "last": "2026-01-17 23:45:00+0300"
+  },
+  "2026-01-18__2026-01-24": {
+   "status": "complete",
+   "file": "/home/z/my-project/entries-quality-research/data/raw/stage2_blocks/VKCO_5m_2026-01-18_2026-01-24.csv",
+   "rows": 1423,
+   "first": "2026-01-18 02:10:00+0300",
+   "last": "2026-01-24 23:45:00+0300"
+  },
+  "2026-01-25__2026-01-31": {
+   "status": "complete",
+   "file": "/home/z/my-project/entries-quality-research/data/raw/stage2_blocks/VKCO_5m_2026-01-25_2026-01-31.csv",
+   "rows": 1421,
+   "first": "2026-01-25 02:05:00+0300",
+   "last": "2026-01-31 23:45:00+0300"
+  },
+  "2026-02-01__2026-02-07": {
+   "status": "complete",
+   "file": "/home/z/my-project/entries-quality-research/data/raw/stage2_blocks/VKCO_5m_2026-02-01_2026-02-07.csv",
+   "rows": 1394,
+   "first": "2026-02-01 02:00:00+0300",
+   "last": "2026-02-07 23:45:00+0300"
+  },
+  "2026-02-08__2026-02-14": {
+   "status": "complete",
+   "file": "/home/z/my-project/entries-quality-research/data/raw/stage2_blocks/VKCO_5m_2026-02-08_2026-02-14.csv",
+   "rows": 1431,
+   "first": "2026-02-08 02:05:00+0300",
+   "last": "2026-02-14 23:45:00+0300"
+  },
+  "2026-02-15__2026-02-21": {
+   "status": "complete",
+   "file": "/home/z/my-project/entries-quality-research/data/raw/stage2_blocks/VKCO_5m_2026-02-15_2026-02-21.csv",
+   "rows": 1408,
+   "first": "2026-02-15 02:00:00+0300",
+   "last": "2026-02-21 23:45:00+0300"
+  },
+  "2026-02-22__2026-02-28": {
+   "status": "complete",
+   "file": "/home/z/my-project/entries-quality-research/data/raw/stage2_blocks/VKCO_5m_2026-02-22_2026-02-28.csv",
+   "rows": 1404,
+   "first": "2026-02-22 02:00:00+0300",
+   "last": "2026-02-28 23:45:00+0300"
+  },
+  "2026-03-01__2026-03-07": {
+   "status": "complete",
+   "file": "/home/z/my-project/entries-quality-research/data/raw/stage2_blocks/VKCO_5m_2026-03-01_2026-03-07.csv",
+   "rows": 1445,
+   "first": "2026-03-01 02:00:00+0300",
+   "last": "2026-03-07 23:45:00+0300"
+  },
+  "2026-03-08__2026-03-14": {
+   "status": "complete",
+   "file": "/home/z/my-project/entries-quality-research/data/raw/stage2_blocks/VKCO_5m_2026-03-08_2026-03-14.csv",
+   "rows": 1414,
+   "first": "2026-03-08 02:10:00+0300",
+   "last": "2026-03-14 23:45:00+0300"
+  },
+  "2026-03-15__2026-03-21": {
+   "status": "complete",
+   "file": "/home/z/my-project/entries-quality-research/data/raw/stage2_blocks/VKCO_5m_2026-03-15_2026-03-21.csv",
+   "rows": 1438,
+   "first": "2026-03-15 02:00:00+0300",
+   "last": "2026-03-21 23:45:00+0300"
+  },
+  "2026-03-22__2026-03-28": {
+   "status": "complete",
+   "file": "/home/z/my-project/entries-quality-research/data/raw/stage2_blocks/VKCO_5m_2026-03-22_2026-03-28.csv",
+   "rows": 1450,
+   "first": "2026-03-22 02:00:00+0300",
+   "last": "2026-03-28 23:45:00+0300"
+  },
+  "2026-03-29__2026-04-04": {
+   "status": "complete",
+   "file": "/home/z/my-project/entries-quality-research/data/raw/stage2_blocks/VKCO_5m_2026-03-29_2026-04-04.csv",
+   "rows": 1445,
+   "first": "2026-03-29 02:30:00+0300",
+   "last": "2026-04-04 23:45:00+0300"
+  },
+  "2026-04-05__2026-04-11": {
+   "status": "complete",
+   "file": "/home/z/my-project/entries-quality-research/data/raw/stage2_blocks/VKCO_5m_2026-04-05_2026-04-11.csv",
+   "rows": 1427,
+   "first": "2026-04-05 02:00:00+0300",
+   "last": "2026-04-11 23:35:00+0300"
+  },
+  "2026-04-12__2026-04-18": {
+   "status": "complete",
+   "file": "/home/z/my-project/entries-quality-research/data/raw/stage2_blocks/VKCO_5m_2026-04-12_2026-04-18.csv",
+   "rows": 1433,
+   "first": "2026-04-12 02:00:00+0300",
+   "last": "2026-04-18 23:45:00+0300"
+  },
+  "2026-04-19__2026-04-25": {
+   "status": "complete",
+   "file": "/home/z/my-project/entries-quality-research/data/raw/stage2_blocks/VKCO_5m_2026-04-19_2026-04-25.csv",
+   "rows": 1428,
+   "first": "2026-04-19 02:05:00+0300",
+   "last": "2026-04-25 23:45:00+0300"
+  },
+  "2026-04-26__2026-05-02": {
+   "status": "complete",
+   "file": "/home/z/my-project/entries-quality-research/data/raw/stage2_blocks/VKCO_5m_2026-04-26_2026-05-02.csv",
+   "rows": 1418,
+   "first": "2026-04-26 04:15:00+0300",
+   "last": "2026-05-02 23:45:00+0300"
+  },
+  "2026-05-03__2026-05-09": {
+   "status": "complete",
+   "file": "/home/z/my-project/entries-quality-research/data/raw/stage2_blocks/VKCO_5m_2026-05-03_2026-05-09.csv",
+   "rows": 1401,
+   "first": "2026-05-03 02:05:00+0300",
+   "last": "2026-05-09 23:45:00+0300"
+  },
+  "2026-05-10__2026-05-16": {
+   "status": "complete",
+   "file": "/home/z/my-project/entries-quality-research/data/raw/stage2_blocks/VKCO_5m_2026-05-10_2026-05-16.csv",
+   "rows": 1403,
+   "first": "2026-05-10 02:15:00+0300",
+   "last": "2026-05-16 23:45:00+0300"
+  },
+  "2026-05-17__2026-05-23": {
+   "status": "complete",
+   "file": "/home/z/my-project/entries-quality-research/data/raw/stage2_blocks/VKCO_5m_2026-05-17_2026-05-23.csv",
+   "rows": 1433,
+   "first": "2026-05-17 02:10:00+0300",
+   "last": "2026-05-23 23:45:00+0300"
+  },
+  "2026-05-24__2026-05-30": {
+   "status": "complete",
+   "file": "/home/z/my-project/entries-quality-research/data/raw/stage2_blocks/VKCO_5m_2026-05-24_2026-05-30.csv",
+   "rows": 1424,
+   "first": "2026-05-24 02:00:00+0300",
+   "last": "2026-05-30 23:45:00+0300"
+  },
+  "2026-05-31__2026-06-06": {
+   "status": "complete",
+   "file": "/home/z/my-project/entries-quality-research/data/raw/stage2_blocks/VKCO_5m_2026-05-31_2026-06-06.csv",
+   "rows": 1418,
+   "first": "2026-05-31 02:05:00+0300",
+   "last": "2026-06-06 23:45:00+0300"
+  },
+  "2026-06-07__2026-06-13": {
+   "status": "complete",
+   "file": "/home/z/my-project/entries-quality-research/data/raw/stage2_blocks/VKCO_5m_2026-06-07_2026-06-13.csv",
+   "rows": 1368,
+   "first": "2026-06-07 02:20:00+0300",
+   "last": "2026-06-13 23:35:00+0300"
+  },
+  "2026-06-14__2026-06-20": {
+   "status": "complete",
+   "file": "/home/z/my-project/entries-quality-research/data/raw/stage2_blocks/VKCO_5m_2026-06-14_2026-06-20.csv",
+   "rows": 1383,
+   "first": "2026-06-14 02:20:00+0300",
+   "last": "2026-06-20 23:45:00+0300"
+  },
+  "2026-06-21__2026-06-27": {
+   "status": "complete",
+   "file": "/home/z/my-project/entries-quality-research/data/raw/stage2_blocks/VKCO_5m_2026-06-21_2026-06-27.csv",
+   "rows": 1396,
+   "first": "2026-06-21 02:25:00+0300",
+   "last": "2026-06-27 23:40:00+0300"
+  },
+  "2026-06-28__2026-07-04": {
+   "status": "complete",
+   "file": "/home/z/my-project/entries-quality-research/data/raw/stage2_blocks/VKCO_5m_2026-06-28_2026-07-04.csv",
+   "rows": 1423,
+   "first": "2026-06-28 02:00:00+0300",
+   "last": "2026-07-04 23:45:00+0300"
+  },
+  "2026-07-05__2026-07-11": {
+   "status": "complete",
+   "file": "/home/z/my-project/entries-quality-research/data/raw/stage2_blocks/VKCO_5m_2026-07-05_2026-07-11.csv",
+   "rows": 1432,
+   "first": "2026-07-05 02:15:00+0300",
+   "last": "2026-07-11 23:40:00+0300"
+  },
+  "2026-07-12__2026-07-18": {
+   "status": "complete",
+   "file": "/home/z/my-project/entries-quality-research/data/raw/stage2_blocks/VKCO_5m_2026-07-12_2026-07-18.csv",
+   "rows": 1463,
+   "first": "2026-07-12 02:15:00+0300",
+   "last": "2026-07-18 23:45:00+0300"
+  },
+  "2026-07-19__2026-07-25": {
+   "status": "complete",
+   "file": "/home/z/my-project/entries-quality-research/data/raw/stage2_blocks/VKCO_5m_2026-07-19_2026-07-25.csv",
+   "rows": 1471,
+   "first": "2026-07-19 02:00:00+0300",
+   "last": "2026-07-25 23:45:00+0300"
+  },
+  "2026-07-26__2026-08-01": {
+   "status": "complete",
+   "file": "/home/z/my-project/entries-quality-research/data/raw/stage2_blocks/VKCO_5m_2026-07-26_2026-08-01.csv",
+   "rows": 1467,
+   "first": "2026-07-26 02:05:00+0300",
+   "last": "2026-08-01 23:45:00+0300"
+  },
+  "2026-08-02__2026-08-08": {
+   "status": "complete",
+   "file": "/home/z/my-project/entries-quality-research/data/raw/stage2_blocks/VKCO_5m_2026-08-02_2026-08-08.csv",
+   "rows": 1445,
+   "first": "2026-08-02 02:05:00+0300",
+   "last": "2026-08-08 23:45:00+0300"
+  },
+  "2026-08-09__2026-08-15": {
+   "status": "complete",
+   "file": "/home/z/my-project/entries-quality-research/data/raw/stage2_blocks/VKCO_5m_2026-08-09_2026-08-15.csv",
+   "rows": 1452,
+   "first": "2026-08-09 02:05:00+0300",
+   "last": "2026-08-15 23:45:00+0300"
+  },
+  "2026-08-16__2026-08-22": {
+   "status": "complete",
+   "file": "/home/z/my-project/entries-quality-research/data/raw/stage2_blocks/VKCO_5m_2026-08-16_2026-08-22.csv",
+   "rows": 1478,
+   "first": "2026-08-16 02:00:00+0300",
+   "last": "2026-08-22 23:45:00+0300"
+  },
+  "2026-08-23__2026-08-29": {
+   "status": "complete",
+   "file": "/home/z/my-project/entries-quality-research/data/raw/stage2_blocks/VKCO_5m_2026-08-23_2026-08-29.csv",
+   "rows": 1459,
+   "first": "2026-08-23 02:05:00+0300",
+   "last": "2026-08-29 23:45:00+0300"
+  },
+  "2026-08-30__2026-09-05": {
+   "status": "complete",
+   "file": "/home/z/my-project/entries-quality-research/data/raw/stage2_blocks/VKCO_5m_2026-08-30_2026-09-05.csv",
+   "rows": 1469,
+   "first": "2026-08-30 02:00:00+0300",
+   "last": "2026-09-05 23:45:00+0300"
+  },
+  "2026-09-06__2026-09-12": {
+   "status": "complete",
+   "file": "/home/z/my-project/entries-quality-research/data/raw/stage2_blocks/VKCO_5m_2026-09-06_2026-09-12.csv",
+   "rows": 1458,
+   "first": "2026-09-06 02:05:00+0300",
+   "last": "2026-09-12 23:45:00+0300"
+  },
+  "2026-09-13__2026-09-19": {
+   "status": "complete",
+   "file": "/home/z/my-project/entries-quality-research/data/raw/stage2_blocks/VKCO_5m_2026-09-13_2026-09-19.csv",
+   "rows": 1446,
+   "first": "2026-09-13 02:05:00+0300",
+   "last": "2026-09-19 23:45:00+0300"
+  },
+  "2026-09-20__2026-09-26": {
+   "status": "complete",
+   "file": "/home/z/my-project/entries-quality-research/data/raw/stage2_blocks/VKCO_5m_2026-09-20_2026-09-26.csv",
+   "rows": 1420,
+   "first": "2026-09-20 02:30:00+0300",
+   "last": "2026-09-26 23:40:00+0300"
+  },
+  "2026-09-27__2026-10-03": {
+   "status": "complete",
+   "file": "/home/z/my-project/entries-quality-research/data/raw/stage2_blocks/VKCO_5m_2026-09-27_2026-10-03.csv",
+   "rows": 1400,
+   "first": "2026-09-27 02:00:00+0300",
+   "last": "2026-10-03 23:45:00+0300"
+  },
+  "2026-10-04__2026-10-10": {
+   "status": "complete",
+   "file": "/home/z/my-project/entries-quality-research/data/raw/stage2_blocks/VKCO_5m_2026-10-04_2026-10-10.csv",
+   "rows": 1459,
+   "first": "2026-10-04 02:00:00+0300",
+   "last": "2026-10-10 23:45:00+0300"
+  },
+  "2026-10-11__2026-10-17": {
+   "status": "complete",
+   "file": "/home/z/my-project/entries-quality-research/data/raw/stage2_blocks/VKCO_5m_2026-10-11_2026-10-17.csv",
+   "rows": 1479,
+   "first": "2026-10-11 02:00:00+0300",
+   "last": "2026-10-17 23:45:00+0300"
+  },
+  "2026-10-18__2026-10-24": {
+   "status": "complete",
+   "file": "/home/z/my-project/entries-quality-research/data/raw/stage2_blocks/VKCO_5m_2026-10-18_2026-10-24.csv",
+   "rows": 1482,
+   "first": "2026-10-18 02:00:00+0300",
+   "last": "2026-10-24 23:45:00+0300"
+  },
+  "2026-10-25__2026-10-31": {
+   "status": "complete",
+   "file": "/home/z/my-project/entries-quality-research/data/raw/stage2_blocks/VKCO_5m_2026-10-25_2026-10-31.csv",
+   "rows": 1464,
+   "first": "2026-10-25 02:00:00+0300",
+   "last": "2026-10-31 23:45:00+0300"
+  },
+  "2026-11-01__2026-11-07": {
+   "status": "complete",
+   "file": "/home/z/my-project/entries-quality-research/data/raw/stage2_blocks/VKCO_5m_2026-11-01_2026-11-07.csv",
+   "rows": 1531,
+   "first": "2026-11-01 02:10:00+0300",
+   "last": "2026-11-07 23:45:00+0300"
+  },
+  "2026-11-08__2026-11-14": {
+   "status": "complete",
+   "file": "/home/z/my-project/entries-quality-research/data/raw/stage2_blocks/VKCO_5m_2026-11-08_2026-11-14.csv",
+   "rows": 1501,
+   "first": "2026-11-08 02:00:00+0300",
+   "last": "2026-11-14 23:45:00+0300"
+  },
+  "2026-11-15__2026-11-21": {
+   "status": "complete",
+   "file": "/home/z/my-project/entries-quality-research/data/raw/stage2_blocks/VKCO_5m_2026-11-15_2026-11-21.csv",
+   "rows": 1476,
+   "first": "2026-11-15 02:00:00+0300",
+   "last": "2026-11-21 23:45:00+0300"
+  },
+  "2026-11-22__2026-11-28": {
+   "status": "complete",
+   "file": "/home/z/my-project/entries-quality-research/data/raw/stage2_blocks/VKCO_5m_2026-11-22_2026-11-28.csv",
+   "rows": 1443,
+   "first": "2026-11-22 02:05:00+0300",
+   "last": "2026-11-28 23:40:00+0300"
+  },
+  "2026-11-29__2026-12-05": {
+   "status": "complete",
+   "file": "/home/z/my-project/entries-quality-research/data/raw/stage2_blocks/VKCO_5m_2026-11-29_2026-12-05.csv",
+   "rows": 1409,
+   "first": "2026-11-29 02:35:00+0300",
+   "last": "2026-12-05 23:45:00+0300"
+  },
+  "2026-12-06__2026-12-12": {
+   "status": "complete",
+   "file": "/home/z/my-project/entries-quality-research/data/raw/stage2_blocks/VKCO_5m_2026-12-06_2026-12-12.csv",
+   "rows": 1409,
+   "first": "2026-12-06 02:00:00+0300",
+   "last": "2026-12-12 23:40:00+0300"
+  },
+  "2026-12-13__2026-12-19": {
+   "status": "complete",
+   "file": "/home/z/my-project/entries-quality-research/data/raw/stage2_blocks/VKCO_5m_2026-12-13_2026-12-19.csv",
+   "rows": 1429,
+   "first": "2026-12-13 02:00:00+0300",
+   "last": "2026-12-19 23:45:00+0300"
+  },
+  "2026-12-20__2026-12-22": {
+   "status": "complete",
+   "file": "/home/z/my-project/entries-quality-research/data/raw/stage2_blocks/VKCO_5m_2026-12-20_2026-12-22.csv",
+   "rows": 482,
+   "first": "2026-12-20 02:05:00+0300",
+   "last": "2026-12-22 13:10:00+0300"
+  }
+ },
+ "finished_at": null
+}

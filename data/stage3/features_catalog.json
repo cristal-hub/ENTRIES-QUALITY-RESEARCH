@@ -1,0 +1,2966 @@
+[
+ {
+  "name": "p_above_sma_5",
+  "group": "ma_state",
+  "kind": "event",
+  "description": "цена выше SMA(5)"
+ },
+ {
+  "name": "reclaim_sma_5",
+  "group": "ma_cross",
+  "kind": "event",
+  "description": "возврат цены выше SMA(5)"
+ },
+ {
+  "name": "lose_sma_5",
+  "group": "ma_cross",
+  "kind": "event",
+  "description": "потеря уровня SMA(5)"
+ },
+ {
+  "name": "slope_up_sma_5",
+  "group": "ma_slope",
+  "kind": "event",
+  "description": "наклон SMA(5) вверх"
+ },
+ {
+  "name": "slope_dn_sma_5",
+  "group": "ma_slope",
+  "kind": "event",
+  "description": "наклон SMA(5) вниз"
+ },
+ {
+  "name": "turn_up_sma_5",
+  "group": "ma_slope",
+  "kind": "event",
+  "description": "изменение наклона SMA(5) вверх"
+ },
+ {
+  "name": "turn_dn_sma_5",
+  "group": "ma_slope",
+  "kind": "event",
+  "description": "изменение наклона SMA(5) вниз"
+ },
+ {
+  "name": "converge_sma_5",
+  "group": "ma_dist",
+  "kind": "event",
+  "description": "сближение цены и SMA(5)"
+ },
+ {
+  "name": "diverge_sma_5",
+  "group": "ma_dist",
+  "kind": "event",
+  "description": "расхождение цены и SMA(5)"
+ },
+ {
+  "name": "rebound_sma_5",
+  "group": "ma_price",
+  "kind": "event",
+  "description": "откат к SMA(5) и закрытие выше"
+ },
+ {
+  "name": "p_above_sma_10",
+  "group": "ma_state",
+  "kind": "event",
+  "description": "цена выше SMA(10)"
+ },
+ {
+  "name": "reclaim_sma_10",
+  "group": "ma_cross",
+  "kind": "event",
+  "description": "возврат цены выше SMA(10)"
+ },
+ {
+  "name": "lose_sma_10",
+  "group": "ma_cross",
+  "kind": "event",
+  "description": "потеря уровня SMA(10)"
+ },
+ {
+  "name": "slope_up_sma_10",
+  "group": "ma_slope",
+  "kind": "event",
+  "description": "наклон SMA(10) вверх"
+ },
+ {
+  "name": "slope_dn_sma_10",
+  "group": "ma_slope",
+  "kind": "event",
+  "description": "наклон SMA(10) вниз"
+ },
+ {
+  "name": "turn_up_sma_10",
+  "group": "ma_slope",
+  "kind": "event",
+  "description": "изменение наклона SMA(10) вверх"
+ },
+ {
+  "name": "turn_dn_sma_10",
+  "group": "ma_slope",
+  "kind": "event",
+  "description": "изменение наклона SMA(10) вниз"
+ },
+ {
+  "name": "converge_sma_10",
+  "group": "ma_dist",
+  "kind": "event",
+  "description": "сближение цены и SMA(10)"
+ },
+ {
+  "name": "diverge_sma_10",
+  "group": "ma_dist",
+  "kind": "event",
+  "description": "расхождение цены и SMA(10)"
+ },
+ {
+  "name": "rebound_sma_10",
+  "group": "ma_price",
+  "kind": "event",
+  "description": "откат к SMA(10) и закрытие выше"
+ },
+ {
+  "name": "p_above_sma_14",
+  "group": "ma_state",
+  "kind": "event",
+  "description": "цена выше SMA(14)"
+ },
+ {
+  "name": "reclaim_sma_14",
+  "group": "ma_cross",
+  "kind": "event",
+  "description": "возврат цены выше SMA(14)"
+ },
+ {
+  "name": "lose_sma_14",
+  "group": "ma_cross",
+  "kind": "event",
+  "description": "потеря уровня SMA(14)"
+ },
+ {
+  "name": "slope_up_sma_14",
+  "group": "ma_slope",
+  "kind": "event",
+  "description": "наклон SMA(14) вверх"
+ },
+ {
+  "name": "slope_dn_sma_14",
+  "group": "ma_slope",
+  "kind": "event",
+  "description": "наклон SMA(14) вниз"
+ },
+ {
+  "name": "turn_up_sma_14",
+  "group": "ma_slope",
+  "kind": "event",
+  "description": "изменение наклона SMA(14) вверх"
+ },
+ {
+  "name": "turn_dn_sma_14",
+  "group": "ma_slope",
+  "kind": "event",
+  "description": "изменение наклона SMA(14) вниз"
+ },
+ {
+  "name": "converge_sma_14",
+  "group": "ma_dist",
+  "kind": "event",
+  "description": "сближение цены и SMA(14)"
+ },
+ {
+  "name": "diverge_sma_14",
+  "group": "ma_dist",
+  "kind": "event",
+  "description": "расхождение цены и SMA(14)"
+ },
+ {
+  "name": "rebound_sma_14",
+  "group": "ma_price",
+  "kind": "event",
+  "description": "откат к SMA(14) и закрытие выше"
+ },
+ {
+  "name": "p_above_sma_20",
+  "group": "ma_state",
+  "kind": "event",
+  "description": "цена выше SMA(20)"
+ },
+ {
+  "name": "reclaim_sma_20",
+  "group": "ma_cross",
+  "kind": "event",
+  "description": "возврат цены выше SMA(20)"
+ },
+ {
+  "name": "lose_sma_20",
+  "group": "ma_cross",
+  "kind": "event",
+  "description": "потеря уровня SMA(20)"
+ },
+ {
+  "name": "slope_up_sma_20",
+  "group": "ma_slope",
+  "kind": "event",
+  "description": "наклон SMA(20) вверх"
+ },
+ {
+  "name": "slope_dn_sma_20",
+  "group": "ma_slope",
+  "kind": "event",
+  "description": "наклон SMA(20) вниз"
+ },
+ {
+  "name": "turn_up_sma_20",
+  "group": "ma_slope",
+  "kind": "event",
+  "description": "изменение наклона SMA(20) вверх"
+ },
+ {
+  "name": "turn_dn_sma_20",
+  "group": "ma_slope",
+  "kind": "event",
+  "description": "изменение наклона SMA(20) вниз"
+ },
+ {
+  "name": "converge_sma_20",
+  "group": "ma_dist",
+  "kind": "event",
+  "description": "сближение цены и SMA(20)"
+ },
+ {
+  "name": "diverge_sma_20",
+  "group": "ma_dist",
+  "kind": "event",
+  "description": "расхождение цены и SMA(20)"
+ },
+ {
+  "name": "rebound_sma_20",
+  "group": "ma_price",
+  "kind": "event",
+  "description": "откат к SMA(20) и закрытие выше"
+ },
+ {
+  "name": "p_above_sma_30",
+  "group": "ma_state",
+  "kind": "event",
+  "description": "цена выше SMA(30)"
+ },
+ {
+  "name": "reclaim_sma_30",
+  "group": "ma_cross",
+  "kind": "event",
+  "description": "возврат цены выше SMA(30)"
+ },
+ {
+  "name": "lose_sma_30",
+  "group": "ma_cross",
+  "kind": "event",
+  "description": "потеря уровня SMA(30)"
+ },
+ {
+  "name": "slope_up_sma_30",
+  "group": "ma_slope",
+  "kind": "event",
+  "description": "наклон SMA(30) вверх"
+ },
+ {
+  "name": "slope_dn_sma_30",
+  "group": "ma_slope",
+  "kind": "event",
+  "description": "наклон SMA(30) вниз"
+ },
+ {
+  "name": "turn_up_sma_30",
+  "group": "ma_slope",
+  "kind": "event",
+  "description": "изменение наклона SMA(30) вверх"
+ },
+ {
+  "name": "turn_dn_sma_30",
+  "group": "ma_slope",
+  "kind": "event",
+  "description": "изменение наклона SMA(30) вниз"
+ },
+ {
+  "name": "converge_sma_30",
+  "group": "ma_dist",
+  "kind": "event",
+  "description": "сближение цены и SMA(30)"
+ },
+ {
+  "name": "diverge_sma_30",
+  "group": "ma_dist",
+  "kind": "event",
+  "description": "расхождение цены и SMA(30)"
+ },
+ {
+  "name": "rebound_sma_30",
+  "group": "ma_price",
+  "kind": "event",
+  "description": "откат к SMA(30) и закрытие выше"
+ },
+ {
+  "name": "p_above_sma_50",
+  "group": "ma_state",
+  "kind": "event",
+  "description": "цена выше SMA(50)"
+ },
+ {
+  "name": "reclaim_sma_50",
+  "group": "ma_cross",
+  "kind": "event",
+  "description": "возврат цены выше SMA(50)"
+ },
+ {
+  "name": "lose_sma_50",
+  "group": "ma_cross",
+  "kind": "event",
+  "description": "потеря уровня SMA(50)"
+ },
+ {
+  "name": "slope_up_sma_50",
+  "group": "ma_slope",
+  "kind": "event",
+  "description": "наклон SMA(50) вверх"
+ },
+ {
+  "name": "slope_dn_sma_50",
+  "group": "ma_slope",
+  "kind": "event",
+  "description": "наклон SMA(50) вниз"
+ },
+ {
+  "name": "turn_up_sma_50",
+  "group": "ma_slope",
+  "kind": "event",
+  "description": "изменение наклона SMA(50) вверх"
+ },
+ {
+  "name": "turn_dn_sma_50",
+  "group": "ma_slope",
+  "kind": "event",
+  "description": "изменение наклона SMA(50) вниз"
+ },
+ {
+  "name": "converge_sma_50",
+  "group": "ma_dist",
+  "kind": "event",
+  "description": "сближение цены и SMA(50)"
+ },
+ {
+  "name": "diverge_sma_50",
+  "group": "ma_dist",
+  "kind": "event",
+  "description": "расхождение цены и SMA(50)"
+ },
+ {
+  "name": "rebound_sma_50",
+  "group": "ma_price",
+  "kind": "event",
+  "description": "откат к SMA(50) и закрытие выше"
+ },
+ {
+  "name": "p_above_sma_100",
+  "group": "ma_state",
+  "kind": "event",
+  "description": "цена выше SMA(100)"
+ },
+ {
+  "name": "reclaim_sma_100",
+  "group": "ma_cross",
+  "kind": "event",
+  "description": "возврат цены выше SMA(100)"
+ },
+ {
+  "name": "lose_sma_100",
+  "group": "ma_cross",
+  "kind": "event",
+  "description": "потеря уровня SMA(100)"
+ },
+ {
+  "name": "slope_up_sma_100",
+  "group": "ma_slope",
+  "kind": "event",
+  "description": "наклон SMA(100) вверх"
+ },
+ {
+  "name": "slope_dn_sma_100",
+  "group": "ma_slope",
+  "kind": "event",
+  "description": "наклон SMA(100) вниз"
+ },
+ {
+  "name": "turn_up_sma_100",
+  "group": "ma_slope",
+  "kind": "event",
+  "description": "изменение наклона SMA(100) вверх"
+ },
+ {
+  "name": "turn_dn_sma_100",
+  "group": "ma_slope",
+  "kind": "event",
+  "description": "изменение наклона SMA(100) вниз"
+ },
+ {
+  "name": "converge_sma_100",
+  "group": "ma_dist",
+  "kind": "event",
+  "description": "сближение цены и SMA(100)"
+ },
+ {
+  "name": "diverge_sma_100",
+  "group": "ma_dist",
+  "kind": "event",
+  "description": "расхождение цены и SMA(100)"
+ },
+ {
+  "name": "rebound_sma_100",
+  "group": "ma_price",
+  "kind": "event",
+  "description": "откат к SMA(100) и закрытие выше"
+ },
+ {
+  "name": "p_above_ema_5",
+  "group": "ma_state",
+  "kind": "event",
+  "description": "цена выше EMA(5)"
+ },
+ {
+  "name": "reclaim_ema_5",
+  "group": "ma_cross",
+  "kind": "event",
+  "description": "возврат цены выше EMA(5)"
+ },
+ {
+  "name": "lose_ema_5",
+  "group": "ma_cross",
+  "kind": "event",
+  "description": "потеря уровня EMA(5)"
+ },
+ {
+  "name": "slope_up_ema_5",
+  "group": "ma_slope",
+  "kind": "event",
+  "description": "наклон EMA(5) вверх"
+ },
+ {
+  "name": "slope_dn_ema_5",
+  "group": "ma_slope",
+  "kind": "event",
+  "description": "наклон EMA(5) вниз"
+ },
+ {
+  "name": "turn_up_ema_5",
+  "group": "ma_slope",
+  "kind": "event",
+  "description": "изменение наклона EMA(5) вверх"
+ },
+ {
+  "name": "turn_dn_ema_5",
+  "group": "ma_slope",
+  "kind": "event",
+  "description": "изменение наклона EMA(5) вниз"
+ },
+ {
+  "name": "converge_ema_5",
+  "group": "ma_dist",
+  "kind": "event",
+  "description": "сближение цены и EMA(5)"
+ },
+ {
+  "name": "diverge_ema_5",
+  "group": "ma_dist",
+  "kind": "event",
+  "description": "расхождение цены и EMA(5)"
+ },
+ {
+  "name": "rebound_ema_5",
+  "group": "ma_price",
+  "kind": "event",
+  "description": "откат к EMA(5) и закрытие выше"
+ },
+ {
+  "name": "p_above_ema_10",
+  "group": "ma_state",
+  "kind": "event",
+  "description": "цена выше EMA(10)"
+ },
+ {
+  "name": "reclaim_ema_10",
+  "group": "ma_cross",
+  "kind": "event",
+  "description": "возврат цены выше EMA(10)"
+ },
+ {
+  "name": "lose_ema_10",
+  "group": "ma_cross",
+  "kind": "event",
+  "description": "потеря уровня EMA(10)"
+ },
+ {
+  "name": "slope_up_ema_10",
+  "group": "ma_slope",
+  "kind": "event",
+  "description": "наклон EMA(10) вверх"
+ },
+ {
+  "name": "slope_dn_ema_10",
+  "group": "ma_slope",
+  "kind": "event",
+  "description": "наклон EMA(10) вниз"
+ },
+ {
+  "name": "turn_up_ema_10",
+  "group": "ma_slope",
+  "kind": "event",
+  "description": "изменение наклона EMA(10) вверх"
+ },
+ {
+  "name": "turn_dn_ema_10",
+  "group": "ma_slope",
+  "kind": "event",
+  "description": "изменение наклона EMA(10) вниз"
+ },
+ {
+  "name": "converge_ema_10",
+  "group": "ma_dist",
+  "kind": "event",
+  "description": "сближение цены и EMA(10)"
+ },
+ {
+  "name": "diverge_ema_10",
+  "group": "ma_dist",
+  "kind": "event",
+  "description": "расхождение цены и EMA(10)"
+ },
+ {
+  "name": "rebound_ema_10",
+  "group": "ma_price",
+  "kind": "event",
+  "description": "откат к EMA(10) и закрытие выше"
+ },
+ {
+  "name": "p_above_ema_14",
+  "group": "ma_state",
+  "kind": "event",
+  "description": "цена выше EMA(14)"
+ },
+ {
+  "name": "reclaim_ema_14",
+  "group": "ma_cross",
+  "kind": "event",
+  "description": "возврат цены выше EMA(14)"
+ },
+ {
+  "name": "lose_ema_14",
+  "group": "ma_cross",
+  "kind": "event",
+  "description": "потеря уровня EMA(14)"
+ },
+ {
+  "name": "slope_up_ema_14",
+  "group": "ma_slope",
+  "kind": "event",
+  "description": "наклон EMA(14) вверх"
+ },
+ {
+  "name": "slope_dn_ema_14",
+  "group": "ma_slope",
+  "kind": "event",
+  "description": "наклон EMA(14) вниз"
+ },
+ {
+  "name": "turn_up_ema_14",
+  "group": "ma_slope",
+  "kind": "event",
+  "description": "изменение наклона EMA(14) вверх"
+ },
+ {
+  "name": "turn_dn_ema_14",
+  "group": "ma_slope",
+  "kind": "event",
+  "description": "изменение наклона EMA(14) вниз"
+ },
+ {
+  "name": "converge_ema_14",
+  "group": "ma_dist",
+  "kind": "event",
+  "description": "сближение цены и EMA(14)"
+ },
+ {
+  "name": "diverge_ema_14",
+  "group": "ma_dist",
+  "kind": "event",
+  "description": "расхождение цены и EMA(14)"
+ },
+ {
+  "name": "rebound_ema_14",
+  "group": "ma_price",
+  "kind": "event",
+  "description": "откат к EMA(14) и закрытие выше"
+ },
+ {
+  "name": "dist_atr_ema_14",
+  "group": "ma_dist",
+  "kind": "numeric",
+  "description": "расстояние цены до EMA(14) в ATR"
+ },
+ {
+  "name": "p_above_ema_20",
+  "group": "ma_state",
+  "kind": "event",
+  "description": "цена выше EMA(20)"
+ },
+ {
+  "name": "reclaim_ema_20",
+  "group": "ma_cross",
+  "kind": "event",
+  "description": "возврат цены выше EMA(20)"
+ },
+ {
+  "name": "lose_ema_20",
+  "group": "ma_cross",
+  "kind": "event",
+  "description": "потеря уровня EMA(20)"
+ },
+ {
+  "name": "slope_up_ema_20",
+  "group": "ma_slope",
+  "kind": "event",
+  "description": "наклон EMA(20) вверх"
+ },
+ {
+  "name": "slope_dn_ema_20",
+  "group": "ma_slope",
+  "kind": "event",
+  "description": "наклон EMA(20) вниз"
+ },
+ {
+  "name": "turn_up_ema_20",
+  "group": "ma_slope",
+  "kind": "event",
+  "description": "изменение наклона EMA(20) вверх"
+ },
+ {
+  "name": "turn_dn_ema_20",
+  "group": "ma_slope",
+  "kind": "event",
+  "description": "изменение наклона EMA(20) вниз"
+ },
+ {
+  "name": "converge_ema_20",
+  "group": "ma_dist",
+  "kind": "event",
+  "description": "сближение цены и EMA(20)"
+ },
+ {
+  "name": "diverge_ema_20",
+  "group": "ma_dist",
+  "kind": "event",
+  "description": "расхождение цены и EMA(20)"
+ },
+ {
+  "name": "rebound_ema_20",
+  "group": "ma_price",
+  "kind": "event",
+  "description": "откат к EMA(20) и закрытие выше"
+ },
+ {
+  "name": "dist_atr_ema_20",
+  "group": "ma_dist",
+  "kind": "numeric",
+  "description": "расстояние цены до EMA(20) в ATR"
+ },
+ {
+  "name": "p_above_ema_30",
+  "group": "ma_state",
+  "kind": "event",
+  "description": "цена выше EMA(30)"
+ },
+ {
+  "name": "reclaim_ema_30",
+  "group": "ma_cross",
+  "kind": "event",
+  "description": "возврат цены выше EMA(30)"
+ },
+ {
+  "name": "lose_ema_30",
+  "group": "ma_cross",
+  "kind": "event",
+  "description": "потеря уровня EMA(30)"
+ },
+ {
+  "name": "slope_up_ema_30",
+  "group": "ma_slope",
+  "kind": "event",
+  "description": "наклон EMA(30) вверх"
+ },
+ {
+  "name": "slope_dn_ema_30",
+  "group": "ma_slope",
+  "kind": "event",
+  "description": "наклон EMA(30) вниз"
+ },
+ {
+  "name": "turn_up_ema_30",
+  "group": "ma_slope",
+  "kind": "event",
+  "description": "изменение наклона EMA(30) вверх"
+ },
+ {
+  "name": "turn_dn_ema_30",
+  "group": "ma_slope",
+  "kind": "event",
+  "description": "изменение наклона EMA(30) вниз"
+ },
+ {
+  "name": "converge_ema_30",
+  "group": "ma_dist",
+  "kind": "event",
+  "description": "сближение цены и EMA(30)"
+ },
+ {
+  "name": "diverge_ema_30",
+  "group": "ma_dist",
+  "kind": "event",
+  "description": "расхождение цены и EMA(30)"
+ },
+ {
+  "name": "rebound_ema_30",
+  "group": "ma_price",
+  "kind": "event",
+  "description": "откат к EMA(30) и закрытие выше"
+ },
+ {
+  "name": "p_above_ema_50",
+  "group": "ma_state",
+  "kind": "event",
+  "description": "цена выше EMA(50)"
+ },
+ {
+  "name": "reclaim_ema_50",
+  "group": "ma_cross",
+  "kind": "event",
+  "description": "возврат цены выше EMA(50)"
+ },
+ {
+  "name": "lose_ema_50",
+  "group": "ma_cross",
+  "kind": "event",
+  "description": "потеря уровня EMA(50)"
+ },
+ {
+  "name": "slope_up_ema_50",
+  "group": "ma_slope",
+  "kind": "event",
+  "description": "наклон EMA(50) вверх"
+ },
+ {
+  "name": "slope_dn_ema_50",
+  "group": "ma_slope",
+  "kind": "event",
+  "description": "наклон EMA(50) вниз"
+ },
+ {
+  "name": "turn_up_ema_50",
+  "group": "ma_slope",
+  "kind": "event",
+  "description": "изменение наклона EMA(50) вверх"
+ },
+ {
+  "name": "turn_dn_ema_50",
+  "group": "ma_slope",
+  "kind": "event",
+  "description": "изменение наклона EMA(50) вниз"
+ },
+ {
+  "name": "converge_ema_50",
+  "group": "ma_dist",
+  "kind": "event",
+  "description": "сближение цены и EMA(50)"
+ },
+ {
+  "name": "diverge_ema_50",
+  "group": "ma_dist",
+  "kind": "event",
+  "description": "расхождение цены и EMA(50)"
+ },
+ {
+  "name": "rebound_ema_50",
+  "group": "ma_price",
+  "kind": "event",
+  "description": "откат к EMA(50) и закрытие выше"
+ },
+ {
+  "name": "dist_atr_ema_50",
+  "group": "ma_dist",
+  "kind": "numeric",
+  "description": "расстояние цены до EMA(50) в ATR"
+ },
+ {
+  "name": "p_above_ema_100",
+  "group": "ma_state",
+  "kind": "event",
+  "description": "цена выше EMA(100)"
+ },
+ {
+  "name": "reclaim_ema_100",
+  "group": "ma_cross",
+  "kind": "event",
+  "description": "возврат цены выше EMA(100)"
+ },
+ {
+  "name": "lose_ema_100",
+  "group": "ma_cross",
+  "kind": "event",
+  "description": "потеря уровня EMA(100)"
+ },
+ {
+  "name": "slope_up_ema_100",
+  "group": "ma_slope",
+  "kind": "event",
+  "description": "наклон EMA(100) вверх"
+ },
+ {
+  "name": "slope_dn_ema_100",
+  "group": "ma_slope",
+  "kind": "event",
+  "description": "наклон EMA(100) вниз"
+ },
+ {
+  "name": "turn_up_ema_100",
+  "group": "ma_slope",
+  "kind": "event",
+  "description": "изменение наклона EMA(100) вверх"
+ },
+ {
+  "name": "turn_dn_ema_100",
+  "group": "ma_slope",
+  "kind": "event",
+  "description": "изменение наклона EMA(100) вниз"
+ },
+ {
+  "name": "converge_ema_100",
+  "group": "ma_dist",
+  "kind": "event",
+  "description": "сближение цены и EMA(100)"
+ },
+ {
+  "name": "diverge_ema_100",
+  "group": "ma_dist",
+  "kind": "event",
+  "description": "расхождение цены и EMA(100)"
+ },
+ {
+  "name": "rebound_ema_100",
+  "group": "ma_price",
+  "kind": "event",
+  "description": "откат к EMA(100) и закрытие выше"
+ },
+ {
+  "name": "p_above_wma_5",
+  "group": "ma_state",
+  "kind": "event",
+  "description": "цена выше WMA(5)"
+ },
+ {
+  "name": "reclaim_wma_5",
+  "group": "ma_cross",
+  "kind": "event",
+  "description": "возврат цены выше WMA(5)"
+ },
+ {
+  "name": "lose_wma_5",
+  "group": "ma_cross",
+  "kind": "event",
+  "description": "потеря уровня WMA(5)"
+ },
+ {
+  "name": "slope_up_wma_5",
+  "group": "ma_slope",
+  "kind": "event",
+  "description": "наклон WMA(5) вверх"
+ },
+ {
+  "name": "slope_dn_wma_5",
+  "group": "ma_slope",
+  "kind": "event",
+  "description": "наклон WMA(5) вниз"
+ },
+ {
+  "name": "turn_up_wma_5",
+  "group": "ma_slope",
+  "kind": "event",
+  "description": "изменение наклона WMA(5) вверх"
+ },
+ {
+  "name": "turn_dn_wma_5",
+  "group": "ma_slope",
+  "kind": "event",
+  "description": "изменение наклона WMA(5) вниз"
+ },
+ {
+  "name": "converge_wma_5",
+  "group": "ma_dist",
+  "kind": "event",
+  "description": "сближение цены и WMA(5)"
+ },
+ {
+  "name": "diverge_wma_5",
+  "group": "ma_dist",
+  "kind": "event",
+  "description": "расхождение цены и WMA(5)"
+ },
+ {
+  "name": "rebound_wma_5",
+  "group": "ma_price",
+  "kind": "event",
+  "description": "откат к WMA(5) и закрытие выше"
+ },
+ {
+  "name": "p_above_wma_10",
+  "group": "ma_state",
+  "kind": "event",
+  "description": "цена выше WMA(10)"
+ },
+ {
+  "name": "reclaim_wma_10",
+  "group": "ma_cross",
+  "kind": "event",
+  "description": "возврат цены выше WMA(10)"
+ },
+ {
+  "name": "lose_wma_10",
+  "group": "ma_cross",
+  "kind": "event",
+  "description": "потеря уровня WMA(10)"
+ },
+ {
+  "name": "slope_up_wma_10",
+  "group": "ma_slope",
+  "kind": "event",
+  "description": "наклон WMA(10) вверх"
+ },
+ {
+  "name": "slope_dn_wma_10",
+  "group": "ma_slope",
+  "kind": "event",
+  "description": "наклон WMA(10) вниз"
+ },
+ {
+  "name": "turn_up_wma_10",
+  "group": "ma_slope",
+  "kind": "event",
+  "description": "изменение наклона WMA(10) вверх"
+ },
+ {
+  "name": "turn_dn_wma_10",
+  "group": "ma_slope",
+  "kind": "event",
+  "description": "изменение наклона WMA(10) вниз"
+ },
+ {
+  "name": "converge_wma_10",
+  "group": "ma_dist",
+  "kind": "event",
+  "description": "сближение цены и WMA(10)"
+ },
+ {
+  "name": "diverge_wma_10",
+  "group": "ma_dist",
+  "kind": "event",
+  "description": "расхождение цены и WMA(10)"
+ },
+ {
+  "name": "rebound_wma_10",
+  "group": "ma_price",
+  "kind": "event",
+  "description": "откат к WMA(10) и закрытие выше"
+ },
+ {
+  "name": "p_above_wma_14",
+  "group": "ma_state",
+  "kind": "event",
+  "description": "цена выше WMA(14)"
+ },
+ {
+  "name": "reclaim_wma_14",
+  "group": "ma_cross",
+  "kind": "event",
+  "description": "возврат цены выше WMA(14)"
+ },
+ {
+  "name": "lose_wma_14",
+  "group": "ma_cross",
+  "kind": "event",
+  "description": "потеря уровня WMA(14)"
+ },
+ {
+  "name": "slope_up_wma_14",
+  "group": "ma_slope",
+  "kind": "event",
+  "description": "наклон WMA(14) вверх"
+ },
+ {
+  "name": "slope_dn_wma_14",
+  "group": "ma_slope",
+  "kind": "event",
+  "description": "наклон WMA(14) вниз"
+ },
+ {
+  "name": "turn_up_wma_14",
+  "group": "ma_slope",
+  "kind": "event",
+  "description": "изменение наклона WMA(14) вверх"
+ },
+ {
+  "name": "turn_dn_wma_14",
+  "group": "ma_slope",
+  "kind": "event",
+  "description": "изменение наклона WMA(14) вниз"
+ },
+ {
+  "name": "converge_wma_14",
+  "group": "ma_dist",
+  "kind": "event",
+  "description": "сближение цены и WMA(14)"
+ },
+ {
+  "name": "diverge_wma_14",
+  "group": "ma_dist",
+  "kind": "event",
+  "description": "расхождение цены и WMA(14)"
+ },
+ {
+  "name": "rebound_wma_14",
+  "group": "ma_price",
+  "kind": "event",
+  "description": "откат к WMA(14) и закрытие выше"
+ },
+ {
+  "name": "p_above_wma_20",
+  "group": "ma_state",
+  "kind": "event",
+  "description": "цена выше WMA(20)"
+ },
+ {
+  "name": "reclaim_wma_20",
+  "group": "ma_cross",
+  "kind": "event",
+  "description": "возврат цены выше WMA(20)"
+ },
+ {
+  "name": "lose_wma_20",
+  "group": "ma_cross",
+  "kind": "event",
+  "description": "потеря уровня WMA(20)"
+ },
+ {
+  "name": "slope_up_wma_20",
+  "group": "ma_slope",
+  "kind": "event",
+  "description": "наклон WMA(20) вверх"
+ },
+ {
+  "name": "slope_dn_wma_20",
+  "group": "ma_slope",
+  "kind": "event",
+  "description": "наклон WMA(20) вниз"
+ },
+ {
+  "name": "turn_up_wma_20",
+  "group": "ma_slope",
+  "kind": "event",
+  "description": "изменение наклона WMA(20) вверх"
+ },
+ {
+  "name": "turn_dn_wma_20",
+  "group": "ma_slope",
+  "kind": "event",
+  "description": "изменение наклона WMA(20) вниз"
+ },
+ {
+  "name": "converge_wma_20",
+  "group": "ma_dist",
+  "kind": "event",
+  "description": "сближение цены и WMA(20)"
+ },
+ {
+  "name": "diverge_wma_20",
+  "group": "ma_dist",
+  "kind": "event",
+  "description": "расхождение цены и WMA(20)"
+ },
+ {
+  "name": "rebound_wma_20",
+  "group": "ma_price",
+  "kind": "event",
+  "description": "откат к WMA(20) и закрытие выше"
+ },
+ {
+  "name": "p_above_wma_30",
+  "group": "ma_state",
+  "kind": "event",
+  "description": "цена выше WMA(30)"
+ },
+ {
+  "name": "reclaim_wma_30",
+  "group": "ma_cross",
+  "kind": "event",
+  "description": "возврат цены выше WMA(30)"
+ },
+ {
+  "name": "lose_wma_30",
+  "group": "ma_cross",
+  "kind": "event",
+  "description": "потеря уровня WMA(30)"
+ },
+ {
+  "name": "slope_up_wma_30",
+  "group": "ma_slope",
+  "kind": "event",
+  "description": "наклон WMA(30) вверх"
+ },
+ {
+  "name": "slope_dn_wma_30",
+  "group": "ma_slope",
+  "kind": "event",
+  "description": "наклон WMA(30) вниз"
+ },
+ {
+  "name": "turn_up_wma_30",
+  "group": "ma_slope",
+  "kind": "event",
+  "description": "изменение наклона WMA(30) вверх"
+ },
+ {
+  "name": "turn_dn_wma_30",
+  "group": "ma_slope",
+  "kind": "event",
+  "description": "изменение наклона WMA(30) вниз"
+ },
+ {
+  "name": "converge_wma_30",
+  "group": "ma_dist",
+  "kind": "event",
+  "description": "сближение цены и WMA(30)"
+ },
+ {
+  "name": "diverge_wma_30",
+  "group": "ma_dist",
+  "kind": "event",
+  "description": "расхождение цены и WMA(30)"
+ },
+ {
+  "name": "rebound_wma_30",
+  "group": "ma_price",
+  "kind": "event",
+  "description": "откат к WMA(30) и закрытие выше"
+ },
+ {
+  "name": "p_above_wma_50",
+  "group": "ma_state",
+  "kind": "event",
+  "description": "цена выше WMA(50)"
+ },
+ {
+  "name": "reclaim_wma_50",
+  "group": "ma_cross",
+  "kind": "event",
+  "description": "возврат цены выше WMA(50)"
+ },
+ {
+  "name": "lose_wma_50",
+  "group": "ma_cross",
+  "kind": "event",
+  "description": "потеря уровня WMA(50)"
+ },
+ {
+  "name": "slope_up_wma_50",
+  "group": "ma_slope",
+  "kind": "event",
+  "description": "наклон WMA(50) вверх"
+ },
+ {
+  "name": "slope_dn_wma_50",
+  "group": "ma_slope",
+  "kind": "event",
+  "description": "наклон WMA(50) вниз"
+ },
+ {
+  "name": "turn_up_wma_50",
+  "group": "ma_slope",
+  "kind": "event",
+  "description": "изменение наклона WMA(50) вверх"
+ },
+ {
+  "name": "turn_dn_wma_50",
+  "group": "ma_slope",
+  "kind": "event",
+  "description": "изменение наклона WMA(50) вниз"
+ },
+ {
+  "name": "converge_wma_50",
+  "group": "ma_dist",
+  "kind": "event",
+  "description": "сближение цены и WMA(50)"
+ },
+ {
+  "name": "diverge_wma_50",
+  "group": "ma_dist",
+  "kind": "event",
+  "description": "расхождение цены и WMA(50)"
+ },
+ {
+  "name": "rebound_wma_50",
+  "group": "ma_price",
+  "kind": "event",
+  "description": "откат к WMA(50) и закрытие выше"
+ },
+ {
+  "name": "p_above_wma_100",
+  "group": "ma_state",
+  "kind": "event",
+  "description": "цена выше WMA(100)"
+ },
+ {
+  "name": "reclaim_wma_100",
+  "group": "ma_cross",
+  "kind": "event",
+  "description": "возврат цены выше WMA(100)"
+ },
+ {
+  "name": "lose_wma_100",
+  "group": "ma_cross",
+  "kind": "event",
+  "description": "потеря уровня WMA(100)"
+ },
+ {
+  "name": "slope_up_wma_100",
+  "group": "ma_slope",
+  "kind": "event",
+  "description": "наклон WMA(100) вверх"
+ },
+ {
+  "name": "slope_dn_wma_100",
+  "group": "ma_slope",
+  "kind": "event",
+  "description": "наклон WMA(100) вниз"
+ },
+ {
+  "name": "turn_up_wma_100",
+  "group": "ma_slope",
+  "kind": "event",
+  "description": "изменение наклона WMA(100) вверх"
+ },
+ {
+  "name": "turn_dn_wma_100",
+  "group": "ma_slope",
+  "kind": "event",
+  "description": "изменение наклона WMA(100) вниз"
+ },
+ {
+  "name": "converge_wma_100",
+  "group": "ma_dist",
+  "kind": "event",
+  "description": "сближение цены и WMA(100)"
+ },
+ {
+  "name": "diverge_wma_100",
+  "group": "ma_dist",
+  "kind": "event",
+  "description": "расхождение цены и WMA(100)"
+ },
+ {
+  "name": "rebound_wma_100",
+  "group": "ma_price",
+  "kind": "event",
+  "description": "откат к WMA(100) и закрытие выше"
+ },
+ {
+  "name": "p_above_hma_5",
+  "group": "ma_state",
+  "kind": "event",
+  "description": "цена выше HMA(5)"
+ },
+ {
+  "name": "reclaim_hma_5",
+  "group": "ma_cross",
+  "kind": "event",
+  "description": "возврат цены выше HMA(5)"
+ },
+ {
+  "name": "lose_hma_5",
+  "group": "ma_cross",
+  "kind": "event",
+  "description": "потеря уровня HMA(5)"
+ },
+ {
+  "name": "slope_up_hma_5",
+  "group": "ma_slope",
+  "kind": "event",
+  "description": "наклон HMA(5) вверх"
+ },
+ {
+  "name": "slope_dn_hma_5",
+  "group": "ma_slope",
+  "kind": "event",
+  "description": "наклон HMA(5) вниз"
+ },
+ {
+  "name": "turn_up_hma_5",
+  "group": "ma_slope",
+  "kind": "event",
+  "description": "изменение наклона HMA(5) вверх"
+ },
+ {
+  "name": "turn_dn_hma_5",
+  "group": "ma_slope",
+  "kind": "event",
+  "description": "изменение наклона HMA(5) вниз"
+ },
+ {
+  "name": "converge_hma_5",
+  "group": "ma_dist",
+  "kind": "event",
+  "description": "сближение цены и HMA(5)"
+ },
+ {
+  "name": "diverge_hma_5",
+  "group": "ma_dist",
+  "kind": "event",
+  "description": "расхождение цены и HMA(5)"
+ },
+ {
+  "name": "rebound_hma_5",
+  "group": "ma_price",
+  "kind": "event",
+  "description": "откат к HMA(5) и закрытие выше"
+ },
+ {
+  "name": "p_above_hma_10",
+  "group": "ma_state",
+  "kind": "event",
+  "description": "цена выше HMA(10)"
+ },
+ {
+  "name": "reclaim_hma_10",
+  "group": "ma_cross",
+  "kind": "event",
+  "description": "возврат цены выше HMA(10)"
+ },
+ {
+  "name": "lose_hma_10",
+  "group": "ma_cross",
+  "kind": "event",
+  "description": "потеря уровня HMA(10)"
+ },
+ {
+  "name": "slope_up_hma_10",
+  "group": "ma_slope",
+  "kind": "event",
+  "description": "наклон HMA(10) вверх"
+ },
+ {
+  "name": "slope_dn_hma_10",
+  "group": "ma_slope",
+  "kind": "event",
+  "description": "наклон HMA(10) вниз"
+ },
+ {
+  "name": "turn_up_hma_10",
+  "group": "ma_slope",
+  "kind": "event",
+  "description": "изменение наклона HMA(10) вверх"
+ },
+ {
+  "name": "turn_dn_hma_10",
+  "group": "ma_slope",
+  "kind": "event",
+  "description": "изменение наклона HMA(10) вниз"
+ },
+ {
+  "name": "converge_hma_10",
+  "group": "ma_dist",
+  "kind": "event",
+  "description": "сближение цены и HMA(10)"
+ },
+ {
+  "name": "diverge_hma_10",
+  "group": "ma_dist",
+  "kind": "event",
+  "description": "расхождение цены и HMA(10)"
+ },
+ {
+  "name": "rebound_hma_10",
+  "group": "ma_price",
+  "kind": "event",
+  "description": "откат к HMA(10) и закрытие выше"
+ },
+ {
+  "name": "p_above_hma_14",
+  "group": "ma_state",
+  "kind": "event",
+  "description": "цена выше HMA(14)"
+ },
+ {
+  "name": "reclaim_hma_14",
+  "group": "ma_cross",
+  "kind": "event",
+  "description": "возврат цены выше HMA(14)"
+ },
+ {
+  "name": "lose_hma_14",
+  "group": "ma_cross",
+  "kind": "event",
+  "description": "потеря уровня HMA(14)"
+ },
+ {
+  "name": "slope_up_hma_14",
+  "group": "ma_slope",
+  "kind": "event",
+  "description": "наклон HMA(14) вверх"
+ },
+ {
+  "name": "slope_dn_hma_14",
+  "group": "ma_slope",
+  "kind": "event",
+  "description": "наклон HMA(14) вниз"
+ },
+ {
+  "name": "turn_up_hma_14",
+  "group": "ma_slope",
+  "kind": "event",
+  "description": "изменение наклона HMA(14) вверх"
+ },
+ {
+  "name": "turn_dn_hma_14",
+  "group": "ma_slope",
+  "kind": "event",
+  "description": "изменение наклона HMA(14) вниз"
+ },
+ {
+  "name": "converge_hma_14",
+  "group": "ma_dist",
+  "kind": "event",
+  "description": "сближение цены и HMA(14)"
+ },
+ {
+  "name": "diverge_hma_14",
+  "group": "ma_dist",
+  "kind": "event",
+  "description": "расхождение цены и HMA(14)"
+ },
+ {
+  "name": "rebound_hma_14",
+  "group": "ma_price",
+  "kind": "event",
+  "description": "откат к HMA(14) и закрытие выше"
+ },
+ {
+  "name": "p_above_hma_20",
+  "group": "ma_state",
+  "kind": "event",
+  "description": "цена выше HMA(20)"
+ },
+ {
+  "name": "reclaim_hma_20",
+  "group": "ma_cross",
+  "kind": "event",
+  "description": "возврат цены выше HMA(20)"
+ },
+ {
+  "name": "lose_hma_20",
+  "group": "ma_cross",
+  "kind": "event",
+  "description": "потеря уровня HMA(20)"
+ },
+ {
+  "name": "slope_up_hma_20",
+  "group": "ma_slope",
+  "kind": "event",
+  "description": "наклон HMA(20) вверх"
+ },
+ {
+  "name": "slope_dn_hma_20",
+  "group": "ma_slope",
+  "kind": "event",
+  "description": "наклон HMA(20) вниз"
+ },
+ {
+  "name": "turn_up_hma_20",
+  "group": "ma_slope",
+  "kind": "event",
+  "description": "изменение наклона HMA(20) вверх"
+ },
+ {
+  "name": "turn_dn_hma_20",
+  "group": "ma_slope",
+  "kind": "event",
+  "description": "изменение наклона HMA(20) вниз"
+ },
+ {
+  "name": "converge_hma_20",
+  "group": "ma_dist",
+  "kind": "event",
+  "description": "сближение цены и HMA(20)"
+ },
+ {
+  "name": "diverge_hma_20",
+  "group": "ma_dist",
+  "kind": "event",
+  "description": "расхождение цены и HMA(20)"
+ },
+ {
+  "name": "rebound_hma_20",
+  "group": "ma_price",
+  "kind": "event",
+  "description": "откат к HMA(20) и закрытие выше"
+ },
+ {
+  "name": "p_above_hma_30",
+  "group": "ma_state",
+  "kind": "event",
+  "description": "цена выше HMA(30)"
+ },
+ {
+  "name": "reclaim_hma_30",
+  "group": "ma_cross",
+  "kind": "event",
+  "description": "возврат цены выше HMA(30)"
+ },
+ {
+  "name": "lose_hma_30",
+  "group": "ma_cross",
+  "kind": "event",
+  "description": "потеря уровня HMA(30)"
+ },
+ {
+  "name": "slope_up_hma_30",
+  "group": "ma_slope",
+  "kind": "event",
+  "description": "наклон HMA(30) вверх"
+ },
+ {
+  "name": "slope_dn_hma_30",
+  "group": "ma_slope",
+  "kind": "event",
+  "description": "наклон HMA(30) вниз"
+ },
+ {
+  "name": "turn_up_hma_30",
+  "group": "ma_slope",
+  "kind": "event",
+  "description": "изменение наклона HMA(30) вверх"
+ },
+ {
+  "name": "turn_dn_hma_30",
+  "group": "ma_slope",
+  "kind": "event",
+  "description": "изменение наклона HMA(30) вниз"
+ },
+ {
+  "name": "converge_hma_30",
+  "group": "ma_dist",
+  "kind": "event",
+  "description": "сближение цены и HMA(30)"
+ },
+ {
+  "name": "diverge_hma_30",
+  "group": "ma_dist",
+  "kind": "event",
+  "description": "расхождение цены и HMA(30)"
+ },
+ {
+  "name": "rebound_hma_30",
+  "group": "ma_price",
+  "kind": "event",
+  "description": "откат к HMA(30) и закрытие выше"
+ },
+ {
+  "name": "p_above_hma_50",
+  "group": "ma_state",
+  "kind": "event",
+  "description": "цена выше HMA(50)"
+ },
+ {
+  "name": "reclaim_hma_50",
+  "group": "ma_cross",
+  "kind": "event",
+  "description": "возврат цены выше HMA(50)"
+ },
+ {
+  "name": "lose_hma_50",
+  "group": "ma_cross",
+  "kind": "event",
+  "description": "потеря уровня HMA(50)"
+ },
+ {
+  "name": "slope_up_hma_50",
+  "group": "ma_slope",
+  "kind": "event",
+  "description": "наклон HMA(50) вверх"
+ },
+ {
+  "name": "slope_dn_hma_50",
+  "group": "ma_slope",
+  "kind": "event",
+  "description": "наклон HMA(50) вниз"
+ },
+ {
+  "name": "turn_up_hma_50",
+  "group": "ma_slope",
+  "kind": "event",
+  "description": "изменение наклона HMA(50) вверх"
+ },
+ {
+  "name": "turn_dn_hma_50",
+  "group": "ma_slope",
+  "kind": "event",
+  "description": "изменение наклона HMA(50) вниз"
+ },
+ {
+  "name": "converge_hma_50",
+  "group": "ma_dist",
+  "kind": "event",
+  "description": "сближение цены и HMA(50)"
+ },
+ {
+  "name": "diverge_hma_50",
+  "group": "ma_dist",
+  "kind": "event",
+  "description": "расхождение цены и HMA(50)"
+ },
+ {
+  "name": "rebound_hma_50",
+  "group": "ma_price",
+  "kind": "event",
+  "description": "откат к HMA(50) и закрытие выше"
+ },
+ {
+  "name": "p_above_hma_100",
+  "group": "ma_state",
+  "kind": "event",
+  "description": "цена выше HMA(100)"
+ },
+ {
+  "name": "reclaim_hma_100",
+  "group": "ma_cross",
+  "kind": "event",
+  "description": "возврат цены выше HMA(100)"
+ },
+ {
+  "name": "lose_hma_100",
+  "group": "ma_cross",
+  "kind": "event",
+  "description": "потеря уровня HMA(100)"
+ },
+ {
+  "name": "slope_up_hma_100",
+  "group": "ma_slope",
+  "kind": "event",
+  "description": "наклон HMA(100) вверх"
+ },
+ {
+  "name": "slope_dn_hma_100",
+  "group": "ma_slope",
+  "kind": "event",
+  "description": "наклон HMA(100) вниз"
+ },
+ {
+  "name": "turn_up_hma_100",
+  "group": "ma_slope",
+  "kind": "event",
+  "description": "изменение наклона HMA(100) вверх"
+ },
+ {
+  "name": "turn_dn_hma_100",
+  "group": "ma_slope",
+  "kind": "event",
+  "description": "изменение наклона HMA(100) вниз"
+ },
+ {
+  "name": "converge_hma_100",
+  "group": "ma_dist",
+  "kind": "event",
+  "description": "сближение цены и HMA(100)"
+ },
+ {
+  "name": "diverge_hma_100",
+  "group": "ma_dist",
+  "kind": "event",
+  "description": "расхождение цены и HMA(100)"
+ },
+ {
+  "name": "rebound_hma_100",
+  "group": "ma_price",
+  "kind": "event",
+  "description": "откат к HMA(100) и закрытие выше"
+ },
+ {
+  "name": "cross_up_sma_5_20",
+  "group": "ma_cross",
+  "kind": "event",
+  "description": "SMA(5) пересекает SMA(20) снизу вверх"
+ },
+ {
+  "name": "cross_dn_sma_5_20",
+  "group": "ma_cross",
+  "kind": "event",
+  "description": "SMA(5) пересекает SMA(20) сверху вниз"
+ },
+ {
+  "name": "cross_up_ema_5_20",
+  "group": "ma_cross",
+  "kind": "event",
+  "description": "EMA(5) пересекает EMA(20) снизу вверх"
+ },
+ {
+  "name": "cross_dn_ema_5_20",
+  "group": "ma_cross",
+  "kind": "event",
+  "description": "EMA(5) пересекает EMA(20) сверху вниз"
+ },
+ {
+  "name": "cross_up_wma_5_20",
+  "group": "ma_cross",
+  "kind": "event",
+  "description": "WMA(5) пересекает WMA(20) снизу вверх"
+ },
+ {
+  "name": "cross_dn_wma_5_20",
+  "group": "ma_cross",
+  "kind": "event",
+  "description": "WMA(5) пересекает WMA(20) сверху вниз"
+ },
+ {
+  "name": "cross_up_hma_5_20",
+  "group": "ma_cross",
+  "kind": "event",
+  "description": "HMA(5) пересекает HMA(20) снизу вверх"
+ },
+ {
+  "name": "cross_dn_hma_5_20",
+  "group": "ma_cross",
+  "kind": "event",
+  "description": "HMA(5) пересекает HMA(20) сверху вниз"
+ },
+ {
+  "name": "cross_up_sma_5_10",
+  "group": "ma_cross",
+  "kind": "event",
+  "description": "SMA(5) пересекает SMA(10) снизу вверх"
+ },
+ {
+  "name": "cross_dn_sma_5_10",
+  "group": "ma_cross",
+  "kind": "event",
+  "description": "SMA(5) пересекает SMA(10) сверху вниз"
+ },
+ {
+  "name": "cross_up_ema_5_10",
+  "group": "ma_cross",
+  "kind": "event",
+  "description": "EMA(5) пересекает EMA(10) снизу вверх"
+ },
+ {
+  "name": "cross_dn_ema_5_10",
+  "group": "ma_cross",
+  "kind": "event",
+  "description": "EMA(5) пересекает EMA(10) сверху вниз"
+ },
+ {
+  "name": "cross_up_wma_5_10",
+  "group": "ma_cross",
+  "kind": "event",
+  "description": "WMA(5) пересекает WMA(10) снизу вверх"
+ },
+ {
+  "name": "cross_dn_wma_5_10",
+  "group": "ma_cross",
+  "kind": "event",
+  "description": "WMA(5) пересекает WMA(10) сверху вниз"
+ },
+ {
+  "name": "cross_up_hma_5_10",
+  "group": "ma_cross",
+  "kind": "event",
+  "description": "HMA(5) пересекает HMA(10) снизу вверх"
+ },
+ {
+  "name": "cross_dn_hma_5_10",
+  "group": "ma_cross",
+  "kind": "event",
+  "description": "HMA(5) пересекает HMA(10) сверху вниз"
+ },
+ {
+  "name": "cross_up_sma_10_30",
+  "group": "ma_cross",
+  "kind": "event",
+  "description": "SMA(10) пересекает SMA(30) снизу вверх"
+ },
+ {
+  "name": "cross_dn_sma_10_30",
+  "group": "ma_cross",
+  "kind": "event",
+  "description": "SMA(10) пересекает SMA(30) сверху вниз"
+ },
+ {
+  "name": "cross_up_ema_10_30",
+  "group": "ma_cross",
+  "kind": "event",
+  "description": "EMA(10) пересекает EMA(30) снизу вверх"
+ },
+ {
+  "name": "cross_dn_ema_10_30",
+  "group": "ma_cross",
+  "kind": "event",
+  "description": "EMA(10) пересекает EMA(30) сверху вниз"
+ },
+ {
+  "name": "cross_up_wma_10_30",
+  "group": "ma_cross",
+  "kind": "event",
+  "description": "WMA(10) пересекает WMA(30) снизу вверх"
+ },
+ {
+  "name": "cross_dn_wma_10_30",
+  "group": "ma_cross",
+  "kind": "event",
+  "description": "WMA(10) пересекает WMA(30) сверху вниз"
+ },
+ {
+  "name": "cross_up_hma_10_30",
+  "group": "ma_cross",
+  "kind": "event",
+  "description": "HMA(10) пересекает HMA(30) снизу вверх"
+ },
+ {
+  "name": "cross_dn_hma_10_30",
+  "group": "ma_cross",
+  "kind": "event",
+  "description": "HMA(10) пересекает HMA(30) сверху вниз"
+ },
+ {
+  "name": "cross_up_sma_20_50",
+  "group": "ma_cross",
+  "kind": "event",
+  "description": "SMA(20) пересекает SMA(50) снизу вверх"
+ },
+ {
+  "name": "cross_dn_sma_20_50",
+  "group": "ma_cross",
+  "kind": "event",
+  "description": "SMA(20) пересекает SMA(50) сверху вниз"
+ },
+ {
+  "name": "cross_up_ema_20_50",
+  "group": "ma_cross",
+  "kind": "event",
+  "description": "EMA(20) пересекает EMA(50) снизу вверх"
+ },
+ {
+  "name": "cross_dn_ema_20_50",
+  "group": "ma_cross",
+  "kind": "event",
+  "description": "EMA(20) пересекает EMA(50) сверху вниз"
+ },
+ {
+  "name": "cross_up_wma_20_50",
+  "group": "ma_cross",
+  "kind": "event",
+  "description": "WMA(20) пересекает WMA(50) снизу вверх"
+ },
+ {
+  "name": "cross_dn_wma_20_50",
+  "group": "ma_cross",
+  "kind": "event",
+  "description": "WMA(20) пересекает WMA(50) сверху вниз"
+ },
+ {
+  "name": "cross_up_hma_20_50",
+  "group": "ma_cross",
+  "kind": "event",
+  "description": "HMA(20) пересекает HMA(50) снизу вверх"
+ },
+ {
+  "name": "cross_dn_hma_20_50",
+  "group": "ma_cross",
+  "kind": "event",
+  "description": "HMA(20) пересекает HMA(50) сверху вниз"
+ },
+ {
+  "name": "cross_up_sma_14_50",
+  "group": "ma_cross",
+  "kind": "event",
+  "description": "SMA(14) пересекает SMA(50) снизу вверх"
+ },
+ {
+  "name": "cross_dn_sma_14_50",
+  "group": "ma_cross",
+  "kind": "event",
+  "description": "SMA(14) пересекает SMA(50) сверху вниз"
+ },
+ {
+  "name": "cross_up_ema_14_50",
+  "group": "ma_cross",
+  "kind": "event",
+  "description": "EMA(14) пересекает EMA(50) снизу вверх"
+ },
+ {
+  "name": "cross_dn_ema_14_50",
+  "group": "ma_cross",
+  "kind": "event",
+  "description": "EMA(14) пересекает EMA(50) сверху вниз"
+ },
+ {
+  "name": "cross_up_wma_14_50",
+  "group": "ma_cross",
+  "kind": "event",
+  "description": "WMA(14) пересекает WMA(50) снизу вверх"
+ },
+ {
+  "name": "cross_dn_wma_14_50",
+  "group": "ma_cross",
+  "kind": "event",
+  "description": "WMA(14) пересекает WMA(50) сверху вниз"
+ },
+ {
+  "name": "cross_up_hma_14_50",
+  "group": "ma_cross",
+  "kind": "event",
+  "description": "HMA(14) пересекает HMA(50) снизу вверх"
+ },
+ {
+  "name": "cross_dn_hma_14_50",
+  "group": "ma_cross",
+  "kind": "event",
+  "description": "HMA(14) пересекает HMA(50) сверху вниз"
+ },
+ {
+  "name": "rsi7_cross_up_30",
+  "group": "rsi",
+  "kind": "event",
+  "description": "RSI7 выходит из перепроданности (30)"
+ },
+ {
+  "name": "rsi7_cross_up_50",
+  "group": "rsi",
+  "kind": "event",
+  "description": "RSI7 пересекает 50 вверх"
+ },
+ {
+  "name": "rsi7_rising",
+  "group": "rsi",
+  "kind": "event",
+  "description": "RSI7 растёт"
+ },
+ {
+  "name": "rsi7_falling",
+  "group": "rsi",
+  "kind": "event",
+  "description": "RSI7 падает"
+ },
+ {
+  "name": "rsi7_rev_up",
+  "group": "rsi",
+  "kind": "event",
+  "description": "разворот RSI7 вверх"
+ },
+ {
+  "name": "rsi7_accel_up",
+  "group": "rsi",
+  "kind": "event",
+  "description": "ускорение RSI7 (>= 5 пунктов за 3 свечи)"
+ },
+ {
+  "name": "rsi7_recovery",
+  "group": "rsi",
+  "kind": "event",
+  "description": "восстановление RSI7 после падения (мин 5 свечей < 35)"
+ },
+ {
+  "name": "rsi7_bull_div",
+  "group": "rsi",
+  "kind": "event",
+  "description": "бычья дивергенция RSI7 (трейлинг, без будущих свечей)"
+ },
+ {
+  "name": "rsi14_cross_up_30",
+  "group": "rsi",
+  "kind": "event",
+  "description": "RSI14 выходит из перепроданности (30)"
+ },
+ {
+  "name": "rsi14_cross_up_50",
+  "group": "rsi",
+  "kind": "event",
+  "description": "RSI14 пересекает 50 вверх"
+ },
+ {
+  "name": "rsi14_rising",
+  "group": "rsi",
+  "kind": "event",
+  "description": "RSI14 растёт"
+ },
+ {
+  "name": "rsi14_falling",
+  "group": "rsi",
+  "kind": "event",
+  "description": "RSI14 падает"
+ },
+ {
+  "name": "rsi14_rev_up",
+  "group": "rsi",
+  "kind": "event",
+  "description": "разворот RSI14 вверх"
+ },
+ {
+  "name": "rsi14_accel_up",
+  "group": "rsi",
+  "kind": "event",
+  "description": "ускорение RSI14 (>= 5 пунктов за 3 свечи)"
+ },
+ {
+  "name": "rsi14_recovery",
+  "group": "rsi",
+  "kind": "event",
+  "description": "восстановление RSI14 после падения (мин 5 свечей < 35)"
+ },
+ {
+  "name": "rsi14_bull_div",
+  "group": "rsi",
+  "kind": "event",
+  "description": "бычья дивергенция RSI14 (трейлинг, без будущих свечей)"
+ },
+ {
+  "name": "rsi_14",
+  "group": "rsi",
+  "kind": "numeric",
+  "description": "RSI14"
+ },
+ {
+  "name": "rsi_7",
+  "group": "rsi",
+  "kind": "numeric",
+  "description": "RSI7"
+ },
+ {
+  "name": "stoch_k_cross_d_up",
+  "group": "stoch",
+  "kind": "event",
+  "description": "Stoch %K пересекает %D снизу вверх"
+ },
+ {
+  "name": "stoch_k_lt20_rising",
+  "group": "stoch",
+  "kind": "event",
+  "description": "Stoch %K < 20 и растёт (выход из перепроданности)"
+ },
+ {
+  "name": "stoch_k_cross_up_20",
+  "group": "stoch",
+  "kind": "event",
+  "description": "Stoch %K пересекает 20 вверх"
+ },
+ {
+  "name": "stoch_k",
+  "group": "stoch",
+  "kind": "numeric",
+  "description": "Stoch %K"
+ },
+ {
+  "name": "cci_cross_up_m100",
+  "group": "cci",
+  "kind": "event",
+  "description": "CCI выходит из зоны -100"
+ },
+ {
+  "name": "cci_cross_up_0",
+  "group": "cci",
+  "kind": "event",
+  "description": "CCI пересекает 0 вверх"
+ },
+ {
+  "name": "cci_20",
+  "group": "cci",
+  "kind": "numeric",
+  "description": "CCI20"
+ },
+ {
+  "name": "wpr_cross_up_m80",
+  "group": "williams",
+  "kind": "event",
+  "description": "Williams %R выходит из перепроданности"
+ },
+ {
+  "name": "wpr_14",
+  "group": "williams",
+  "kind": "numeric",
+  "description": "Williams %R"
+ },
+ {
+  "name": "roc_cross_up_0",
+  "group": "roc",
+  "kind": "event",
+  "description": "ROC пересекает 0 вверх"
+ },
+ {
+  "name": "roc_10",
+  "group": "roc",
+  "kind": "numeric",
+  "description": "ROC10"
+ },
+ {
+  "name": "mom_cross_up_100",
+  "group": "momentum",
+  "kind": "event",
+  "description": "Momentum пересекает 100 вверх"
+ },
+ {
+  "name": "mom_10",
+  "group": "momentum",
+  "kind": "numeric",
+  "description": "Momentum10"
+ },
+ {
+  "name": "mfi_cross_up_20",
+  "group": "mfi",
+  "kind": "event",
+  "description": "MFI выходит из перепроданности"
+ },
+ {
+  "name": "mfi_lt20_rising",
+  "group": "mfi",
+  "kind": "event",
+  "description": "MFI < 20 и растёт"
+ },
+ {
+  "name": "mfi_14",
+  "group": "mfi",
+  "kind": "numeric",
+  "description": "MFI14"
+ },
+ {
+  "name": "macd_hist_cross_up_0",
+  "group": "macd",
+  "kind": "event",
+  "description": "MACD-гистограмма пересекает 0 вверх"
+ },
+ {
+  "name": "macd_cross_up_signal",
+  "group": "macd",
+  "kind": "event",
+  "description": "MACD пересекает сигнальную вверх"
+ },
+ {
+  "name": "macd_hist_turn_up",
+  "group": "macd",
+  "kind": "event",
+  "description": "гистограмма MACD меняет направление вверх"
+ },
+ {
+  "name": "macd_hist_gt_0",
+  "group": "macd",
+  "kind": "event",
+  "description": "гистограмма MACD > 0"
+ },
+ {
+  "name": "macd_hist_atr",
+  "group": "macd",
+  "kind": "numeric",
+  "description": "гистограмма MACD в ATR"
+ },
+ {
+  "name": "adx14_gt_20",
+  "group": "adx",
+  "kind": "event",
+  "description": "ADX14 > 20 (есть тренд)"
+ },
+ {
+  "name": "adx14_rising",
+  "group": "adx",
+  "kind": "event",
+  "description": "ADX14 растёт"
+ },
+ {
+  "name": "di_cross_up_14",
+  "group": "adx",
+  "kind": "event",
+  "description": "+DI пересекает -DI снизу вверх"
+ },
+ {
+  "name": "pdi_gt_ndi_14",
+  "group": "adx",
+  "kind": "event",
+  "description": "+DI выше -DI"
+ },
+ {
+  "name": "adx_14",
+  "group": "adx",
+  "kind": "numeric",
+  "description": "ADX14"
+ },
+ {
+  "name": "st_flip_up_10_3_0",
+  "group": "supertrend",
+  "kind": "event",
+  "description": "Supertrend(10,3.0) разворот вверх"
+ },
+ {
+  "name": "st_state_up_10_3_0",
+  "group": "supertrend",
+  "kind": "event",
+  "description": "Supertrend(10,3.0) в бычьем состоянии"
+ },
+ {
+  "name": "st_flip_up_14_2_0",
+  "group": "supertrend",
+  "kind": "event",
+  "description": "Supertrend(14,2.0) разворот вверх"
+ },
+ {
+  "name": "st_state_up_14_2_0",
+  "group": "supertrend",
+  "kind": "event",
+  "description": "Supertrend(14,2.0) в бычьем состоянии"
+ },
+ {
+  "name": "st_dist_14_2_0",
+  "group": "supertrend",
+  "kind": "numeric",
+  "description": "расстояние до линии Supertrend в ATR"
+ },
+ {
+  "name": "psar_flip_up",
+  "group": "psar",
+  "kind": "event",
+  "description": "Parabolic SAR разворот вверх"
+ },
+ {
+  "name": "psar_state_up",
+  "group": "psar",
+  "kind": "event",
+  "description": "SAR под ценой (бычье состояние)"
+ },
+ {
+  "name": "aroon_cross_up",
+  "group": "aroon",
+  "kind": "event",
+  "description": "Aroon Up пересекает Aroon Down вверх"
+ },
+ {
+  "name": "aroon_up_gt_70",
+  "group": "aroon",
+  "kind": "event",
+  "description": "Aroon Up > 70"
+ },
+ {
+  "name": "bo_high_20",
+  "group": "donchian",
+  "kind": "event",
+  "description": "пробой верхней границы Donchian(20)"
+ },
+ {
+  "name": "bo_low_20",
+  "group": "donchian",
+  "kind": "event",
+  "description": "пробой нижней границы Donchian(20)"
+ },
+ {
+  "name": "dc_mid_reclaim_20",
+  "group": "donchian",
+  "kind": "event",
+  "description": "возврат выше середины Donchian(20)"
+ },
+ {
+  "name": "donch_pos_20",
+  "group": "donchian",
+  "kind": "numeric",
+  "description": "положение в канале Donchian(20) 0..1"
+ },
+ {
+  "name": "bo_high_40",
+  "group": "donchian",
+  "kind": "event",
+  "description": "пробой верхней границы Donchian(40)"
+ },
+ {
+  "name": "bo_low_40",
+  "group": "donchian",
+  "kind": "event",
+  "description": "пробой нижней границы Donchian(40)"
+ },
+ {
+  "name": "dc_mid_reclaim_40",
+  "group": "donchian",
+  "kind": "event",
+  "description": "возврат выше середины Donchian(40)"
+ },
+ {
+  "name": "atr7_expanding",
+  "group": "volatility",
+  "kind": "event",
+  "description": "ATR7 расширяется"
+ },
+ {
+  "name": "atr7_contracting",
+  "group": "volatility",
+  "kind": "event",
+  "description": "ATR7 сжимается"
+ },
+ {
+  "name": "atr7_ratio_hi",
+  "group": "volatility",
+  "kind": "event",
+  "description": "ATR7 >= 130% среднего"
+ },
+ {
+  "name": "atr7_ratio_lo",
+  "group": "volatility",
+  "kind": "event",
+  "description": "ATR7 <= 80% среднего"
+ },
+ {
+  "name": "atr14_expanding",
+  "group": "volatility",
+  "kind": "event",
+  "description": "ATR14 расширяется"
+ },
+ {
+  "name": "atr14_contracting",
+  "group": "volatility",
+  "kind": "event",
+  "description": "ATR14 сжимается"
+ },
+ {
+  "name": "atr14_ratio_hi",
+  "group": "volatility",
+  "kind": "event",
+  "description": "ATR14 >= 130% среднего"
+ },
+ {
+  "name": "atr14_ratio_lo",
+  "group": "volatility",
+  "kind": "event",
+  "description": "ATR14 <= 80% среднего"
+ },
+ {
+  "name": "atr_ratio_14",
+  "group": "volatility",
+  "kind": "numeric",
+  "description": "ATR14 к среднему за 100"
+ },
+ {
+  "name": "atr21_expanding",
+  "group": "volatility",
+  "kind": "event",
+  "description": "ATR21 расширяется"
+ },
+ {
+  "name": "atr21_contracting",
+  "group": "volatility",
+  "kind": "event",
+  "description": "ATR21 сжимается"
+ },
+ {
+  "name": "atr21_ratio_hi",
+  "group": "volatility",
+  "kind": "event",
+  "description": "ATR21 >= 130% среднего"
+ },
+ {
+  "name": "atr21_ratio_lo",
+  "group": "volatility",
+  "kind": "event",
+  "description": "ATR21 <= 80% среднего"
+ },
+ {
+  "name": "atr_pct_lo",
+  "group": "volatility",
+  "kind": "event",
+  "description": "ATR% в нижних 20% за 200 свечей"
+ },
+ {
+  "name": "atr_pct_hi",
+  "group": "volatility",
+  "kind": "event",
+  "description": "ATR% в верхних 20% за 200 свечей"
+ },
+ {
+  "name": "atr14_pct",
+  "group": "volatility",
+  "kind": "numeric",
+  "description": "ATR14 в % цены"
+ },
+ {
+  "name": "bb_squeeze",
+  "group": "bollinger",
+  "kind": "event",
+  "description": "сжатие полос BB20 (ширина <= 20-перцентиля за 100)"
+ },
+ {
+  "name": "bb_squeeze_break_up",
+  "group": "bollinger",
+  "kind": "event",
+  "description": "пробой верхней полосы BB20 после сжатия"
+ },
+ {
+  "name": "bb_close_above_upper",
+  "group": "bollinger",
+  "kind": "event",
+  "description": "закрытие выше верхней полосы BB20"
+ },
+ {
+  "name": "bb_lower_reclaim",
+  "group": "bollinger",
+  "kind": "event",
+  "description": "возврат цены выше нижней полосы BB20"
+ },
+ {
+  "name": "bb_width_lo",
+  "group": "bollinger",
+  "kind": "event",
+  "description": "ширина BB20 ниже 80% средней"
+ },
+ {
+  "name": "bb_width_expand",
+  "group": "bollinger",
+  "kind": "event",
+  "description": "расширение ширины BB20"
+ },
+ {
+  "name": "bb_posb",
+  "group": "bollinger",
+  "kind": "numeric",
+  "description": "положение цены в BB20 (0..1)"
+ },
+ {
+  "name": "range_expansion",
+  "group": "volatility",
+  "kind": "event",
+  "description": "расширение диапазона свечи (>= 1.5 среднего)"
+ },
+ {
+  "name": "range_contraction",
+  "group": "volatility",
+  "kind": "event",
+  "description": "сжатие диапазона свечи (<= 0.6 среднего)"
+ },
+ {
+  "name": "rv_cross_up",
+  "group": "volatility",
+  "kind": "event",
+  "description": "краткосрочная волатильность пересекает долгосрочную вверх"
+ },
+ {
+  "name": "rv12",
+  "group": "volatility",
+  "kind": "numeric",
+  "description": "реализованная волатильность 12 свечей"
+ },
+ {
+  "name": "rv48",
+  "group": "volatility",
+  "kind": "numeric",
+  "description": "реализованная волатильность 48 свечей"
+ },
+ {
+  "name": "kc_break_up",
+  "group": "keltner",
+  "kind": "event",
+  "description": "пробой верхней границы Keltner"
+ },
+ {
+  "name": "rvol20_ge_1_2",
+  "group": "volume",
+  "kind": "event",
+  "description": "RVOL20 >= 1.2"
+ },
+ {
+  "name": "rvol20_ge_1_5",
+  "group": "volume",
+  "kind": "event",
+  "description": "RVOL20 >= 1.5"
+ },
+ {
+  "name": "rvol20_ge_2_0",
+  "group": "volume",
+  "kind": "event",
+  "description": "RVOL20 >= 2.0"
+ },
+ {
+  "name": "rvol50_ge_1_5",
+  "group": "volume",
+  "kind": "event",
+  "description": "RVOL50 >= 1.5"
+ },
+ {
+  "name": "rvol_dry",
+  "group": "volume",
+  "kind": "event",
+  "description": "сухой объём (RVOL20 < 0.5)"
+ },
+ {
+  "name": "rvol_20",
+  "group": "volume",
+  "kind": "numeric",
+  "description": "RVOL20"
+ },
+ {
+  "name": "rvol_50",
+  "group": "volume",
+  "kind": "numeric",
+  "description": "RVOL50"
+ },
+ {
+  "name": "vol_z_hi",
+  "group": "volume",
+  "kind": "event",
+  "description": "z-score объёма >= 2"
+ },
+ {
+  "name": "vol_z",
+  "group": "volume",
+  "kind": "numeric",
+  "description": "z-score объёма"
+ },
+ {
+  "name": "srvol_ge_1_5",
+  "group": "volume",
+  "kind": "event",
+  "description": "объём >= 1.5 типичного объёма этого времени суток (PROXY)"
+ },
+ {
+  "name": "srvol_ge_2_0",
+  "group": "volume",
+  "kind": "event",
+  "description": "объём >= 2.0 типичного объёма этого времени суток (PROXY)"
+ },
+ {
+  "name": "srvol_20",
+  "group": "volume",
+  "kind": "numeric",
+  "description": "PROXY сезонный RVOL (к среднему того же времени за ~20 дней)"
+ },
+ {
+  "name": "obv_slope_up",
+  "group": "volume",
+  "kind": "event",
+  "description": "OBV растёт (наклон вверх)"
+ },
+ {
+  "name": "above_vwap",
+  "group": "volume",
+  "kind": "event",
+  "description": "цена выше VWAP дня"
+ },
+ {
+  "name": "vwap_reclaim",
+  "group": "volume",
+  "kind": "event",
+  "description": "возврат цены выше VWAP"
+ },
+ {
+  "name": "below_vwap_deep",
+  "group": "volume",
+  "kind": "event",
+  "description": "цена ниже VWAP более чем на 1.5 ATR"
+ },
+ {
+  "name": "vwap_dist_atr",
+  "group": "volume",
+  "kind": "numeric",
+  "description": "расстояние до VWAP в ATR"
+ },
+ {
+  "name": "cum_vol_new_max",
+  "group": "volume",
+  "kind": "event",
+  "description": "накопленный дневной объём выше максимума того же времени за 10 дней"
+ },
+ {
+  "name": "vol_rising3",
+  "group": "volume",
+  "kind": "event",
+  "description": "объём растёт 3 свечи подряд"
+ },
+ {
+  "name": "p_up_vol_up",
+  "group": "volume",
+  "kind": "event",
+  "description": "рост цены при росте объёма"
+ },
+ {
+  "name": "p_up_vol_dn",
+  "group": "volume",
+  "kind": "event",
+  "description": "рост цены при падении объёма"
+ },
+ {
+  "name": "green_rvol",
+  "group": "volume",
+  "kind": "event",
+  "description": "зелёная свеча с RVOL20 >= 1.5"
+ },
+ {
+  "name": "red_rvol",
+  "group": "volume",
+  "kind": "event",
+  "description": "красная свеча с RVOL20 >= 2"
+ },
+ {
+  "name": "body_atr",
+  "group": "candle",
+  "kind": "numeric",
+  "description": "тело свечи в ATR"
+ },
+ {
+  "name": "range_atr",
+  "group": "candle",
+  "kind": "numeric",
+  "description": "диапазон свечи в ATR"
+ },
+ {
+  "name": "close_pos",
+  "group": "candle",
+  "kind": "numeric",
+  "description": "положение закрытия в диапазоне"
+ },
+ {
+  "name": "up_shadow_atr",
+  "group": "candle",
+  "kind": "numeric",
+  "description": "верхняя тень в ATR"
+ },
+ {
+  "name": "dn_shadow_atr",
+  "group": "candle",
+  "kind": "numeric",
+  "description": "нижняя тень в ATR"
+ },
+ {
+  "name": "c_green",
+  "group": "candle",
+  "kind": "event",
+  "description": "зелёная свеча (Close > Open)"
+ },
+ {
+  "name": "c_red",
+  "group": "candle",
+  "kind": "event",
+  "description": "красная свеча"
+ },
+ {
+  "name": "c_doji",
+  "group": "candle",
+  "kind": "event",
+  "description": "доджи (тело < 0.1 ATR)"
+ },
+ {
+  "name": "c_small_body",
+  "group": "candle",
+  "kind": "event",
+  "description": "маленькое тело (< 0.3 ATR)"
+ },
+ {
+  "name": "c_large_body_green",
+  "group": "candle",
+  "kind": "event",
+  "description": "зелёная свеча с большим телом (> 1.2 ATR)"
+ },
+ {
+  "name": "c_upper_shadow_long",
+  "group": "candle",
+  "kind": "event",
+  "description": "длинная верхняя тень (>= 60% диапазона)"
+ },
+ {
+  "name": "c_lower_shadow_long",
+  "group": "candle",
+  "kind": "event",
+  "description": "длинная нижняя тень (>= 60% диапазона)"
+ },
+ {
+  "name": "p_hammer",
+  "group": "pattern",
+  "kind": "event",
+  "description": "молот (нижняя тень >= 2x верхней, >= 50% диапазона, закрытие в верхней половине)"
+ },
+ {
+  "name": "p_long_lower_shadow",
+  "group": "pattern",
+  "kind": "event",
+  "description": "длинная нижняя тень"
+ },
+ {
+  "name": "p_bull_engulfing",
+  "group": "pattern",
+  "kind": "event",
+  "description": "бычье поглощение"
+ },
+ {
+  "name": "p_inside_bar",
+  "group": "pattern",
+  "kind": "event",
+  "description": "внутренний бар"
+ },
+ {
+  "name": "p_outside_bar",
+  "group": "pattern",
+  "kind": "event",
+  "description": "внешний бар"
+ },
+ {
+  "name": "p_small_series_3",
+  "group": "pattern",
+  "kind": "event",
+  "description": "серия из 3 маленьких свечей"
+ },
+ {
+  "name": "p_large_series_3",
+  "group": "pattern",
+  "kind": "event",
+  "description": "серия из 3 больших свечей"
+ },
+ {
+  "name": "p_range_expansion",
+  "group": "pattern",
+  "kind": "event",
+  "description": "расширение диапазона"
+ },
+ {
+  "name": "p_range_contraction",
+  "group": "pattern",
+  "kind": "event",
+  "description": "сжатие диапазона"
+ },
+ {
+  "name": "p_bo_prev_high",
+  "group": "pattern",
+  "kind": "event",
+  "description": "пробой максимума предыдущей свечи"
+ },
+ {
+  "name": "p_bo_high_10",
+  "group": "pattern",
+  "kind": "event",
+  "description": "пробой максимума последних 10 свечей"
+ },
+ {
+  "name": "p_bo_high_20",
+  "group": "pattern",
+  "kind": "event",
+  "description": "пробой максимума последних 20 свечей"
+ },
+ {
+  "name": "p_false_break_dn",
+  "group": "pattern",
+  "kind": "event",
+  "description": "ложный пробой вниз (low ниже минимума 20 свечей, close выше)"
+ },
+ {
+  "name": "p_reclaim_local_min",
+  "group": "pattern",
+  "kind": "event",
+  "description": "возврат выше локального минимума 5 свечей"
+ },
+ {
+  "name": "p_higher_highs_3",
+  "group": "pattern",
+  "kind": "event",
+  "description": "3 повышающихся максимума"
+ },
+ {
+  "name": "p_higher_lows_3",
+  "group": "pattern",
+  "kind": "event",
+  "description": "3 повышающихся минимума"
+ },
+ {
+  "name": "c_close_pos_hi",
+  "group": "candle",
+  "kind": "event",
+  "description": "закрытие в верхних 20% диапазона"
+ },
+ {
+  "name": "c_close_pos_lo",
+  "group": "candle",
+  "kind": "event",
+  "description": "закрытие в нижних 20% диапазона"
+ },
+ {
+  "name": "gap_up",
+  "group": "candle",
+  "kind": "event",
+  "description": "гэп вверх между свечами"
+ },
+ {
+  "name": "gap_dn",
+  "group": "candle",
+  "kind": "event",
+  "description": "гэп вниз между свечами"
+ },
+ {
+  "name": "ret_6",
+  "group": "context",
+  "kind": "numeric",
+  "description": "доходность последних 6 свечей (30 мин)"
+ },
+ {
+  "name": "ret_12",
+  "group": "context",
+  "kind": "numeric",
+  "description": "доходность последних 12 свечей (1 ч)"
+ },
+ {
+  "name": "ret_48",
+  "group": "context",
+  "kind": "numeric",
+  "description": "доходность последних 48 свечей (4 ч)"
+ },
+ {
+  "name": "mtf15_up_trend",
+  "group": "mtf",
+  "kind": "event",
+  "description": "15m: восходящий тренд (close > EMA20 и EMA растёт)"
+ },
+ {
+  "name": "mtf15_dn_trend",
+  "group": "mtf",
+  "kind": "event",
+  "description": "15m: нисходящий тренд"
+ },
+ {
+  "name": "mtf15_rsi_lt_40",
+  "group": "mtf",
+  "kind": "event",
+  "description": "15m: RSI14 < 40"
+ },
+ {
+  "name": "mtf15_rsi_gt_60",
+  "group": "mtf",
+  "kind": "event",
+  "description": "15m: RSI14 > 60"
+ },
+ {
+  "name": "mtf15_adx_trend",
+  "group": "mtf",
+  "kind": "event",
+  "description": "15m: ADX > 20 и +DI > -DI"
+ },
+ {
+  "name": "mtf15_squeeze",
+  "group": "mtf",
+  "kind": "event",
+  "description": "15m: сжатие BB"
+ },
+ {
+  "name": "mtf15_donch_hi",
+  "group": "mtf",
+  "kind": "event",
+  "description": "15m: цена в верхних 20% канала Donchian(20)"
+ },
+ {
+  "name": "mtf15_donch_lo",
+  "group": "mtf",
+  "kind": "event",
+  "description": "15m: цена в нижних 20% канала Donchian(20)"
+ },
+ {
+  "name": "mtf15_ret4_up",
+  "group": "mtf",
+  "kind": "event",
+  "description": "15m: рост за последние 4 бара этого ТФ"
+ },
+ {
+  "name": "mtf15_rsi",
+  "group": "mtf",
+  "kind": "numeric",
+  "description": "15m: RSI14 последней закрытой свечи"
+ },
+ {
+  "name": "mtf15_dist_atr",
+  "group": "mtf",
+  "kind": "numeric",
+  "description": "15m: расстояние до EMA20 в ATR этого ТФ"
+ },
+ {
+  "name": "mtf15_ret4",
+  "group": "mtf",
+  "kind": "numeric",
+  "description": "15m: доходность последних 4 баров"
+ },
+ {
+  "name": "mtf30_up_trend",
+  "group": "mtf",
+  "kind": "event",
+  "description": "30m: восходящий тренд (close > EMA20 и EMA растёт)"
+ },
+ {
+  "name": "mtf30_dn_trend",
+  "group": "mtf",
+  "kind": "event",
+  "description": "30m: нисходящий тренд"
+ },
+ {
+  "name": "mtf30_rsi_lt_40",
+  "group": "mtf",
+  "kind": "event",
+  "description": "30m: RSI14 < 40"
+ },
+ {
+  "name": "mtf30_rsi_gt_60",
+  "group": "mtf",
+  "kind": "event",
+  "description": "30m: RSI14 > 60"
+ },
+ {
+  "name": "mtf30_adx_trend",
+  "group": "mtf",
+  "kind": "event",
+  "description": "30m: ADX > 20 и +DI > -DI"
+ },
+ {
+  "name": "mtf30_squeeze",
+  "group": "mtf",
+  "kind": "event",
+  "description": "30m: сжатие BB"
+ },
+ {
+  "name": "mtf30_donch_hi",
+  "group": "mtf",
+  "kind": "event",
+  "description": "30m: цена в верхних 20% канала Donchian(20)"
+ },
+ {
+  "name": "mtf30_donch_lo",
+  "group": "mtf",
+  "kind": "event",
+  "description": "30m: цена в нижних 20% канала Donchian(20)"
+ },
+ {
+  "name": "mtf30_ret4_up",
+  "group": "mtf",
+  "kind": "event",
+  "description": "30m: рост за последние 4 бара этого ТФ"
+ },
+ {
+  "name": "mtf30_rsi",
+  "group": "mtf",
+  "kind": "numeric",
+  "description": "30m: RSI14 последней закрытой свечи"
+ },
+ {
+  "name": "mtf30_dist_atr",
+  "group": "mtf",
+  "kind": "numeric",
+  "description": "30m: расстояние до EMA20 в ATR этого ТФ"
+ },
+ {
+  "name": "mtf30_ret4",
+  "group": "mtf",
+  "kind": "numeric",
+  "description": "30m: доходность последних 4 баров"
+ }
+]

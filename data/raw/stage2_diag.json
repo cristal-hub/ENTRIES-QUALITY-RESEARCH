@@ -1,0 +1,51 @@
+{
+ "symbol": "VKCO",
+ "figi": "TCS00A106YF0",
+ "class_code": "TQBR",
+ "instrument_uid": null,
+ "lot": 1,
+ "exchange": "moex_mrng_evng_e_wknd_dlr",
+ "name": "ВК",
+ "interval": "CANDLE_INTERVAL_5_MIN",
+ "api_base": "sandbox-invest-public-api.tbank.ru:443 (только рыночные данные)",
+ "probe_dates_are_trading_days_confirmed_by_candles": true,
+ "probes": {
+  "fresh": {
+   "window_msk": [
+    "2026-12-17",
+    "2026-12-19"
+   ],
+   "ok": true,
+   "candles": 620,
+   "first_candle_msk": "2026-12-17T06:55:00+03:00",
+   "last_candle_msk": "2026-12-19T23:45:00+03:00",
+   "pages": 1,
+   "error": null
+  },
+  "year_ago": {
+   "window_msk": [
+    "2025-12-17",
+    "2025-12-19"
+   ],
+   "ok": true,
+   "candles": 600,
+   "first_candle_msk": "2025-12-17T06:55:00+03:00",
+   "last_candle_msk": "2025-12-19T23:45:00+03:00",
+   "pages": 1,
+   "error": null
+  },
+  "two_years_ago": {
+   "window_msk": [
+    "2024-12-17",
+    "2024-12-19"
+   ],
+   "ok": true,
+   "candles": 588,
+   "first_candle_msk": "2024-12-17T07:00:00+03:00",
+   "last_candle_msk": "2024-12-19T23:45:00+03:00",
+   "pages": 1,
+   "error": null
+  }
+ },
+ "all_probes_ok": true
+}

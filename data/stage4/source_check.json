@@ -1,0 +1,49 @@
+{
+ "file": "/home/z/my-project/entries-quality-research/data/stage3/source_VKCO_5m.csv",
+ "sha256": "5ed41de0eb5e203c2682adc9a32c61a2c99a5798eb4af5a1af489ce81571de3e",
+ "sha256_expected_stage2": "5ed41de0eb5e203c2682adc9a32c61a2c99a5798eb4af5a1af489ce81571de3e",
+ "sha256_match": true,
+ "n_rows_raw": 145564,
+ "columns": [
+  "timestamp",
+  "open",
+  "high",
+  "low",
+  "close",
+  "volume"
+ ],
+ "n_duplicate_timestamps": 0,
+ "tz_of_timestamps": "UTC",
+ "range_msk": [
+  "2024-12-22 05:45:00+03:00",
+  "2026-12-22 14:45:00+03:00"
+ ],
+ "n_inconsistent_ohlc": 0,
+ "n_zero_or_neg_price": 0,
+ "n_nan": 0,
+ "n_negative_volume": 0,
+ "n_weekend_rows": 44468,
+ "n_out_of_window_rows": 66701,
+ "n_trading_days_with_bars": 520,
+ "n_bars_after_window_filter": 78863,
+ "n_empty_weekdays": 2,
+ "empty_weekdays": [
+  "2025-01-01",
+  "2026-01-01"
+ ],
+ "n_expected_slots": 153,
+ "n_low_coverage_days_lt_half": 1,
+ "low_coverage_days": [
+  {
+   "date": "2026-12-22",
+   "bars": 58
+  }
+ ],
+ "bars_per_day_min": 58,
+ "bars_per_day_p05": 134.8,
+ "bars_per_day_median": 153.0,
+ "bars_per_day_max": 156,
+ "n_intra_session_gaps_total": 1317,
+ "n_days_with_intra_gaps": 58,
+ "no_synthetic_fill": true
+}

@@ -1,0 +1,11 @@
+{
+ "done": true,
+ "n_events": 3127,
+ "verdict": "Гипотеза НЕ подтверждена",
+ "n_trades_by_variant": {
+  "exit_5": 3054,
+  "exit_15": 2164,
+  "exit_30": 1754,
+  "stop_atr1": 1975
+ }
+}

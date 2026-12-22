@@ -1,0 +1,32 @@
+{
+ "done": true,
+ "n_hypotheses": 680,
+ "n_candidates": 12,
+ "level4_allowed": false,
+ "ml_best": "hgb",
+ "events": {
+  "n_green_series": 12257,
+  "n_growth_catalog": 125910,
+  "n_grid": 108
+ },
+ "session": {
+  "n_raw_rows": 145564,
+  "n_rows_after_filter": 78863,
+  "n_trading_days": 520,
+  "n_full_days": 490,
+  "n_short_days": 30,
+  "n_weekend_rows_excluded": 44468,
+  "n_out_of_window_rows_excluded": 22233,
+  "n_empty_weekdays_excluded": 2,
+  "expected_slots_count": 153,
+  "n_days_with_intra_gaps": 58,
+  "n_intra_gaps_total": 1317,
+  "incomplete_last_day": "2026-12-22",
+  "first_day": "2024-12-23",
+  "last_day": "2026-12-22",
+  "sha256_verified": "5ed41de0eb5e203c2682adc9a32c61a2c99a5798eb4af5a1af489ce81571de3e",
+  "n_bars_15m": 24769,
+  "n_bars_30m": 12355,
+  "n_days_main": 490
+ }
+}

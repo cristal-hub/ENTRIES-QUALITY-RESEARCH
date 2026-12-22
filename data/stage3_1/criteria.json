@@ -1,0 +1,47 @@
+{
+ "conditions": {
+  "c1_advantage_vs_control": {
+   "rule": "uplift_mean > 0 и q_fdr < 0.10 (семейство event_vs_control)",
+   "uplift_mean_full": 5.550613081062219e-05,
+   "value": true
+  },
+  "c2_positive_after_costs": {
+   "rule": "mean net_30 > 0 на ISVAL (события)",
+   "value": false,
+   "mean_net_isval": -0.0014368458876881833
+  },
+  "c3_not_few_days": {
+   "rule": "доля прибыли топ-5 дней <= 0.5",
+   "value": true,
+   "top5_day_profit_share": null,
+   "note": "итоговый результат отрицательный, концентрация прибыли неприменима"
+  },
+  "c4_stable_periods": {
+   "rule": "доля месяцев с положительной средней net >= 0.6",
+   "value": false,
+   "month_pos_share": 0.0
+  },
+  "c5_no_lookahead": {
+   "rule": "автотесты каузальности признаков пройдены (test_stage31.py)",
+   "value": true
+  },
+  "c6_enough_obs": {
+   "rule": "n >= 100, дней >= 60, месяцев >= 6",
+   "n_isval": 2350,
+   "days_isval": 383,
+   "months_isval": 20,
+   "value": true
+  }
+ },
+ "verdict": "Гипотеза НЕ подтверждена",
+ "n_events_all": 2897,
+ "days_all": 477,
+ "fdr_event_vs_control": {
+  "H5_full": 3.113708233600173e-05,
+  "H5_down_only": 1.3423198217403926e-06,
+  "H15_full": 0.00043131690014778135,
+  "H15_down_only": 0.0004701998944207015,
+  "H30_full": 0.00417338397085232,
+  "H30_down_only": 0.0005971753481945946
+ }
+}

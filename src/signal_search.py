@@ -188,10 +188,8 @@ def movement_study(panel: pd.DataFrame, cfg: dict) -> dict:
         fut_low = pd.Series(low).rolling(h).min().shift(-h).values
         rise = fut_high / close - 1.0
         fall = fut_low / close - 1.0
-        pct_thr = tuple(cfg.get("movement_pct_thresholds", (0.01, 0.02, 0.03, 0.05)))
-        atr_thr = tuple(cfg.get("movement_atr_mults", (1.0, 2.0, 3.0, 5.0)))
-        thresholds = [("pct", x, ret >= x) for x in pct_thr]
-        thresholds += [("atr", k, (fut_close - close) >= k * atr14) for k in atr_thr]
+        thresholds = [("pct", t, ret >= t) for t in (0.01, 0.02, 0.03, 0.05)]
+        thresholds += [("atr", k, (fut_close - close) >= k * atr14) for k in (1.0, 2.0, 3.0, 5.0)]
         for kind, thr, strong in thresholds:
             strong = np.where(np.isnan(ret), False, strong)
             starts = strong & ~np.roll(strong, 1)

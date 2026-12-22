@@ -1,0 +1,111 @@
+{
+  "stage": "3.1",
+  "title": "Корректирующее исследование отскоков после пробоя локального минимума",
+  "symbol": "VKCO",
+  "source": {
+    "file": "data/stage3/source_VKCO_5m.csv",
+    "sha256_meta": "data/raw/meta_5m.json (ключ csv_sha256, Stage 2)",
+    "expected_sha256": "5ed41de0eb5e203c2682adc9a32c61a2c99a5798eb4af5a1af489ce81571de3e",
+    "note": "Данные не скачиваются повторно и не модифицируются; используется кэш Stage 3 (panel_5m.parquet, features.parquet, splits.parquet), построенный по этому же файлу."
+  },
+  "event": {
+    "definition": "Сигнальная свеча t: close[t] < min(low[t-20..t-1]) (Donchian(20) со сдвигом 1, определение Stage 3, признак bo_low_20). Все величины измеряются по ЗАКРЫТЫМ свечам; вход не раньше open следующей свечи.",
+    "primary": "bo_low_20",
+    "secondary_variants": ["bo_low_40", "bo_low_20_fresh10"],
+    "bo_low_20_fresh10": "bo_low_20 и не было bo_low_20 в предыдущих 10 свечах (проверка кластеризации повторных пробоев)",
+    "windows_fixed_before_results": [20, 40],
+    "event_columns_saved": [
+      "dt", "date", "slot_min", "split", "close", "entry_price",
+      "bo_depth_atr (dc_l20 - close)/ATR14", "bo_depth_pct",
+      "prior_ret_12 (12 свечей)", "prior_ret_6", "decline_from_max48",
+      "decline_streak (число подряд убывающих close)", "red_streak (подряд красных)",
+      "rvol_20", "srvol_20 (rvol к тому же времени суток)", "vol_z",
+      "body_atr", "dn_shadow_atr", "close_pos", "atr14_pct", "atr_ratio_14",
+      "prior_dir (по доходности 6 свечей)", "tod_bucket", "weekday",
+      "cum_vol_new_max", "green_count_6"
+    ]
+  },
+  "outcomes": {
+    "horizons_min": [5, 15, 30],
+    "primary_horizon_min": 30,
+    "entry_rule": "open следующей доступной свечи того же дня после сигнальной (entry_price из разметки Stage 3)",
+    "validity": "окно горизонта целиком внутри торгового дня без пропусков слотов (label_valid_H из Stage 3); иначе событие исключается из расчёта на этом горизонте",
+    "classes": {
+      "success": "net_H > 0 (после издержек положительно)",
+      "weak_bounce": "net_H <= 0 И MFE_H >= round_cost (восстановление достигало уровня покрытия издержек, но удержание до горизонта убыточно)",
+      "continuation": "net_H <= 0 И MFE_H < round_cost И MAE_H <= -round_cost/2 (цена продолжила снижаться: ход против входа >= половины круговой стоимости, без значимого восстановления)",
+      "undefined": "остальные исходы",
+      "precedence": "success > weak_bounce > continuation > undefined",
+      "round_cost": "мультипликативно (1-0.0007)/(1+0.0007)-1 = 0.001399 (0.14%)",
+      "cont_level": "round_cost/2 = 0.0007"
+    },
+    "conservative_intrabar": "MFE/MAE считаются по [вход..выход] включительно; при одновременном достижении уровней в одной свече приоритет неблагоприятного"
+  },
+  "costs": {
+    "commission_buy": 0.0005,
+    "commission_sell": 0.0005,
+    "slippage_side": 0.0002,
+    "stress_multipliers": [1.5, 2.0],
+    "note": "сторона = комиссия + проскальзывание = 0.07%; стресс множит только проскальзывание (конвенция Stage 3)"
+  },
+  "control": {
+    "match_keys": ["tod_bucket", "weekday", "vol_tercile", "prior_dir"],
+    "vol_tercile_basis": "atr14_pct, границы терцилей по IS (как в Stage 3)",
+    "pool_exclusions": "все строки-события bo_low_20 и bo_low_40 исключены из контрольного пула",
+    "variants": {
+      "full": "сопоставление по всем 4 ключам из не-событийных строк",
+      "down_only": "то же, пул ограничен prior_dir == down (сопоставимые нисходящие условия)"
+    },
+    "sample_mult": 3,
+    "max_sample": 8000,
+    "seed": 42
+  },
+  "stats": {
+    "bootstrap_iters": 600,
+    "bootstrap_block": "торговый день",
+    "seed": 42,
+    "mwu_min_n": 10,
+    "fdr_families": {
+      "event_vs_control": "2 контроля x 3 горизонта x 3 метрики = 18 тестов",
+      "features_success_vs_cont": "непрерывные признаки, контраст success vs continuation",
+      "features_success_vs_rest": "контраст success vs (weak+continuation+undefined)"
+    }
+  },
+  "features_continuous": [
+    "ret_12", "drop_speed", "red_streak",
+    "rvol_20", "vol_z", "srvol_20", "body_atr", "dn_shadow_atr", "close_pos",
+    "atr14_pct", "atr_ratio_14", "bo_depth_atr", "decline_from_max48",
+    "decline_streak", "lower_wick_share",
+    "green_count_6"
+  ],
+  "features_binary": ["bo_fresh10", "rvol_ge_2", "cum_vol_new_max", "srvol_ge_2"],
+  "bins": "терцили каждого непрерывного признака по событиям IS; P(success) по бинам на ISVAL и OOS без переобучения",
+  "tradesim": {
+    "variants": [
+      {"id": "exit_5", "rule": "выход по close через 5 минут (1 свеча после входа)"},
+      {"id": "exit_15", "rule": "выход по close через 15 минут"},
+      {"id": "exit_30", "rule": "выход по close через 30 минут"},
+      {"id": "stop_atr1", "rule": "стоп = entry - 1.0*ATR14 сигнальной свечи; выход по стопу (при гэпе - по open, если open хуже стопа); иначе по close последней свечи дня (только интрадей)"}
+    ],
+    "rules": "одна открытая позиция одновременно; пересекающиеся сигналы пропускаются; издержки на обе стороны; внутрисвечная неопределённость консервативно (стоп раньше времени)",
+    "no_optimization": "стопы/тейки не оптимизируются на истории"
+  },
+  "splits": {
+    "source": "splits.parquet Stage 3 (хронологическое деление торговых дней IS 60% / VAL 20% / OOS 20%)",
+    "embargo_days": 1,
+    "boundary_rule": "события с горизонтом, пересекающим границу выборки, исключаются (embargo-дни не участвуют в оценках)",
+    "oos_status": "OOS предыдущих этапов уже просматривался: повторное использование этой истории - исследовательская проверка, не независимая"
+  },
+  "criteria": {
+    "primary": "bo_low_20, горизонт 30 мин, контроль full",
+    "uplift_min": 0.001,
+    "q_max": 0.10,
+    "month_pos_share_min": 0.6,
+    "top5_day_profit_share_max": 0.5,
+    "min_n_events_isval": 100,
+    "min_days_isval": 60,
+    "min_months_isval": 6,
+    "verdict_rules": "перспективной гипотеза считается только при выполнении всех шести условий раздела 10 ТЗ"
+  },
+  "seed": 42
+}

@@ -46,15 +46,12 @@ def run(cfg: dict) -> list:
     for r in combos:
         if r["n_conditions"] >= 2:  # кандидаты — комбинации (база+фильтры)
             pool[r["condition"]] = r
-    # Пул для прозрачной оценки: топ-N гипотез по uplift на train (порог из config).
-    # Статусы назначаются строго по status_thresholds и НЕ зависят от размера пула:
-    # если uplift ниже порогов, кандидат честно получает NO_EDGE/UNSTABLE.
     cand_rows = [r for r in pool.values()
                  if r.get("n", 0) >= cfg["min_signals"]["n"]
                  and np.isfinite(r.get("uplift_ctrl", np.nan))
-                 and r["uplift_ctrl"] > cfg.get("candidate_pool_min_uplift", 0.0)]
+                 and r["uplift_ctrl"] > 0.001]
     cand_rows.sort(key=lambda r: (-(r.get("uplift_ctrl") or 0)))
-    cand_rows = cand_rows[:int(cfg.get("max_candidates", 12))]
+    cand_rows = cand_rows[:40]
 
     # 2) валидация кандидатов
     for r in cand_rows:

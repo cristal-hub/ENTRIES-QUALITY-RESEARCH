@@ -1,8 +1,5 @@
 # -*- coding: utf-8 -*-
-"""Общие утилиты Stage 2: пути, JSON/CSV ввод-вывод, прогресс с ETA.
-
-Отличие от Stage 1: отчёты пишутся в reports/vkco_5m_stage2/.
-"""
+"""Общие утилиты проекта: пути, JSON/CSV ввод-вывод, прогресс с ETA, вспомогательные функции."""
 from __future__ import annotations
 
 import json
@@ -22,20 +19,19 @@ def project_root() -> Path:
 
 def paths() -> dict:
     root = project_root()
-    rep = root / "reports" / "vkco_5m_stage2"
     return {
         "root": root,
         "data": root / "data",
         "raw": root / "data" / "raw",
         "processed": root / "data" / "processed",
-        "reports": rep,
-        "charts": rep / "charts",
+        "reports": root / "reports",
+        "charts": root / "reports" / "charts",
     }
 
 
 def ensure_dirs() -> None:
     for p in paths().values():
-        if p.name in ("raw", "processed", "reports", "charts", "data", "vkco_5m_stage2"):
+        if p.name in ("raw", "processed", "reports", "charts", "data"):
             p.mkdir(parents=True, exist_ok=True)
 
 
@@ -47,17 +43,20 @@ def load_json(path: Path, default=None):
 
 
 def save_json(path: Path, obj) -> None:
+    import numpy as _np
+    import pandas as _pd
+
     def _default(o):
         try:
-            if pd.isna(o):
+            if _pd.isna(o):
                 return None
         except Exception:
             pass
-        if isinstance(o, np.integer):
+        if isinstance(o, _np.integer):
             return int(o)
-        if isinstance(o, np.floating):
+        if isinstance(o, _np.floating):
             return float(o)
-        if isinstance(o, np.bool_):
+        if isinstance(o, _np.bool_):
             return bool(o)
         if hasattr(o, "isoformat"):
             return str(o)
@@ -85,6 +84,24 @@ def msk_today() -> str:
     return msk_now().strftime("%Y-%m-%d")
 
 
+def month_ranges(from_date: str, till_date: str) -> list:
+    """Список (first_day, last_day) помесячно в ISO-формате."""
+    d0 = datetime.strptime(from_date, "%Y-%m-%d").date()
+    d1 = datetime.strptime(till_date, "%Y-%m-%d").date()
+    out = []
+    cur = d0
+    while cur <= d1:
+        last_of_month = (cur.replace(day=28) + timedelta(days=4)).replace(day=1) - timedelta(days=1)
+        end = min(last_of_month, d1)
+        out.append((cur.isoformat(), end.isoformat()))
+        cur = end + timedelta(days=1)
+    return out
+
+
+def days_back(n_years: int) -> str:
+    return (msk_now() - timedelta(days=int(round(n_years * 365.25)))).strftime("%Y-%m-%d")
+
+
 class Progress:
     """Простой вывод прогресса с примерным оставшимся временем."""
 
@@ -106,6 +123,31 @@ class Progress:
         if extra:
             msg += f" {extra}"
         print(msg, flush=True)
+
+
+def df_to_md(df: pd.DataFrame, max_rows: int = 20, float_digits: int = 4) -> str:
+    """Минимальный конвертер DataFrame -> Markdown-таблица (без внешних зависимостей)."""
+    d = df.copy()
+    if max_rows and len(d) > max_rows:
+        d = d.head(max_rows)
+        truncated = True
+    else:
+        truncated = False
+    cols = [str(c) for c in d.columns]
+    lines = ["| " + " | ".join(cols) + " |", "|" + "|".join(["---"] * len(cols)) + "|"]
+    for _, row in d.iterrows():
+        cells = []
+        for c in cols:
+            v = row[c]
+            if isinstance(v, float):
+                v = f"{v:.{float_digits}f}".rstrip("0").rstrip(".") if np.isfinite(v) else "-"
+            elif v is None:
+                v = "-"
+            cells.append(str(v))
+        lines.append("| " + " | ".join(cells) + " |")
+    if truncated:
+        lines.append(f"_(показано {len(d)} из {len(df)} строк)_")
+    return "\n".join(lines)
 
 
 def fmt_pct(x, digits: int = 2) -> str:

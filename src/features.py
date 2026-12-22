@@ -49,7 +49,7 @@ def run(cfg: dict) -> list:
     df = load_df(P["processed"] / "candles.csv")
     df["datetime"] = df["datetime"].astype(str)
     df = df.sort_values("datetime").reset_index(drop=True)
-    intraday = ("T" in df["datetime"].iloc[0]) or (" " in df["datetime"].iloc[0])
+    intraday = " " in df["datetime"].iloc[0]
 
     o, h, l, c, v = df["open"], df["high"], df["low"], df["close"], df["volume"]
     fb = FeatureBuilder(cfg)

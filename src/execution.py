@@ -153,17 +153,6 @@ def exit_variants(cfg: dict) -> list:
         {"name": "Time 20", "rule": {"time_bars": 20}},
         {"name": "Time 30", "rule": {"time_bars": 30}},
         {"name": "Time 60", "rule": {"time_bars": 60}},
-        # масштаб 5-минутного таймфрейма (Stage 2)
-        {"name": "SL -0.3%", "rule": {"sl": -0.003, "time_bars": 120}},
-        {"name": "SL -0.5%", "rule": {"sl": -0.005, "time_bars": 120}},
-        {"name": "TP +0.5%", "rule": {"tp": 0.005, "time_bars": 120}},
-        {"name": "TP +1%", "rule": {"tp": 0.01, "time_bars": 120}},
-        {"name": "TP0.5/SL0.3", "rule": {"tp": 0.005, "sl": -0.003}},
-        {"name": "TP1/SL0.5", "rule": {"tp": 0.01, "sl": -0.005}},
-        {"name": "Trailing 0.5 ATR", "rule": {"trail_atr": 0.5, "time_bars": 120}},
-        {"name": "Trailing 1 ATR (5m)", "rule": {"trail_atr": 1.0, "time_bars": 120}},
-        {"name": "Trailing 0.5%", "rule": {"trail_pct": 0.005, "time_bars": 120}},
-        {"name": "BE +0.3% / SL -0.5%", "rule": {"sl": -0.005, "breakeven_at": 0.003, "time_bars": 120}},
     ]
     return variants
 

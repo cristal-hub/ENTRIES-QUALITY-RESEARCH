@@ -1,242 +1,242 @@
 {
+ "h3_pct_0.003": {
+  "episodes": 5356,
+  "mean_change": 0.0049615699483822814,
+  "mean_max_rise": 0.004878389434375379
+ },
+ "h3_pct_0.005": {
+  "episodes": 2542,
+  "mean_change": 0.0074892995214085305,
+  "mean_max_rise": 0.007788620694076677
+ },
  "h3_pct_0.01": {
-  "episodes": 61,
-  "mean_change": 0.02533197193634527,
-  "mean_max_rise": 0.02510393009486192
+  "episodes": 606,
+  "mean_change": 0.01420020195595488,
+  "mean_max_rise": 0.015591007570110135
  },
  "h3_pct_0.02": {
-  "episodes": 54,
-  "mean_change": 0.03784921018094534,
-  "mean_max_rise": 0.03420892351912328
- },
- "h3_pct_0.03": {
-  "episodes": 43,
-  "mean_change": 0.05005618368830416,
-  "mean_max_rise": 0.04531860698079708
- },
- "h3_pct_0.05": {
-  "episodes": 24,
-  "mean_change": 0.0823157442284955,
-  "mean_max_rise": 0.07933358606288048
+  "episodes": 100,
+  "mean_change": 0.028448664299995693,
+  "mean_max_rise": 0.03128689550431888
  },
  "h3_atr_1.0": {
-  "episodes": 30,
-  "mean_change": 0.06427384119579978,
-  "mean_max_rise": 0.06217958765955303
+  "episodes": 7317,
+  "mean_change": 0.003992252856828354,
+  "mean_max_rise": 0.003907609131236901
  },
  "h3_atr_2.0": {
-  "episodes": 10,
-  "mean_change": 0.11196162533475684,
-  "mean_max_rise": 0.1224131489434325
+  "episodes": 2586,
+  "mean_change": 0.006565250109953346,
+  "mean_max_rise": 0.007159228870279163
  },
  "h3_atr_3.0": {
-  "episodes": 3,
-  "mean_change": 0.24532092588732235,
-  "mean_max_rise": 0.25250188621181313
+  "episodes": 997,
+  "mean_change": 0.009631722117474094,
+  "mean_max_rise": 0.011056874704113763
  },
  "h3_atr_5.0": {
-  "episodes": 1,
-  "mean_change": 0.4699658703071672,
-  "mean_max_rise": 0.5034176349965822
+  "episodes": 266,
+  "mean_change": 0.015469658209567323,
+  "mean_max_rise": 0.0179182741802229
+ },
+ "h5_pct_0.003": {
+  "episodes": 5567,
+  "mean_change": 0.004814866860081793,
+  "mean_max_rise": 0.00482222586914284
+ },
+ "h5_pct_0.005": {
+  "episodes": 2915,
+  "mean_change": 0.007278218391024136,
+  "mean_max_rise": 0.007593047245982609
  },
  "h5_pct_0.01": {
-  "episodes": 45,
-  "mean_change": 0.030198778892532138,
-  "mean_max_rise": 0.03619222923155746
+  "episodes": 831,
+  "mean_change": 0.013639121166253513,
+  "mean_max_rise": 0.014876121162244984
  },
  "h5_pct_0.02": {
-  "episodes": 46,
-  "mean_change": 0.04094391358728404,
-  "mean_max_rise": 0.041353493028920024
- },
- "h5_pct_0.03": {
-  "episodes": 41,
-  "mean_change": 0.05394884930390339,
-  "mean_max_rise": 0.05707522735681601
- },
- "h5_pct_0.05": {
-  "episodes": 24,
-  "mean_change": 0.08152344617062177,
-  "mean_max_rise": 0.08277771481324513
+  "episodes": 147,
+  "mean_change": 0.02684338549246893,
+  "mean_max_rise": 0.030032669775385257
  },
  "h5_atr_1.0": {
-  "episodes": 29,
-  "mean_change": 0.07293219953538425,
-  "mean_max_rise": 0.07705532827508979
+  "episodes": 7069,
+  "mean_change": 0.004030399352271183,
+  "mean_max_rise": 0.004017477706094302
  },
  "h5_atr_2.0": {
-  "episodes": 14,
-  "mean_change": 0.09938070477680935,
-  "mean_max_rise": 0.1035475633377424
+  "episodes": 3146,
+  "mean_change": 0.006566209120415588,
+  "mean_max_rise": 0.007084036384125585
  },
  "h5_atr_3.0": {
-  "episodes": 3,
-  "mean_change": 0.17082444048723353,
-  "mean_max_rise": 0.19283808358534796
+  "episodes": 1415,
+  "mean_change": 0.00913329956926155,
+  "mean_max_rise": 0.010265966140888356
  },
  "h5_atr_5.0": {
-  "episodes": 1,
-  "mean_change": 0.2193668528864059,
-  "mean_max_rise": 0.2534298780487805
+  "episodes": 404,
+  "mean_change": 0.014138934826888508,
+  "mean_max_rise": 0.016295814237256668
+ },
+ "h10_pct_0.003": {
+  "episodes": 4632,
+  "mean_change": 0.004838561749204969,
+  "mean_max_rise": 0.005260594352488707
+ },
+ "h10_pct_0.005": {
+  "episodes": 2956,
+  "mean_change": 0.007146797034311089,
+  "mean_max_rise": 0.0076747062195010735
  },
  "h10_pct_0.01": {
-  "episodes": 29,
-  "mean_change": 0.034764227947229304,
-  "mean_max_rise": 0.0412447284351358
+  "episodes": 1117,
+  "mean_change": 0.013299981824375738,
+  "mean_max_rise": 0.014480810040200706
  },
  "h10_pct_0.02": {
-  "episodes": 26,
-  "mean_change": 0.04516310457193576,
-  "mean_max_rise": 0.04185784871185375
- },
- "h10_pct_0.03": {
-  "episodes": 29,
-  "mean_change": 0.0521783786132588,
-  "mean_max_rise": 0.04928362356574159
- },
- "h10_pct_0.05": {
-  "episodes": 23,
-  "mean_change": 0.07128351225498558,
-  "mean_max_rise": 0.07120487044493581
+  "episodes": 232,
+  "mean_change": 0.025380004961387405,
+  "mean_max_rise": 0.027945639189614433
  },
  "h10_atr_1.0": {
-  "episodes": 25,
-  "mean_change": 0.07085088959304438,
-  "mean_max_rise": 0.07470987997588402
+  "episodes": 5469,
+  "mean_change": 0.004146153332005361,
+  "mean_max_rise": 0.004484212713251626
  },
  "h10_atr_2.0": {
-  "episodes": 16,
-  "mean_change": 0.10496962165464173,
-  "mean_max_rise": 0.11630272413235677
+  "episodes": 3327,
+  "mean_change": 0.006624325258889524,
+  "mean_max_rise": 0.007266497896053899
  },
  "h10_atr_3.0": {
-  "episodes": 6,
-  "mean_change": 0.15094472946809587,
-  "mean_max_rise": 0.1529041901557235
+  "episodes": 1838,
+  "mean_change": 0.009079998776809862,
+  "mean_max_rise": 0.010163283006926458
  },
  "h10_atr_5.0": {
-  "episodes": 3,
-  "mean_change": 0.3274140046375135,
-  "mean_max_rise": 0.3566209970775219
+  "episodes": 652,
+  "mean_change": 0.01372579492920128,
+  "mean_max_rise": 0.015463893480407333
+ },
+ "h20_pct_0.003": {
+  "episodes": 3051,
+  "mean_change": 0.004919013258223744,
+  "mean_max_rise": 0.006161705129832973
+ },
+ "h20_pct_0.005": {
+  "episodes": 2332,
+  "mean_change": 0.007122752720942453,
+  "mean_max_rise": 0.008397645501409447
  },
  "h20_pct_0.01": {
-  "episodes": 21,
-  "mean_change": 0.03890592497148365,
-  "mean_max_rise": 0.06608244173472681
+  "episodes": 1114,
+  "mean_change": 0.012893756773481934,
+  "mean_max_rise": 0.014695878047567064
  },
  "h20_pct_0.02": {
-  "episodes": 19,
-  "mean_change": 0.052602607815982236,
-  "mean_max_rise": 0.06780861995277632
- },
- "h20_pct_0.03": {
-  "episodes": 16,
-  "mean_change": 0.06027877818931854,
-  "mean_max_rise": 0.08077350206019566
- },
- "h20_pct_0.05": {
-  "episodes": 16,
-  "mean_change": 0.09566438869461556,
-  "mean_max_rise": 0.11252456168281788
+  "episodes": 335,
+  "mean_change": 0.024355480791828144,
+  "mean_max_rise": 0.027410860714198473
  },
  "h20_atr_1.0": {
-  "episodes": 15,
-  "mean_change": 0.07947630658705582,
-  "mean_max_rise": 0.09941768806298358
+  "episodes": 3403,
+  "mean_change": 0.0044059475345563474,
+  "mean_max_rise": 0.005612860536583504
  },
  "h20_atr_2.0": {
-  "episodes": 10,
-  "mean_change": 0.10076128138144476,
-  "mean_max_rise": 0.1305823156213846
+  "episodes": 2476,
+  "mean_change": 0.0067846231550624265,
+  "mean_max_rise": 0.007944510615127853
  },
  "h20_atr_3.0": {
-  "episodes": 6,
-  "mean_change": 0.14939801955176013,
-  "mean_max_rise": 0.1511448218680491
+  "episodes": 1757,
+  "mean_change": 0.009161164722054482,
+  "mean_max_rise": 0.01072867148259984
  },
  "h20_atr_5.0": {
-  "episodes": 2,
-  "mean_change": 0.24747023226117204,
-  "mean_max_rise": 0.25517657867614596
+  "episodes": 882,
+  "mean_change": 0.013663202841545612,
+  "mean_max_rise": 0.01556690767298053
+ },
+ "h30_pct_0.003": {
+  "episodes": 2147,
+  "mean_change": 0.004894270884549429,
+  "mean_max_rise": 0.006724231126189253
+ },
+ "h30_pct_0.005": {
+  "episodes": 1746,
+  "mean_change": 0.0070665931051018425,
+  "mean_max_rise": 0.008942730917355963
  },
  "h30_pct_0.01": {
-  "episodes": 9,
-  "mean_change": 0.03584206642376711,
-  "mean_max_rise": 0.08100139121569572
+  "episodes": 1011,
+  "mean_change": 0.0125701840541033,
+  "mean_max_rise": 0.014846619859429942
  },
  "h30_pct_0.02": {
-  "episodes": 9,
-  "mean_change": 0.048658071607450254,
-  "mean_max_rise": 0.08648057912900102
- },
- "h30_pct_0.03": {
-  "episodes": 8,
-  "mean_change": 0.05129683757777401,
-  "mean_max_rise": 0.08892655915499309
- },
- "h30_pct_0.05": {
-  "episodes": 8,
-  "mean_change": 0.0670224345547461,
-  "mean_max_rise": 0.10299716619134217
+  "episodes": 359,
+  "mean_change": 0.023587474090137797,
+  "mean_max_rise": 0.027098840081633952
  },
  "h30_atr_1.0": {
-  "episodes": 8,
-  "mean_change": 0.08204650507816422,
-  "mean_max_rise": 0.10933767154193219
+  "episodes": 2272,
+  "mean_change": 0.0044060039790131756,
+  "mean_max_rise": 0.0063032681915277744
  },
  "h30_atr_2.0": {
-  "episodes": 7,
-  "mean_change": 0.14023126211398376,
-  "mean_max_rise": 0.14660214294018423
+  "episodes": 1881,
+  "mean_change": 0.00698293029097458,
+  "mean_max_rise": 0.00880467888316014
  },
  "h30_atr_3.0": {
-  "episodes": 6,
-  "mean_change": 0.16505158765184438,
-  "mean_max_rise": 0.15966638976805894
+  "episodes": 1472,
+  "mean_change": 0.009560218260809954,
+  "mean_max_rise": 0.01155356487096178
  },
  "h30_atr_5.0": {
-  "episodes": 2,
-  "mean_change": 0.28130751098337414,
-  "mean_max_rise": 0.27149915895710686
+  "episodes": 845,
+  "mean_change": 0.014016004845400491,
+  "mean_max_rise": 0.016307491341123453
+ },
+ "h60_pct_0.003": {
+  "episodes": 1214,
+  "mean_change": 0.005180706891473693,
+  "mean_max_rise": 0.00931488531391649
+ },
+ "h60_pct_0.005": {
+  "episodes": 1081,
+  "mean_change": 0.00729316748293194,
+  "mean_max_rise": 0.011160936130915188
  },
  "h60_pct_0.01": {
-  "episodes": 6,
-  "mean_change": 0.04226937959853879,
-  "mean_max_rise": 0.16868392861251658
+  "episodes": 765,
+  "mean_change": 0.012503660508714487,
+  "mean_max_rise": 0.01633830893065255
  },
  "h60_pct_0.02": {
-  "episodes": 6,
-  "mean_change": 0.05378044944018986,
-  "mean_max_rise": 0.12338093351503143
- },
- "h60_pct_0.03": {
-  "episodes": 5,
-  "mean_change": 0.05935876922122056,
-  "mean_max_rise": 0.09788647175387388
- },
- "h60_pct_0.05": {
-  "episodes": 4,
-  "mean_change": 0.07679346941687587,
-  "mean_max_rise": 0.0844336218524801
+  "episodes": 351,
+  "mean_change": 0.02294178952289317,
+  "mean_max_rise": 0.027113254432400036
  },
  "h60_atr_1.0": {
-  "episodes": 4,
-  "mean_change": 0.06446379577876554,
-  "mean_max_rise": 0.07222528756750834
+  "episodes": 1250,
+  "mean_change": 0.004804341178251714,
+  "mean_max_rise": 0.008971256186777873
  },
  "h60_atr_2.0": {
-  "episodes": 4,
-  "mean_change": 0.17242742907126524,
-  "mean_max_rise": 0.20436921330508112
+  "episodes": 1087,
+  "mean_change": 0.007389975790158498,
+  "mean_max_rise": 0.010779445167478172
  },
  "h60_atr_3.0": {
-  "episodes": 4,
-  "mean_change": 0.19885094943511067,
-  "mean_max_rise": 0.22249752435961734
+  "episodes": 957,
+  "mean_change": 0.009780729762198946,
+  "mean_max_rise": 0.01298462114619066
  },
  "h60_atr_5.0": {
-  "episodes": 3,
-  "mean_change": 0.2739633968634326,
-  "mean_max_rise": 0.3196409202068109
+  "episodes": 677,
+  "mean_change": 0.014623714861237475,
+  "mean_max_rise": 0.017845367847596785
  }
 }

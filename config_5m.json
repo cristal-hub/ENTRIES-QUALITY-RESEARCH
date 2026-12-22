@@ -1,0 +1,252 @@
+{
+  "symbol": "VKCO",
+  "figi": "TCS00A106YF0",
+  "timeframe": "5m",
+  "tz_label": "Europe/Moscow (UTC+3, метки времени ISO 8601 со смещением +03:00)",
+  "weekdays_only": true,
+  "weekend_note": "Выходные сессии (эксперимент Мосбиржи) остались в data/raw/VKCO_5m.csv; из исследовательской панели исключены из-за ликвидности ~1% от будней",
+  "history": {
+    "fixed_from": "2024-12-22",
+    "fixed_till": "2026-12-22"
+  },
+  "source": {
+    "mode": "tinvest_sandbox",
+    "endpoint": "sandbox-invest-public-api.tbank.ru:443",
+    "method": "MarketDataService/GetCandles",
+    "interval": "CANDLE_INTERVAL_5_MIN"
+  },
+  "costs": {
+    "commission_buy": 0.0005,
+    "commission_sell": 0.0005,
+    "slippage_base": 0.0002,
+    "slippage_stress": [
+      0.0005,
+      0.001
+    ]
+  },
+  "horizons": [
+    3,
+    5,
+    10,
+    20,
+    30,
+    60
+  ],
+  "primary_horizon": 10,
+  "secondary_horizon": 30,
+  "profit_levels": [
+    0.003,
+    0.005,
+    0.01,
+    0.02,
+    0.03
+  ],
+  "loss_levels": [
+    -0.003,
+    -0.005,
+    -0.01,
+    -0.015
+  ],
+  "reference_pairs": [
+    [
+      0.005,
+      -0.005
+    ],
+    [
+      0.01,
+      -0.01
+    ],
+    [
+      0.02,
+      -0.01
+    ]
+  ],
+  "label_window": 120,
+  "splits": {
+    "train": 0.6,
+    "val": 0.2,
+    "test": 0.2
+  },
+  "min_signals": {
+    "n": 60,
+    "days": 20,
+    "months": 4
+  },
+  "status_thresholds": {
+    "promising_uplift": 0.001,
+    "promising_q": 0.1,
+    "weak_uplift": 0.0005,
+    "weak_q": 0.1,
+    "unstable_q": 0.2,
+    "month_pos_share": 0.5,
+    "month_pos_share_weak": 0.4
+  },
+  "threshold_scale_note": "Пороги uplift масштабированы под горизонт 10 пятиминутных свечей (50 минут): 0.10%/0.05% против 0.35%/0.15% на дневном ТФ Stage 1",
+  "indicators": {
+    "ma_types": [
+      "ema",
+      "sma",
+      "wma"
+    ],
+    "ma_periods": [
+      5,
+      8,
+      9,
+      10,
+      12,
+      14,
+      20,
+      21,
+      24,
+      25,
+      26,
+      30,
+      40,
+      50,
+      100
+    ],
+    "cross_fast": [
+      5,
+      8,
+      9,
+      10,
+      12,
+      21
+    ],
+    "cross_slow": [
+      20,
+      26,
+      30,
+      50,
+      100
+    ],
+    "extra_cross_pairs_ema": [
+      [
+        8,
+        24
+      ],
+      [
+        9,
+        25
+      ],
+      [
+        10,
+        26
+      ],
+      [
+        10,
+        30
+      ],
+      [
+        12,
+        26
+      ]
+    ],
+    "slope_periods": [
+      9,
+      20,
+      26,
+      50
+    ],
+    "price_ma_periods": [
+      9,
+      20,
+      26,
+      50,
+      100
+    ],
+    "rsi_periods": [
+      7,
+      14,
+      21
+    ],
+    "supertrend_atr": [
+      7,
+      10,
+      14,
+      21
+    ],
+    "supertrend_mult": [
+      1.5,
+      2.0,
+      2.5,
+      3.0,
+      3.5,
+      4.0
+    ],
+    "supertrend_dist_subset": [
+      [
+        10,
+        3.0
+      ],
+      [
+        14,
+        2.0
+      ]
+    ],
+    "adx_periods": [
+      10,
+      14,
+      20
+    ],
+    "rvol_periods": [
+      10,
+      20,
+      30,
+      50,
+      100
+    ],
+    "rvol_thresholds": [
+      1.2,
+      1.5,
+      1.8,
+      2.0,
+      2.5,
+      3.0
+    ],
+    "srvol_thresholds": [
+      1.5,
+      2.0
+    ],
+    "atr_periods": [
+      7,
+      14,
+      21
+    ],
+    "bb_periods": [
+      10,
+      20,
+      30
+    ],
+    "bb_mult_events": 2.0,
+    "structure_lookbacks": [
+      5,
+      10,
+      20,
+      30
+    ]
+  },
+  "movement_pct_thresholds": [
+    0.003,
+    0.005,
+    0.01,
+    0.02
+  ],
+  "movement_atr_mults": [
+    1.0,
+    2.0,
+    3.0,
+    5.0
+  ],
+  "walk_forward": {
+    "test_days": 60,
+    "min_train_days": 180
+  },
+  "bootstrap_iters": 400,
+  "top_candidates_deep": 3,
+  "max_combo_conditions": 3,
+  "seed": 42,
+  "candidate_pool_min_uplift": 5e-05,
+  "max_candidates": 12,
+  "candidate_pool_note": "Пул кандидатов - топ-12 по uplift на train для прозрачной оценки на val/OOS; статусы назначаются только по status_thresholds"
+}

@@ -1,0 +1,60 @@
+{
+ "endpoint": "https://sandbox-invest-public-api.tbank.ru:443",
+ "interval": "CANDLE_INTERVAL_5_MIN",
+ "method": "GetCandles",
+ "checked_at_utc": "2026-12-22 11:47:40",
+ "token_source": "environment variable TINVEST_SANDBOX_TOKEN (not logged)",
+ "instrument": {
+  "figi": "TCS00A106YF0",
+  "ticker": "VKCO",
+  "class_code": "TQBR",
+  "name": "ВК",
+  "currency": "rub",
+  "exchange": "moex_mrng_evng_e_wknd_dlr",
+  "lot": 1,
+  "trading_status": "SECURITY_TRADING_STATUS_NORMAL_TRADING"
+ },
+ "probes": [
+  {
+   "probe": "fresh",
+   "desc": "свежие свечи (последние 2 торговых дня)",
+   "from": "2026-12-21T07:00:00Z",
+   "to": "2026-12-22T20:00:00Z",
+   "ok": true,
+   "n_candles": 261,
+   "first_candle_time": "2026-12-21T07:00:00Z",
+   "last_candle_time": "2026-12-22T11:45:00Z",
+   "first_candle_close": 226.7,
+   "last_candle_close": 222.7,
+   "elapsed_sec": 0.31
+  },
+  {
+   "probe": "one_year",
+   "desc": "около годичной давности (неделя 2025-12-15..19)",
+   "from": "2025-12-15T07:00:00Z",
+   "to": "2025-12-19T20:50:00Z",
+   "ok": true,
+   "n_candles": 963,
+   "first_candle_time": "2025-12-15T07:00:00Z",
+   "last_candle_time": "2025-12-19T20:45:00Z",
+   "first_candle_close": 290.0,
+   "last_candle_close": 283.4,
+   "elapsed_sec": 0.32
+  },
+  {
+   "probe": "two_years",
+   "desc": "около двухлетней давности (неделя 2024-12-16..20)",
+   "from": "2024-12-16T07:00:00Z",
+   "to": "2024-12-20T20:50:00Z",
+   "ok": true,
+   "n_candles": 947,
+   "first_candle_time": "2024-12-16T07:00:00Z",
+   "last_candle_time": "2024-12-20T20:45:00Z",
+   "first_candle_close": 250.0,
+   "last_candle_close": 292.8,
+   "elapsed_sec": 0.31
+  }
+ ],
+ "verdict": "OK: 5m история доступна в свежем окне и глубоко в прошлом",
+ "verdict_code": 0
+}

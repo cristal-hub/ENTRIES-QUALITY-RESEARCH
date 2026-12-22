@@ -2412,6 +2412,24 @@
   "description": "RVOL100 >= 3.0"
  },
  {
+  "name": "srvol_ge_1_5",
+  "group": "volume",
+  "kind": "event",
+  "description": "PROXY сезонный RVOL (к тому же времени прошлых дней) >= 1.5"
+ },
+ {
+  "name": "srvol_ge_2_0",
+  "group": "volume",
+  "kind": "event",
+  "description": "PROXY сезонный RVOL (к тому же времени прошлых дней) >= 2.0"
+ },
+ {
+  "name": "srvol_20",
+  "group": "volume",
+  "kind": "numeric",
+  "description": "PROXY сезонный RVOL к среднему за ~10 дней по тому же времени дня"
+ },
+ {
   "name": "vol_rising3",
   "group": "volume",
   "kind": "event",

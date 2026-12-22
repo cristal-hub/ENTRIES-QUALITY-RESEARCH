@@ -1,8 +1,8 @@
 {
- "train_end": "2026-03-06",
+ "train_end": "2026-03-05",
  "val_end": "2026-07-29",
- "n_days": 507,
- "n_train_days": 304,
- "n_val_days": 101,
- "n_test_days": 102
+ "n_days": 520,
+ "n_train_days": 312,
+ "n_val_days": 104,
+ "n_test_days": 104
 }

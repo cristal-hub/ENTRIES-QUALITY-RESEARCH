@@ -1,0 +1,17 @@
+{
+  "data": {
+    "path": "data/raw/VKCO_5m.csv",
+    "min_main_median_volume": 1000,
+    "exclude_incomplete_last_day": true
+  },
+  "costs": {"fee": 0.0005, "slip": 0.0002},
+  "capital": {"initial": 1000000.0, "risk_per_trade": 0.01, "lot": 1},
+  "splits": {"is_frac": 0.6, "val_frac": 0.2},
+  "walkforward": {"n_windows": 6, "min_trades_select": 30},
+  "bootstrap": {"n_iter": 1000, "seed": 42},
+  "stats": {"min_events": 100, "min_days": 30},
+  "timeframes": [15, 30, 60],
+  "thresholds_pct": [0.3, 0.5, 0.8, 1.0, 1.5, 2.0, 3.0],
+  "horizons_min": [15, 30, 60, 120, 240, 0],
+  "max_candidates": 12
+}

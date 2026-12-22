@@ -1,0 +1,717 @@
+{
+ "meta": {
+  "symbol": "VKCO",
+  "tf_effective": "1d",
+  "tf_requested": "1d",
+  "period": [
+   "2024-12-23",
+   "2026-12-21"
+  ],
+  "splits": {
+   "train_end": "2026-03-06",
+   "val_end": "2026-07-29",
+   "n_days": 507,
+   "n_train_days": 304,
+   "n_val_days": 101,
+   "n_test_days": 102
+  },
+  "costs": {
+   "commission_buy": 0.0005,
+   "commission_sell": 0.0005,
+   "slippage_base": 0.0002,
+   "slippage_stress": [
+    0.0005,
+    0.001
+   ]
+  },
+  "source": "moex_iss_proxy",
+  "generated_at": "2026-12-22 08:59:23",
+  "note": "Результаты качества входа; не являются утверждением о прибыльности стратегии."
+ },
+ "candidates": [
+  {
+   "condition": "st_state_up_7_2",
+   "status": "UNSTABLE",
+   "status_reasons": "uplift 0.0035 не выдерживает поправку на множественные проверки (q_BH=1.000)",
+   "formula": {
+    "signal_time": "close of candle t",
+    "entry": "open of candle t+1",
+    "conditions": [
+     "st_state_up_7_2"
+    ],
+    "timeframe": "1d",
+    "candle_handling": "conservative (stop first inside ambiguous candle)"
+   },
+   "periods": {
+    "train": {
+     "n": 178,
+     "mean_net": 0.004146072055589655,
+     "median_net": 0.0025385531700997666,
+     "win_rate": 0.5224719101123596,
+     "uplift_ctrl": 0.0035385088614036065
+    },
+    "val": {
+     "n": 1,
+     "mean_net": 0.07149885080443696,
+     "uplift_ctrl": 0.1305590117714056
+    },
+    "test": {
+     "n": 11,
+     "mean_net": -0.15933494373325507,
+     "uplift_ctrl": -0.12254471038309056
+    }
+   },
+   "excursions": {
+    "mfe": 0.057968887843740546,
+    "mae": -0.049520805570632064,
+    "init_adverse_3": -0.029565591907661587,
+    "median_bars_to_05": 1.0,
+    "hit_05_rate": 0.9775280898876404
+   },
+   "statistics": {
+    "q_bh": 1.0,
+    "clustered_t": 0.8173438060818234,
+    "boot_ci": [
+     -0.005792448189228017,
+     0.013630686484574332
+    ],
+    "month_pos_share": 0.5
+   },
+   "stress": {
+    "slip05": 0.0035437646829530227,
+    "slip10": 0.0025407209355780163
+   },
+   "reference_rule": {
+    "tp1_sl1_win_rate": 0.29775280898876405,
+    "tp1_sl1_expected_net": -0.0054383055456685685
+   }
+  },
+  {
+   "condition": "st_state_up_10_2",
+   "status": "UNSTABLE",
+   "status_reasons": "uplift 0.0028 не выдерживает поправку на множественные проверки (q_BH=1.000)",
+   "formula": {
+    "signal_time": "close of candle t",
+    "entry": "open of candle t+1",
+    "conditions": [
+     "st_state_up_10_2"
+    ],
+    "timeframe": "1d",
+    "candle_handling": "conservative (stop first inside ambiguous candle)"
+   },
+   "periods": {
+    "train": {
+     "n": 175,
+     "mean_net": 0.0025575301199631147,
+     "median_net": 0.002625099813887033,
+     "win_rate": 0.52,
+     "uplift_ctrl": 0.0027672548188998804
+    },
+    "val": {
+     "n": 1,
+     "mean_net": 0.07149885080443696,
+     "uplift_ctrl": 0.1305590117714056
+    },
+    "test": {
+     "n": 11,
+     "mean_net": -0.15933494373325507,
+     "uplift_ctrl": -0.12254471038309056
+    }
+   },
+   "excursions": {
+    "mfe": 0.05482378759470395,
+    "mae": -0.04925747281068137,
+    "init_adverse_3": -0.029021532289771876,
+    "median_bars_to_05": 1.0,
+    "hit_05_rate": 0.9771428571428571
+   },
+   "statistics": {
+    "q_bh": 1.0,
+    "clustered_t": 0.5088640468787922,
+    "boot_ci": [
+     -0.0072851595024608145,
+     0.013888463668604082
+    ],
+    "month_pos_share": 0.4166666666666667
+   },
+   "stress": {
+    "slip05": 0.001956175587302854,
+    "slip10": 0.0009547186380046562
+   },
+   "reference_rule": {
+    "tp1_sl1_win_rate": 0.30857142857142855,
+    "tp1_sl1_expected_net": -0.005222235863466978
+   }
+  },
+  {
+   "condition": "st_state_up_7_1_5",
+   "status": "UNSTABLE",
+   "status_reasons": "uplift 0.0054 не выдерживает поправку на множественные проверки (q_BH=1.000)",
+   "formula": {
+    "signal_time": "close of candle t",
+    "entry": "open of candle t+1",
+    "conditions": [
+     "st_state_up_7_1_5"
+    ],
+    "timeframe": "1d",
+    "candle_handling": "conservative (stop first inside ambiguous candle)"
+   },
+   "periods": {
+    "train": {
+     "n": 145,
+     "mean_net": 0.00465121544224429,
+     "median_net": -0.002303550558087619,
+     "win_rate": 0.4827586206896552,
+     "uplift_ctrl": 0.0053505984175884385
+    },
+    "val": {
+     "n": 21,
+     "mean_net": 0.015496817791347891,
+     "uplift_ctrl": 0.07504978817925269
+    },
+    "test": {
+     "n": 10,
+     "mean_net": -0.1538888798270859,
+     "uplift_ctrl": -0.11709864647692139
+    }
+   },
+   "excursions": {
+    "mfe": 0.05737738626045152,
+    "mae": -0.04960347991854652,
+    "init_adverse_3": -0.03051540037585941,
+    "median_bars_to_05": 1.0,
+    "hit_05_rate": 0.9724137931034482
+   },
+   "statistics": {
+    "q_bh": 1.0,
+    "clustered_t": 0.892528632226109,
+    "boot_ci": [
+     -0.00564387615441984,
+     0.01444944257470244
+    ],
+    "month_pos_share": 0.46153846153846156
+   },
+   "stress": {
+    "slip05": 0.004048605074262165,
+    "slip10": 0.003045056738033404
+   },
+   "reference_rule": {
+    "tp1_sl1_win_rate": 0.27586206896551724,
+    "tp1_sl1_expected_net": -0.005875507834171227
+   }
+  },
+  {
+   "condition": "st_state_up_10_1_5",
+   "status": "UNSTABLE",
+   "status_reasons": "uplift 0.0029 не выдерживает поправку на множественные проверки (q_BH=1.000)",
+   "formula": {
+    "signal_time": "close of candle t",
+    "entry": "open of candle t+1",
+    "conditions": [
+     "st_state_up_10_1_5"
+    ],
+    "timeframe": "1d",
+    "candle_handling": "conservative (stop first inside ambiguous candle)"
+   },
+   "periods": {
+    "train": {
+     "n": 141,
+     "mean_net": 0.002186950693883064,
+     "median_net": -0.00945767014871679,
+     "win_rate": 0.46808510638297873,
+     "uplift_ctrl": 0.002885568766186254
+    },
+    "val": {
+     "n": 21,
+     "mean_net": 0.015496817791347891,
+     "uplift_ctrl": 0.07504978817925269
+    },
+    "test": {
+     "n": 10,
+     "mean_net": -0.1538888798270859,
+     "uplift_ctrl": -0.11709864647692139
+    }
+   },
+   "excursions": {
+    "mfe": 0.05463124371117,
+    "mae": -0.050085387250186617,
+    "init_adverse_3": -0.03045580190487008,
+    "median_bars_to_05": 1.0,
+    "hit_05_rate": 0.9716312056737588
+   },
+   "statistics": {
+    "q_bh": 1.0,
+    "clustered_t": 0.42395194741544334,
+    "boot_ci": [
+     -0.006879421570080052,
+     0.011759690737285652
+    ],
+    "month_pos_share": 0.3333333333333333
+   },
+   "stress": {
+    "slip05": 0.001585818442349703,
+    "slip10": 0.0005847316656654206
+   },
+   "reference_rule": {
+    "tp1_sl1_win_rate": 0.28368794326241137,
+    "tp1_sl1_expected_net": -0.005719209319433818
+   }
+  },
+  {
+   "condition": "st_state_up_21_1_5",
+   "status": "UNSTABLE",
+   "status_reasons": "uplift 0.0016 не выдерживает поправку на множественные проверки (q_BH=1.000)",
+   "formula": {
+    "signal_time": "close of candle t",
+    "entry": "open of candle t+1",
+    "conditions": [
+     "st_state_up_21_1_5"
+    ],
+    "timeframe": "1d",
+    "candle_handling": "conservative (stop first inside ambiguous candle)"
+   },
+   "periods": {
+    "train": {
+     "n": 131,
+     "mean_net": 0.00020176151556469403,
+     "median_net": -0.009755514236268858,
+     "win_rate": 0.4580152671755725,
+     "uplift_ctrl": 0.0015869879797995924
+    },
+    "val": {
+     "n": 27,
+     "mean_net": 0.013674426182394372,
+     "uplift_ctrl": 0.07326330319409037
+    },
+    "test": {
+     "n": 11,
+     "mean_net": -0.15933494373325507,
+     "uplift_ctrl": -0.12254471038309056
+    }
+   },
+   "excursions": {
+    "mfe": 0.05063928761274492,
+    "mae": -0.04999372289437737,
+    "init_adverse_3": -0.030638160882890658,
+    "median_bars_to_05": 1.0,
+    "hit_05_rate": 0.9694656488549618
+   },
+   "statistics": {
+    "q_bh": 1.0,
+    "clustered_t": 0.04029621559978686,
+    "boot_ci": [
+     -0.008605855708166524,
+     0.01018711748817578
+    ],
+    "month_pos_share": 0.3333333333333333
+   },
+   "stress": {
+    "slip05": -0.0003981799788552782,
+    "slip10": -0.001397283745648788
+   },
+   "reference_rule": {
+    "tp1_sl1_win_rate": 0.2900763358778626,
+    "tp1_sl1_expected_net": -0.0055916202169931165
+   }
+  },
+  {
+   "condition": "atr7_ratio_lo",
+   "status": "UNSTABLE",
+   "status_reasons": "uplift 0.0263 не выдерживает поправку на множественные проверки (q_BH=0.259)",
+   "formula": {
+    "signal_time": "close of candle t",
+    "entry": "open of candle t+1",
+    "conditions": [
+     "atr7_ratio_lo"
+    ],
+    "timeframe": "1d",
+    "candle_handling": "conservative (stop first inside ambiguous candle)"
+   },
+   "periods": {
+    "train": {
+     "n": 85,
+     "mean_net": 0.020046252009349678,
+     "median_net": 0.01968601210720533,
+     "win_rate": 0.611764705882353,
+     "uplift_ctrl": 0.02628860954074822
+    },
+    "val": {
+     "n": 5,
+     "mean_net": -0.05635025703421168,
+     "uplift_ctrl": -0.0003195825906528796
+    },
+    "test": {
+     "n": 20,
+     "mean_net": -0.012353153251645793,
+     "uplift_ctrl": 0.02443708009851872
+    }
+   },
+   "excursions": {
+    "mfe": 0.06961253219224271,
+    "mae": -0.03767318406626135,
+    "init_adverse_3": -0.02321257369219479,
+    "median_bars_to_05": 1.0,
+    "hit_05_rate": 0.9411764705882353
+   },
+   "statistics": {
+    "q_bh": 0.2586863537172046,
+    "clustered_t": 2.646271486948364,
+    "boot_ci": [
+     0.004082750024127269,
+     0.03478163221609166
+    ],
+    "month_pos_share": 0.5
+   },
+   "stress": {
+    "slip05": 0.01943440738324075,
+    "slip10": 0.018415480910703948
+   },
+   "reference_rule": {
+    "tp1_sl1_win_rate": 0.38823529411764707,
+    "tp1_sl1_expected_net": -0.003631187580458361
+   }
+  },
+  {
+   "condition": "bb20_squeeze",
+   "status": "UNSTABLE",
+   "status_reasons": "uplift 0.0146 не выдерживает поправку на множественные проверки (q_BH=1.000)",
+   "formula": {
+    "signal_time": "close of candle t",
+    "entry": "open of candle t+1",
+    "conditions": [
+     "bb20_squeeze"
+    ],
+    "timeframe": "1d",
+    "candle_handling": "conservative (stop first inside ambiguous candle)"
+   },
+   "periods": {
+    "train": {
+     "n": 71,
+     "mean_net": 0.007672303663694689,
+     "median_net": 0.014685827303437815,
+     "win_rate": 0.5915492957746479,
+     "uplift_ctrl": 0.014584958634151556
+    },
+    "val": {
+     "n": 13,
+     "mean_net": -0.05540217721500069,
+     "uplift_ctrl": 0.004454060508864828
+    },
+    "test": {
+     "n": 1,
+     "mean_net": 0.007549016763534366,
+     "uplift_ctrl": 0.04433925011369888
+    }
+   },
+   "excursions": {
+    "mfe": 0.051577920160368315,
+    "mae": -0.03924365261720004,
+    "init_adverse_3": -0.020997229851952372,
+    "median_bars_to_05": 1.0,
+    "hit_05_rate": 0.9014084507042254
+   },
+   "statistics": {
+    "q_bh": 1.0,
+    "clustered_t": 1.0200178772826451,
+    "boot_ci": [
+     -0.007424995764250317,
+     0.02312231019956037
+    ],
+    "month_pos_share": 0.6666666666666666
+   },
+   "stress": {
+    "slip05": 0.007067881185144418,
+    "slip10": 0.006061315077163964
+   },
+   "reference_rule": {
+    "tp1_sl1_win_rate": 0.3380281690140845,
+    "tp1_sl1_expected_net": -0.004633925266398004
+   }
+  },
+  {
+   "condition": "upshare20_ge_60",
+   "status": "UNSTABLE",
+   "status_reasons": "uplift 0.0061 не выдерживает поправку на множественные проверки (q_BH=1.000)",
+   "formula": {
+    "signal_time": "close of candle t",
+    "entry": "open of candle t+1",
+    "conditions": [
+     "upshare20_ge_60"
+    ],
+    "timeframe": "1d",
+    "candle_handling": "conservative (stop first inside ambiguous candle)"
+   },
+   "periods": {
+    "train": {
+     "n": 85,
+     "mean_net": 0.0029049127384959583,
+     "median_net": 0.002625099813887033,
+     "win_rate": 0.5176470588235295,
+     "uplift_ctrl": 0.006095818052583364
+    },
+    "val": {
+     "n": 2,
+     "mean_net": -0.03858928911439946,
+     "uplift_ctrl": 0.017441385329159342
+    },
+    "test": {
+     "n": 0,
+     "mean_net": NaN,
+     "uplift_ctrl": NaN
+    }
+   },
+   "excursions": {
+    "mfe": 0.05006011284170319,
+    "mae": -0.04243884110405939,
+    "init_adverse_3": -0.024202768310197503,
+    "median_bars_to_05": 1.0,
+    "hit_05_rate": 0.9647058823529412
+   },
+   "statistics": {
+    "q_bh": 1.0,
+    "clustered_t": 0.5180384840687746,
+    "boot_ci": [
+     -0.006979957879903888,
+     0.013487645813942973
+    ],
+    "month_pos_share": 0.6666666666666666
+   },
+   "stress": {
+    "slip05": 0.0023033498386288817,
+    "slip10": 0.0013015458880594906
+   },
+   "reference_rule": {
+    "tp1_sl1_win_rate": 0.32941176470588235,
+    "tp1_sl1_expected_net": -0.004806012262004808
+   }
+  },
+  {
+   "condition": "rsi7_falling",
+   "status": "UNSTABLE",
+   "status_reasons": "uplift 0.0053 не выдерживает поправку на множественные проверки (q_BH=1.000)",
+   "formula": {
+    "signal_time": "close of candle t",
+    "entry": "open of candle t+1",
+    "conditions": [
+     "rsi7_falling"
+    ],
+    "timeframe": "1d",
+    "candle_handling": "conservative (stop first inside ambiguous candle)"
+   },
+   "periods": {
+    "train": {
+     "n": 108,
+     "mean_net": 0.004300685923822562,
+     "median_net": -0.002748501236641665,
+     "win_rate": 0.49074074074074076,
+     "uplift_ctrl": 0.005312523150191224
+    },
+    "val": {
+     "n": 41,
+     "mean_net": -0.051694505502407014,
+     "uplift_ctrl": 0.006853163117394333
+    },
+    "test": {
+     "n": 12,
+     "mean_net": -0.06273346614147378,
+     "uplift_ctrl": -0.025943232791309265
+    }
+   },
+   "excursions": {
+    "mfe": 0.05979042182602995,
+    "mae": -0.05762477669112401,
+    "init_adverse_3": -0.0308978388073412,
+    "median_bars_to_05": 1.0,
+    "hit_05_rate": 0.9814814814814815
+   },
+   "statistics": {
+    "q_bh": 1.0,
+    "clustered_t": 0.6090171437647233,
+    "boot_ci": [
+     -0.008831695337749657,
+     0.01736798926279965
+    ],
+    "month_pos_share": 0.6
+   },
+   "stress": {
+    "slip05": 0.0036982858106222316,
+    "slip10": 0.00269508761910996
+   },
+   "reference_rule": {
+    "tp1_sl1_win_rate": 0.3055555555555556,
+    "tp1_sl1_expected_net": -0.005282468938409755
+   }
+  },
+  {
+   "condition": "sma_20_slope_up",
+   "status": "UNSTABLE",
+   "status_reasons": "uplift 0.0108 не выдерживает поправку на множественные проверки (q_BH=1.000)",
+   "formula": {
+    "signal_time": "close of candle t",
+    "entry": "open of candle t+1",
+    "conditions": [
+     "sma_20_slope_up"
+    ],
+    "timeframe": "1d",
+    "candle_handling": "conservative (stop first inside ambiguous candle)"
+   },
+   "periods": {
+    "train": {
+     "n": 157,
+     "mean_net": 0.008872386490373049,
+     "median_net": 0.0024520065263125,
+     "win_rate": 0.5095541401273885,
+     "uplift_ctrl": 0.010836594473349084
+    },
+    "val": {
+     "n": 1,
+     "mean_net": -0.05965074447886476,
+     "uplift_ctrl": 0.0019057435918037324
+    },
+    "test": {
+     "n": 3,
+     "mean_net": -0.2128607241556656,
+     "uplift_ctrl": -0.17607049080550108
+    }
+   },
+   "excursions": {
+    "mfe": 0.057363042005721745,
+    "mae": -0.04778716302072534,
+    "init_adverse_3": -0.02749020018805493,
+    "median_bars_to_05": 1.0,
+    "hit_05_rate": 0.9617834394904459
+   },
+   "statistics": {
+    "q_bh": 1.0,
+    "clustered_t": 1.6613109710722518,
+    "boot_ci": [
+     -0.0021528230374484782,
+     0.020022426769398367
+    ],
+    "month_pos_share": 0.5384615384615384
+   },
+   "stress": {
+    "slip05": 0.00826724417757314,
+    "slip10": 0.007259479304184829
+   },
+   "reference_rule": {
+    "tp1_sl1_win_rate": 0.31210191082802546,
+    "tp1_sl1_expected_net": -0.0051517250026891755
+   }
+  },
+  {
+   "condition": "st_state_up_7_3",
+   "status": "UNSTABLE",
+   "status_reasons": "uplift 0.0048 не выдерживает поправку на множественные проверки (q_BH=1.000)",
+   "formula": {
+    "signal_time": "close of candle t",
+    "entry": "open of candle t+1",
+    "conditions": [
+     "st_state_up_7_3"
+    ],
+    "timeframe": "1d",
+    "candle_handling": "conservative (stop first inside ambiguous candle)"
+   },
+   "periods": {
+    "train": {
+     "n": 175,
+     "mean_net": 0.0015896334032415613,
+     "median_net": -0.003214058817122778,
+     "win_rate": 0.48,
+     "uplift_ctrl": 0.004815262503519472
+    },
+    "val": {
+     "n": 4,
+     "mean_net": -0.04782252877874821,
+     "uplift_ctrl": 0.008208145664810595
+    },
+    "test": {
+     "n": 4,
+     "mean_net": -0.22363313677051672,
+     "uplift_ctrl": -0.1868429034203522
+    }
+   },
+   "excursions": {
+    "mfe": 0.05922975520947288,
+    "mae": -0.05293645081068196,
+    "init_adverse_3": -0.02913935645913572,
+    "median_bars_to_05": 1.0,
+    "hit_05_rate": 0.96
+   },
+   "statistics": {
+    "q_bh": 1.0,
+    "clustered_t": 0.28006808164767705,
+    "boot_ci": [
+     -0.009809931627976077,
+     0.01384859278233806
+    ],
+    "month_pos_share": 0.5833333333333334
+   },
+   "stress": {
+    "slip05": 0.0009888594348484421,
+    "slip10": -1.1630680264140508e-05
+   },
+   "reference_rule": {
+    "tp1_sl1_win_rate": 0.3028571428571429,
+    "tp1_sl1_expected_net": -0.005336361689674343
+   }
+  },
+  {
+   "condition": "bb10_width_lo",
+   "status": "UNSTABLE",
+   "status_reasons": "uplift 0.0137 не выдерживает поправку на множественные проверки (q_BH=1.000)",
+   "formula": {
+    "signal_time": "close of candle t",
+    "entry": "open of candle t+1",
+    "conditions": [
+     "bb10_width_lo"
+    ],
+    "timeframe": "1d",
+    "candle_handling": "conservative (stop first inside ambiguous candle)"
+   },
+   "periods": {
+    "train": {
+     "n": 101,
+     "mean_net": 0.008490256535166458,
+     "median_net": 0.010874835992386478,
+     "win_rate": 0.5841584158415841,
+     "uplift_ctrl": 0.013716722177385923
+    },
+    "val": {
+     "n": 19,
+     "mean_net": -0.06933091307670906,
+     "uplift_ctrl": -0.011555244856168254
+    },
+    "test": {
+     "n": 19,
+     "mean_net": -0.045366018083311775,
+     "uplift_ctrl": -0.008575784733147261
+    }
+   },
+   "excursions": {
+    "mfe": 0.05759803695506285,
+    "mae": -0.038497992655508594,
+    "init_adverse_3": -0.021686845432020575,
+    "median_bars_to_05": 1.0,
+    "hit_05_rate": 0.9405940594059405
+   },
+   "statistics": {
+    "q_bh": 1.0,
+    "clustered_t": 1.361754200338873,
+    "boot_ci": [
+     -0.0022690027742507915,
+     0.020932649908873557
+    ],
+    "month_pos_share": 0.6
+   },
+   "stress": {
+    "slip05": 0.007885343431737302,
+    "slip10": 0.006877960268812159
+   },
+   "reference_rule": {
+    "tp1_sl1_win_rate": 0.38613861386138615,
+    "tp1_sl1_expected_net": -0.0036730625196025905
+   }
+  }
+ ]
+}

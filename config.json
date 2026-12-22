@@ -1,0 +1,255 @@
+{
+  "symbol": "VKCO",
+  "short_name": "VK",
+  "engine": "stock",
+  "market": "shares",
+  "board": "TQBR",
+  "timeframe": "5m",
+  "tz_label": "Europe/Moscow (UTC+3, метки времени без смещения)",
+  "history": {
+    "years_back": 2,
+    "fixed_from": null,
+    "fixed_till": null
+  },
+  "source": {
+    "mode": "auto",
+    "iss": {
+      "base_url": "https://iss.moex.com/iss",
+      "request_delay_sec": 0.15,
+      "timeout_sec": 30,
+      "retries": 3
+    },
+    "proxy": {
+      "enabled": false,
+      "url": "https://r.jina.ai/",
+      "extra_headers": {
+        "X-No-Cache": "true"
+      },
+      "request_delay_sec": 4.0,
+      "timeout_sec": 90
+    },
+    "finam": {
+      "base_url": "https://export.finam.ru/",
+      "market": 0,
+      "max_days_per_chunk": 90,
+      "em": null
+    },
+    "intraday_geo_check": true,
+    "auto_fallback_daily": true,
+    "intraday_check_always": false
+  },
+  "costs": {
+    "commission_buy": 0.0005,
+    "commission_sell": 0.0005,
+    "slippage_base": 0.0002,
+    "slippage_stress": [
+      0.0005,
+      0.001
+    ]
+  },
+  "horizons": [
+    3,
+    5,
+    10,
+    20,
+    30,
+    60
+  ],
+  "primary_horizon": 10,
+  "secondary_horizon": 30,
+  "profit_levels": [
+    0.005,
+    0.01,
+    0.02,
+    0.03,
+    0.05
+  ],
+  "loss_levels": [
+    -0.005,
+    -0.01,
+    -0.015,
+    -0.02
+  ],
+  "reference_pairs": [
+    [
+      0.01,
+      -0.01
+    ],
+    [
+      0.02,
+      -0.01
+    ]
+  ],
+  "label_window": 120,
+  "splits": {
+    "train": 0.6,
+    "val": 0.2,
+    "test": 0.2
+  },
+  "min_signals": {
+    "n": 60,
+    "days": 20,
+    "months": 4
+  },
+  "status_thresholds": {
+    "promising_uplift": 0.0035,
+    "promising_q": 0.1,
+    "weak_uplift": 0.0015,
+    "weak_q": 0.1,
+    "unstable_q": 0.2,
+    "month_pos_share": 0.5,
+    "month_pos_share_weak": 0.4
+  },
+  "indicators": {
+    "ma_types": [
+      "ema",
+      "sma",
+      "wma"
+    ],
+    "ma_periods": [
+      5,
+      8,
+      9,
+      10,
+      12,
+      14,
+      20,
+      21,
+      24,
+      25,
+      26,
+      30,
+      40,
+      50,
+      100
+    ],
+    "cross_fast": [
+      5,
+      8,
+      9,
+      10,
+      12,
+      21
+    ],
+    "cross_slow": [
+      20,
+      26,
+      30,
+      50,
+      100
+    ],
+    "extra_cross_pairs_ema": [
+      [
+        8,
+        24
+      ],
+      [
+        9,
+        25
+      ],
+      [
+        10,
+        26
+      ],
+      [
+        10,
+        30
+      ],
+      [
+        12,
+        26
+      ]
+    ],
+    "slope_periods": [
+      9,
+      20,
+      26,
+      50
+    ],
+    "price_ma_periods": [
+      9,
+      20,
+      26,
+      50,
+      100
+    ],
+    "rsi_periods": [
+      7,
+      14,
+      21
+    ],
+    "supertrend_atr": [
+      7,
+      10,
+      14,
+      21
+    ],
+    "supertrend_mult": [
+      1.5,
+      2.0,
+      2.5,
+      3.0,
+      3.5,
+      4.0
+    ],
+    "supertrend_dist_subset": [
+      [
+        10,
+        3.0
+      ],
+      [
+        14,
+        2.0
+      ]
+    ],
+    "adx_periods": [
+      10,
+      14,
+      20
+    ],
+    "rvol_periods": [
+      10,
+      20,
+      30,
+      50,
+      100
+    ],
+    "rvol_thresholds": [
+      1.2,
+      1.5,
+      1.8,
+      2.0,
+      2.5,
+      3.0
+    ],
+    "srvol_thresholds": [
+      1.5,
+      2.0
+    ],
+    "atr_periods": [
+      7,
+      14,
+      21
+    ],
+    "bb_periods": [
+      10,
+      20,
+      30
+    ],
+    "bb_mult_events": 2.0,
+    "structure_lookbacks": [
+      5,
+      10,
+      20,
+      30
+    ]
+  },
+  "walk_forward": {
+    "test_days": 60,
+    "min_train_days": 180
+  },
+  "bootstrap_iters": 400,
+  "top_candidates_deep": 3,
+  "max_combo_conditions": 3,
+  "seed": 42
+}

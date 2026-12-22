@@ -1,0 +1,56 @@
+{
+ "duplicates_removed": 0,
+ "ohlc_violations": 0,
+ "zero_volume_rows": 0,
+ "null_ohlc_rows": 0,
+ "weekend_sessions": 2,
+ "n_rows": 507,
+ "period_from": "2024-12-23",
+ "period_till": "2026-12-21",
+ "n_days": 507,
+ "nontrading_weekdays": [
+  "2024-12-31",
+  "2025-01-01",
+  "2025-01-02",
+  "2025-01-07",
+  "2025-05-01",
+  "2025-05-09",
+  "2025-06-12",
+  "2025-11-04",
+  "2025-12-31",
+  "2026-01-01",
+  "2026-01-02",
+  "2026-01-07",
+  "2026-02-23",
+  "2026-05-01",
+  "2026-06-12",
+  "2026-11-04"
+ ],
+ "nontrading_weekdays_n": 16,
+ "overnight_gap_gt10pct": [],
+ "big_daily_moves_gt20pct": [
+  {
+   "date": "2026-11-02",
+   "ret_pct": 31.55
+  },
+  {
+   "date": "2026-11-05",
+   "ret_pct": 22.65
+  }
+ ],
+ "median_daily_turnover_rub": 1030652882.6,
+ "min_daily_turnover_rub": 173255961.05,
+ "median_daily_numtrades": 31433.0,
+ "timezone_note": "Данные ISS приходят в московском времени (UTC+3) и сохраняются как есть, без смещений.",
+ "source_used": "moex_iss_proxy",
+ "tf_effective": "1d",
+ "lot_size": 1,
+ "intraday_restriction": {
+  "restricted": true,
+  "reason": "history_candles перенаправлен на дневной блок (гео-ограничение интрадей ISS)",
+  "probe_window": [
+   "2026-12-08",
+   "2026-12-22"
+  ]
+ }
+}

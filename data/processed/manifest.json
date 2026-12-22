@@ -1,0 +1,67 @@
+{
+ "stages": {
+  "download": {
+   "config_hash": "c5bd5f7125522df8afbadb7e6cb40358",
+   "done": true,
+   "finished_at": "2026-12-22 08:54:23",
+   "outputs": []
+  },
+  "validate": {
+   "config_hash": "c5bd5f7125522df8afbadb7e6cb40358",
+   "done": true,
+   "finished_at": "2026-12-22 08:54:34",
+   "outputs": [
+    "/home/z/my-project/download/VKCO-ENTRY-RESEARCH/data/processed/candles.csv",
+    "/home/z/my-project/download/VKCO-ENTRY-RESEARCH/reports/DATA_QUALITY_REPORT.md"
+   ]
+  },
+  "features": {
+   "config_hash": "c5bd5f7125522df8afbadb7e6cb40358",
+   "done": true,
+   "finished_at": "2026-12-22 08:59:05",
+   "outputs": [
+    "/home/z/my-project/download/VKCO-ENTRY-RESEARCH/data/processed/panel.csv.gz",
+    "/home/z/my-project/download/VKCO-ENTRY-RESEARCH/data/processed/features_catalog.json"
+   ]
+  },
+  "study": {
+   "config_hash": "c5bd5f7125522df8afbadb7e6cb40358",
+   "done": true,
+   "finished_at": "2026-12-22 08:59:10",
+   "outputs": [
+    "/home/z/my-project/download/VKCO-ENTRY-RESEARCH/reports/INDICATOR_STUDY.csv",
+    "/home/z/my-project/download/VKCO-ENTRY-RESEARCH/reports/MOVEMENT_STUDY.csv",
+    "/home/z/my-project/download/VKCO-ENTRY-RESEARCH/reports/PRECURSOR_LIFTS.csv"
+   ]
+  },
+  "verify": {
+   "config_hash": "c5bd5f7125522df8afbadb7e6cb40358",
+   "done": true,
+   "finished_at": "2026-12-22 08:59:14",
+   "outputs": [
+    "/home/z/my-project/download/VKCO-ENTRY-RESEARCH/reports/OOS_VALIDATION.csv",
+    "/home/z/my-project/download/VKCO-ENTRY-RESEARCH/reports/ENTRY_CANDIDATES.csv",
+    "/home/z/my-project/download/VKCO-ENTRY-RESEARCH/reports/TRADE_EXAMPLES.csv"
+   ]
+  },
+  "combinations": {
+   "config_hash": "c5bd5f7125522df8afbadb7e6cb40358",
+   "done": true,
+   "finished_at": "2026-12-22 08:59:12",
+   "outputs": [
+    "/home/z/my-project/download/VKCO-ENTRY-RESEARCH/reports/FACTOR_COMBINATIONS.csv",
+    "/home/z/my-project/download/VKCO-ENTRY-RESEARCH/reports/PARAMETER_STABILITY.csv"
+   ]
+  },
+  "report": {
+   "config_hash": "c5bd5f7125522df8afbadb7e6cb40358",
+   "done": true,
+   "finished_at": "2026-12-22 08:59:23",
+   "outputs": [
+    "/home/z/my-project/download/VKCO-ENTRY-RESEARCH/reports/ENTRY_RESEARCH_REPORT.md",
+    "/home/z/my-project/download/VKCO-ENTRY-RESEARCH/reports/RESEARCH_CONCLUSIONS.md",
+    "/home/z/my-project/download/VKCO-ENTRY-RESEARCH/reports/candidates_results.json"
+   ]
+  }
+ }
+}

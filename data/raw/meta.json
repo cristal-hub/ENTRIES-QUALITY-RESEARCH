@@ -1,0 +1,132 @@
+{
+ "period": {},
+ "chunks": {
+  "raw_daily_VKCO_2024-12.csv": {
+   "rows": 7,
+   "kind": "daily_iss"
+  },
+  "raw_daily_VKCO_2025-01.csv": {
+   "rows": 20,
+   "kind": "daily_iss"
+  },
+  "raw_daily_VKCO_2025-02.csv": {
+   "rows": 20,
+   "kind": "daily_iss"
+  },
+  "raw_daily_VKCO_2025-03.csv": {
+   "rows": 21,
+   "kind": "daily_iss"
+  },
+  "raw_daily_VKCO_2025-04.csv": {
+   "rows": 22,
+   "kind": "daily_iss"
+  },
+  "raw_daily_VKCO_2025-05.csv": {
+   "rows": 20,
+   "kind": "daily_iss"
+  },
+  "raw_daily_VKCO_2025-06.csv": {
+   "rows": 20,
+   "kind": "daily_iss"
+  },
+  "raw_daily_VKCO_2025-07.csv": {
+   "rows": 23,
+   "kind": "daily_iss"
+  },
+  "raw_daily_VKCO_2025-08.csv": {
+   "rows": 21,
+   "kind": "daily_iss"
+  },
+  "raw_daily_VKCO_2025-09.csv": {
+   "rows": 22,
+   "kind": "daily_iss"
+  },
+  "raw_daily_VKCO_2025-10.csv": {
+   "rows": 23,
+   "kind": "daily_iss"
+  },
+  "raw_daily_VKCO_2025-11.csv": {
+   "rows": 20,
+   "kind": "daily_iss"
+  },
+  "raw_daily_VKCO_2025-12.csv": {
+   "rows": 22,
+   "kind": "daily_iss"
+  },
+  "raw_daily_VKCO_2026-01.csv": {
+   "rows": 19,
+   "kind": "daily_iss"
+  },
+  "raw_daily_VKCO_2026-02.csv": {
+   "rows": 19,
+   "kind": "daily_iss"
+  },
+  "raw_daily_VKCO_2026-03.csv": {
+   "rows": 22,
+   "kind": "daily_iss"
+  },
+  "raw_daily_VKCO_2026-04.csv": {
+   "rows": 22,
+   "kind": "daily_iss"
+  },
+  "raw_daily_VKCO_2026-05.csv": {
+   "rows": 20,
+   "kind": "daily_iss"
+  },
+  "raw_daily_VKCO_2026-06.csv": {
+   "rows": 21,
+   "kind": "daily_iss"
+  },
+  "raw_daily_VKCO_2026-07.csv": {
+   "rows": 23,
+   "kind": "daily_iss"
+  },
+  "raw_daily_VKCO_2026-08.csv": {
+   "rows": 21,
+   "kind": "daily_iss"
+  },
+  "raw_daily_VKCO_2026-09.csv": {
+   "rows": 22,
+   "kind": "daily_iss"
+  },
+  "raw_daily_VKCO_2026-10.csv": {
+   "rows": 22,
+   "kind": "daily_iss"
+  },
+  "raw_daily_VKCO_2026-11.csv": {
+   "rows": 20,
+   "kind": "daily_iss"
+  },
+  "raw_daily_VKCO_2026-12.csv": {
+   "rows": 15,
+   "kind": "daily_iss"
+  }
+ },
+ "missing_chunks": [],
+ "symbol": "VKCO",
+ "tf_requested": "1d",
+ "tf_effective": "1d",
+ "source_used": "moex_iss_proxy",
+ "proxy_used": true,
+ "intraday_restriction": {
+  "restricted": true,
+  "reason": "history_candles перенаправлен на дневной блок (гео-ограничение интрадей ISS)",
+  "probe_window": [
+   "2026-12-08",
+   "2026-12-22"
+  ]
+ },
+ "from": "2024-12-22",
+ "till": "2026-12-22",
+ "fetched_at": "2026-12-22 11:54:23",
+ "lot_size": 1,
+ "sec_name": "Полное наименование",
+ "intraday_check": {
+  "restricted": true,
+  "reason": "history_candles перенаправлен на дневной блок (гео-ограничение интрадей ISS)",
+  "probe_window": [
+   "2026-12-08",
+   "2026-12-22"
+  ]
+ }
+}

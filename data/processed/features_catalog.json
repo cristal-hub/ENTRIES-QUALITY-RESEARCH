@@ -1,0 +1,2864 @@
+[
+ {
+  "name": "ema_cross_up_5_20",
+  "group": "ma_cross",
+  "kind": "event",
+  "description": "EMA 5 пересекает 20 снизу вверх"
+ },
+ {
+  "name": "ema_cross_dn_5_20",
+  "group": "ma_cross",
+  "kind": "event",
+  "description": "EMA 5 пересекает 20 сверху вниз"
+ },
+ {
+  "name": "ema_cross_up_5_26",
+  "group": "ma_cross",
+  "kind": "event",
+  "description": "EMA 5 пересекает 26 снизу вверх"
+ },
+ {
+  "name": "ema_cross_dn_5_26",
+  "group": "ma_cross",
+  "kind": "event",
+  "description": "EMA 5 пересекает 26 сверху вниз"
+ },
+ {
+  "name": "ema_cross_up_5_30",
+  "group": "ma_cross",
+  "kind": "event",
+  "description": "EMA 5 пересекает 30 снизу вверх"
+ },
+ {
+  "name": "ema_cross_dn_5_30",
+  "group": "ma_cross",
+  "kind": "event",
+  "description": "EMA 5 пересекает 30 сверху вниз"
+ },
+ {
+  "name": "ema_cross_up_5_50",
+  "group": "ma_cross",
+  "kind": "event",
+  "description": "EMA 5 пересекает 50 снизу вверх"
+ },
+ {
+  "name": "ema_cross_dn_5_50",
+  "group": "ma_cross",
+  "kind": "event",
+  "description": "EMA 5 пересекает 50 сверху вниз"
+ },
+ {
+  "name": "ema_cross_up_5_100",
+  "group": "ma_cross",
+  "kind": "event",
+  "description": "EMA 5 пересекает 100 снизу вверх"
+ },
+ {
+  "name": "ema_cross_dn_5_100",
+  "group": "ma_cross",
+  "kind": "event",
+  "description": "EMA 5 пересекает 100 сверху вниз"
+ },
+ {
+  "name": "ema_cross_up_8_20",
+  "group": "ma_cross",
+  "kind": "event",
+  "description": "EMA 8 пересекает 20 снизу вверх"
+ },
+ {
+  "name": "ema_cross_dn_8_20",
+  "group": "ma_cross",
+  "kind": "event",
+  "description": "EMA 8 пересекает 20 сверху вниз"
+ },
+ {
+  "name": "ema_cross_up_8_26",
+  "group": "ma_cross",
+  "kind": "event",
+  "description": "EMA 8 пересекает 26 снизу вверх"
+ },
+ {
+  "name": "ema_cross_dn_8_26",
+  "group": "ma_cross",
+  "kind": "event",
+  "description": "EMA 8 пересекает 26 сверху вниз"
+ },
+ {
+  "name": "ema_cross_up_8_30",
+  "group": "ma_cross",
+  "kind": "event",
+  "description": "EMA 8 пересекает 30 снизу вверх"
+ },
+ {
+  "name": "ema_cross_dn_8_30",
+  "group": "ma_cross",
+  "kind": "event",
+  "description": "EMA 8 пересекает 30 сверху вниз"
+ },
+ {
+  "name": "ema_cross_up_8_50",
+  "group": "ma_cross",
+  "kind": "event",
+  "description": "EMA 8 пересекает 50 снизу вверх"
+ },
+ {
+  "name": "ema_cross_dn_8_50",
+  "group": "ma_cross",
+  "kind": "event",
+  "description": "EMA 8 пересекает 50 сверху вниз"
+ },
+ {
+  "name": "ema_cross_up_8_100",
+  "group": "ma_cross",
+  "kind": "event",
+  "description": "EMA 8 пересекает 100 снизу вверх"
+ },
+ {
+  "name": "ema_cross_dn_8_100",
+  "group": "ma_cross",
+  "kind": "event",
+  "description": "EMA 8 пересекает 100 сверху вниз"
+ },
+ {
+  "name": "ema_cross_up_9_20",
+  "group": "ma_cross",
+  "kind": "event",
+  "description": "EMA 9 пересекает 20 снизу вверх"
+ },
+ {
+  "name": "ema_cross_dn_9_20",
+  "group": "ma_cross",
+  "kind": "event",
+  "description": "EMA 9 пересекает 20 сверху вниз"
+ },
+ {
+  "name": "ema_cross_up_9_26",
+  "group": "ma_cross",
+  "kind": "event",
+  "description": "EMA 9 пересекает 26 снизу вверх"
+ },
+ {
+  "name": "ema_cross_dn_9_26",
+  "group": "ma_cross",
+  "kind": "event",
+  "description": "EMA 9 пересекает 26 сверху вниз"
+ },
+ {
+  "name": "ema_cross_up_9_30",
+  "group": "ma_cross",
+  "kind": "event",
+  "description": "EMA 9 пересекает 30 снизу вверх"
+ },
+ {
+  "name": "ema_cross_dn_9_30",
+  "group": "ma_cross",
+  "kind": "event",
+  "description": "EMA 9 пересекает 30 сверху вниз"
+ },
+ {
+  "name": "ema_cross_up_9_50",
+  "group": "ma_cross",
+  "kind": "event",
+  "description": "EMA 9 пересекает 50 снизу вверх"
+ },
+ {
+  "name": "ema_cross_dn_9_50",
+  "group": "ma_cross",
+  "kind": "event",
+  "description": "EMA 9 пересекает 50 сверху вниз"
+ },
+ {
+  "name": "ema_cross_up_9_100",
+  "group": "ma_cross",
+  "kind": "event",
+  "description": "EMA 9 пересекает 100 снизу вверх"
+ },
+ {
+  "name": "ema_cross_dn_9_100",
+  "group": "ma_cross",
+  "kind": "event",
+  "description": "EMA 9 пересекает 100 сверху вниз"
+ },
+ {
+  "name": "ema_cross_up_10_20",
+  "group": "ma_cross",
+  "kind": "event",
+  "description": "EMA 10 пересекает 20 снизу вверх"
+ },
+ {
+  "name": "ema_cross_dn_10_20",
+  "group": "ma_cross",
+  "kind": "event",
+  "description": "EMA 10 пересекает 20 сверху вниз"
+ },
+ {
+  "name": "ema_cross_up_10_26",
+  "group": "ma_cross",
+  "kind": "event",
+  "description": "EMA 10 пересекает 26 снизу вверх"
+ },
+ {
+  "name": "ema_cross_dn_10_26",
+  "group": "ma_cross",
+  "kind": "event",
+  "description": "EMA 10 пересекает 26 сверху вниз"
+ },
+ {
+  "name": "ema_cross_up_10_30",
+  "group": "ma_cross",
+  "kind": "event",
+  "description": "EMA 10 пересекает 30 снизу вверх"
+ },
+ {
+  "name": "ema_cross_dn_10_30",
+  "group": "ma_cross",
+  "kind": "event",
+  "description": "EMA 10 пересекает 30 сверху вниз"
+ },
+ {
+  "name": "ema_cross_up_10_50",
+  "group": "ma_cross",
+  "kind": "event",
+  "description": "EMA 10 пересекает 50 снизу вверх"
+ },
+ {
+  "name": "ema_cross_dn_10_50",
+  "group": "ma_cross",
+  "kind": "event",
+  "description": "EMA 10 пересекает 50 сверху вниз"
+ },
+ {
+  "name": "ema_cross_up_10_100",
+  "group": "ma_cross",
+  "kind": "event",
+  "description": "EMA 10 пересекает 100 снизу вверх"
+ },
+ {
+  "name": "ema_cross_dn_10_100",
+  "group": "ma_cross",
+  "kind": "event",
+  "description": "EMA 10 пересекает 100 сверху вниз"
+ },
+ {
+  "name": "ema_cross_up_12_20",
+  "group": "ma_cross",
+  "kind": "event",
+  "description": "EMA 12 пересекает 20 снизу вверх"
+ },
+ {
+  "name": "ema_cross_dn_12_20",
+  "group": "ma_cross",
+  "kind": "event",
+  "description": "EMA 12 пересекает 20 сверху вниз"
+ },
+ {
+  "name": "ema_cross_up_12_26",
+  "group": "ma_cross",
+  "kind": "event",
+  "description": "EMA 12 пересекает 26 снизу вверх"
+ },
+ {
+  "name": "ema_cross_dn_12_26",
+  "group": "ma_cross",
+  "kind": "event",
+  "description": "EMA 12 пересекает 26 сверху вниз"
+ },
+ {
+  "name": "ema_cross_up_12_30",
+  "group": "ma_cross",
+  "kind": "event",
+  "description": "EMA 12 пересекает 30 снизу вверх"
+ },
+ {
+  "name": "ema_cross_dn_12_30",
+  "group": "ma_cross",
+  "kind": "event",
+  "description": "EMA 12 пересекает 30 сверху вниз"
+ },
+ {
+  "name": "ema_cross_up_12_50",
+  "group": "ma_cross",
+  "kind": "event",
+  "description": "EMA 12 пересекает 50 снизу вверх"
+ },
+ {
+  "name": "ema_cross_dn_12_50",
+  "group": "ma_cross",
+  "kind": "event",
+  "description": "EMA 12 пересекает 50 сверху вниз"
+ },
+ {
+  "name": "ema_cross_up_12_100",
+  "group": "ma_cross",
+  "kind": "event",
+  "description": "EMA 12 пересекает 100 снизу вверх"
+ },
+ {
+  "name": "ema_cross_dn_12_100",
+  "group": "ma_cross",
+  "kind": "event",
+  "description": "EMA 12 пересекает 100 сверху вниз"
+ },
+ {
+  "name": "ema_cross_up_21_26",
+  "group": "ma_cross",
+  "kind": "event",
+  "description": "EMA 21 пересекает 26 снизу вверх"
+ },
+ {
+  "name": "ema_cross_dn_21_26",
+  "group": "ma_cross",
+  "kind": "event",
+  "description": "EMA 21 пересекает 26 сверху вниз"
+ },
+ {
+  "name": "ema_cross_up_21_30",
+  "group": "ma_cross",
+  "kind": "event",
+  "description": "EMA 21 пересекает 30 снизу вверх"
+ },
+ {
+  "name": "ema_cross_dn_21_30",
+  "group": "ma_cross",
+  "kind": "event",
+  "description": "EMA 21 пересекает 30 сверху вниз"
+ },
+ {
+  "name": "ema_cross_up_21_50",
+  "group": "ma_cross",
+  "kind": "event",
+  "description": "EMA 21 пересекает 50 снизу вверх"
+ },
+ {
+  "name": "ema_cross_dn_21_50",
+  "group": "ma_cross",
+  "kind": "event",
+  "description": "EMA 21 пересекает 50 сверху вниз"
+ },
+ {
+  "name": "ema_cross_up_21_100",
+  "group": "ma_cross",
+  "kind": "event",
+  "description": "EMA 21 пересекает 100 снизу вверх"
+ },
+ {
+  "name": "ema_cross_dn_21_100",
+  "group": "ma_cross",
+  "kind": "event",
+  "description": "EMA 21 пересекает 100 сверху вниз"
+ },
+ {
+  "name": "sma_cross_up_5_20",
+  "group": "ma_cross",
+  "kind": "event",
+  "description": "SMA 5 пересекает 20 снизу вверх"
+ },
+ {
+  "name": "sma_cross_dn_5_20",
+  "group": "ma_cross",
+  "kind": "event",
+  "description": "SMA 5 пересекает 20 сверху вниз"
+ },
+ {
+  "name": "sma_cross_up_5_26",
+  "group": "ma_cross",
+  "kind": "event",
+  "description": "SMA 5 пересекает 26 снизу вверх"
+ },
+ {
+  "name": "sma_cross_dn_5_26",
+  "group": "ma_cross",
+  "kind": "event",
+  "description": "SMA 5 пересекает 26 сверху вниз"
+ },
+ {
+  "name": "sma_cross_up_5_30",
+  "group": "ma_cross",
+  "kind": "event",
+  "description": "SMA 5 пересекает 30 снизу вверх"
+ },
+ {
+  "name": "sma_cross_dn_5_30",
+  "group": "ma_cross",
+  "kind": "event",
+  "description": "SMA 5 пересекает 30 сверху вниз"
+ },
+ {
+  "name": "sma_cross_up_5_50",
+  "group": "ma_cross",
+  "kind": "event",
+  "description": "SMA 5 пересекает 50 снизу вверх"
+ },
+ {
+  "name": "sma_cross_dn_5_50",
+  "group": "ma_cross",
+  "kind": "event",
+  "description": "SMA 5 пересекает 50 сверху вниз"
+ },
+ {
+  "name": "sma_cross_up_5_100",
+  "group": "ma_cross",
+  "kind": "event",
+  "description": "SMA 5 пересекает 100 снизу вверх"
+ },
+ {
+  "name": "sma_cross_dn_5_100",
+  "group": "ma_cross",
+  "kind": "event",
+  "description": "SMA 5 пересекает 100 сверху вниз"
+ },
+ {
+  "name": "sma_cross_up_8_20",
+  "group": "ma_cross",
+  "kind": "event",
+  "description": "SMA 8 пересекает 20 снизу вверх"
+ },
+ {
+  "name": "sma_cross_dn_8_20",
+  "group": "ma_cross",
+  "kind": "event",
+  "description": "SMA 8 пересекает 20 сверху вниз"
+ },
+ {
+  "name": "sma_cross_up_8_26",
+  "group": "ma_cross",
+  "kind": "event",
+  "description": "SMA 8 пересекает 26 снизу вверх"
+ },
+ {
+  "name": "sma_cross_dn_8_26",
+  "group": "ma_cross",
+  "kind": "event",
+  "description": "SMA 8 пересекает 26 сверху вниз"
+ },
+ {
+  "name": "sma_cross_up_8_30",
+  "group": "ma_cross",
+  "kind": "event",
+  "description": "SMA 8 пересекает 30 снизу вверх"
+ },
+ {
+  "name": "sma_cross_dn_8_30",
+  "group": "ma_cross",
+  "kind": "event",
+  "description": "SMA 8 пересекает 30 сверху вниз"
+ },
+ {
+  "name": "sma_cross_up_8_50",
+  "group": "ma_cross",
+  "kind": "event",
+  "description": "SMA 8 пересекает 50 снизу вверх"
+ },
+ {
+  "name": "sma_cross_dn_8_50",
+  "group": "ma_cross",
+  "kind": "event",
+  "description": "SMA 8 пересекает 50 сверху вниз"
+ },
+ {
+  "name": "sma_cross_up_8_100",
+  "group": "ma_cross",
+  "kind": "event",
+  "description": "SMA 8 пересекает 100 снизу вверх"
+ },
+ {
+  "name": "sma_cross_dn_8_100",
+  "group": "ma_cross",
+  "kind": "event",
+  "description": "SMA 8 пересекает 100 сверху вниз"
+ },
+ {
+  "name": "sma_cross_up_9_20",
+  "group": "ma_cross",
+  "kind": "event",
+  "description": "SMA 9 пересекает 20 снизу вверх"
+ },
+ {
+  "name": "sma_cross_dn_9_20",
+  "group": "ma_cross",
+  "kind": "event",
+  "description": "SMA 9 пересекает 20 сверху вниз"
+ },
+ {
+  "name": "sma_cross_up_9_26",
+  "group": "ma_cross",
+  "kind": "event",
+  "description": "SMA 9 пересекает 26 снизу вверх"
+ },
+ {
+  "name": "sma_cross_dn_9_26",
+  "group": "ma_cross",
+  "kind": "event",
+  "description": "SMA 9 пересекает 26 сверху вниз"
+ },
+ {
+  "name": "sma_cross_up_9_30",
+  "group": "ma_cross",
+  "kind": "event",
+  "description": "SMA 9 пересекает 30 снизу вверх"
+ },
+ {
+  "name": "sma_cross_dn_9_30",
+  "group": "ma_cross",
+  "kind": "event",
+  "description": "SMA 9 пересекает 30 сверху вниз"
+ },
+ {
+  "name": "sma_cross_up_9_50",
+  "group": "ma_cross",
+  "kind": "event",
+  "description": "SMA 9 пересекает 50 снизу вверх"
+ },
+ {
+  "name": "sma_cross_dn_9_50",
+  "group": "ma_cross",
+  "kind": "event",
+  "description": "SMA 9 пересекает 50 сверху вниз"
+ },
+ {
+  "name": "sma_cross_up_9_100",
+  "group": "ma_cross",
+  "kind": "event",
+  "description": "SMA 9 пересекает 100 снизу вверх"
+ },
+ {
+  "name": "sma_cross_dn_9_100",
+  "group": "ma_cross",
+  "kind": "event",
+  "description": "SMA 9 пересекает 100 сверху вниз"
+ },
+ {
+  "name": "sma_cross_up_10_20",
+  "group": "ma_cross",
+  "kind": "event",
+  "description": "SMA 10 пересекает 20 снизу вверх"
+ },
+ {
+  "name": "sma_cross_dn_10_20",
+  "group": "ma_cross",
+  "kind": "event",
+  "description": "SMA 10 пересекает 20 сверху вниз"
+ },
+ {
+  "name": "sma_cross_up_10_26",
+  "group": "ma_cross",
+  "kind": "event",
+  "description": "SMA 10 пересекает 26 снизу вверх"
+ },
+ {
+  "name": "sma_cross_dn_10_26",
+  "group": "ma_cross",
+  "kind": "event",
+  "description": "SMA 10 пересекает 26 сверху вниз"
+ },
+ {
+  "name": "sma_cross_up_10_30",
+  "group": "ma_cross",
+  "kind": "event",
+  "description": "SMA 10 пересекает 30 снизу вверх"
+ },
+ {
+  "name": "sma_cross_dn_10_30",
+  "group": "ma_cross",
+  "kind": "event",
+  "description": "SMA 10 пересекает 30 сверху вниз"
+ },
+ {
+  "name": "sma_cross_up_10_50",
+  "group": "ma_cross",
+  "kind": "event",
+  "description": "SMA 10 пересекает 50 снизу вверх"
+ },
+ {
+  "name": "sma_cross_dn_10_50",
+  "group": "ma_cross",
+  "kind": "event",
+  "description": "SMA 10 пересекает 50 сверху вниз"
+ },
+ {
+  "name": "sma_cross_up_10_100",
+  "group": "ma_cross",
+  "kind": "event",
+  "description": "SMA 10 пересекает 100 снизу вверх"
+ },
+ {
+  "name": "sma_cross_dn_10_100",
+  "group": "ma_cross",
+  "kind": "event",
+  "description": "SMA 10 пересекает 100 сверху вниз"
+ },
+ {
+  "name": "sma_cross_up_12_20",
+  "group": "ma_cross",
+  "kind": "event",
+  "description": "SMA 12 пересекает 20 снизу вверх"
+ },
+ {
+  "name": "sma_cross_dn_12_20",
+  "group": "ma_cross",
+  "kind": "event",
+  "description": "SMA 12 пересекает 20 сверху вниз"
+ },
+ {
+  "name": "sma_cross_up_12_26",
+  "group": "ma_cross",
+  "kind": "event",
+  "description": "SMA 12 пересекает 26 снизу вверх"
+ },
+ {
+  "name": "sma_cross_dn_12_26",
+  "group": "ma_cross",
+  "kind": "event",
+  "description": "SMA 12 пересекает 26 сверху вниз"
+ },
+ {
+  "name": "sma_cross_up_12_30",
+  "group": "ma_cross",
+  "kind": "event",
+  "description": "SMA 12 пересекает 30 снизу вверх"
+ },
+ {
+  "name": "sma_cross_dn_12_30",
+  "group": "ma_cross",
+  "kind": "event",
+  "description": "SMA 12 пересекает 30 сверху вниз"
+ },
+ {
+  "name": "sma_cross_up_12_50",
+  "group": "ma_cross",
+  "kind": "event",
+  "description": "SMA 12 пересекает 50 снизу вверх"
+ },
+ {
+  "name": "sma_cross_dn_12_50",
+  "group": "ma_cross",
+  "kind": "event",
+  "description": "SMA 12 пересекает 50 сверху вниз"
+ },
+ {
+  "name": "sma_cross_up_12_100",
+  "group": "ma_cross",
+  "kind": "event",
+  "description": "SMA 12 пересекает 100 снизу вверх"
+ },
+ {
+  "name": "sma_cross_dn_12_100",
+  "group": "ma_cross",
+  "kind": "event",
+  "description": "SMA 12 пересекает 100 сверху вниз"
+ },
+ {
+  "name": "sma_cross_up_21_26",
+  "group": "ma_cross",
+  "kind": "event",
+  "description": "SMA 21 пересекает 26 снизу вверх"
+ },
+ {
+  "name": "sma_cross_dn_21_26",
+  "group": "ma_cross",
+  "kind": "event",
+  "description": "SMA 21 пересекает 26 сверху вниз"
+ },
+ {
+  "name": "sma_cross_up_21_30",
+  "group": "ma_cross",
+  "kind": "event",
+  "description": "SMA 21 пересекает 30 снизу вверх"
+ },
+ {
+  "name": "sma_cross_dn_21_30",
+  "group": "ma_cross",
+  "kind": "event",
+  "description": "SMA 21 пересекает 30 сверху вниз"
+ },
+ {
+  "name": "sma_cross_up_21_50",
+  "group": "ma_cross",
+  "kind": "event",
+  "description": "SMA 21 пересекает 50 снизу вверх"
+ },
+ {
+  "name": "sma_cross_dn_21_50",
+  "group": "ma_cross",
+  "kind": "event",
+  "description": "SMA 21 пересекает 50 сверху вниз"
+ },
+ {
+  "name": "sma_cross_up_21_100",
+  "group": "ma_cross",
+  "kind": "event",
+  "description": "SMA 21 пересекает 100 снизу вверх"
+ },
+ {
+  "name": "sma_cross_dn_21_100",
+  "group": "ma_cross",
+  "kind": "event",
+  "description": "SMA 21 пересекает 100 сверху вниз"
+ },
+ {
+  "name": "wma_cross_up_5_20",
+  "group": "ma_cross",
+  "kind": "event",
+  "description": "WMA 5 пересекает 20 снизу вверх"
+ },
+ {
+  "name": "wma_cross_dn_5_20",
+  "group": "ma_cross",
+  "kind": "event",
+  "description": "WMA 5 пересекает 20 сверху вниз"
+ },
+ {
+  "name": "wma_cross_up_5_26",
+  "group": "ma_cross",
+  "kind": "event",
+  "description": "WMA 5 пересекает 26 снизу вверх"
+ },
+ {
+  "name": "wma_cross_dn_5_26",
+  "group": "ma_cross",
+  "kind": "event",
+  "description": "WMA 5 пересекает 26 сверху вниз"
+ },
+ {
+  "name": "wma_cross_up_5_30",
+  "group": "ma_cross",
+  "kind": "event",
+  "description": "WMA 5 пересекает 30 снизу вверх"
+ },
+ {
+  "name": "wma_cross_dn_5_30",
+  "group": "ma_cross",
+  "kind": "event",
+  "description": "WMA 5 пересекает 30 сверху вниз"
+ },
+ {
+  "name": "wma_cross_up_5_50",
+  "group": "ma_cross",
+  "kind": "event",
+  "description": "WMA 5 пересекает 50 снизу вверх"
+ },
+ {
+  "name": "wma_cross_dn_5_50",
+  "group": "ma_cross",
+  "kind": "event",
+  "description": "WMA 5 пересекает 50 сверху вниз"
+ },
+ {
+  "name": "wma_cross_up_5_100",
+  "group": "ma_cross",
+  "kind": "event",
+  "description": "WMA 5 пересекает 100 снизу вверх"
+ },
+ {
+  "name": "wma_cross_dn_5_100",
+  "group": "ma_cross",
+  "kind": "event",
+  "description": "WMA 5 пересекает 100 сверху вниз"
+ },
+ {
+  "name": "wma_cross_up_8_20",
+  "group": "ma_cross",
+  "kind": "event",
+  "description": "WMA 8 пересекает 20 снизу вверх"
+ },
+ {
+  "name": "wma_cross_dn_8_20",
+  "group": "ma_cross",
+  "kind": "event",
+  "description": "WMA 8 пересекает 20 сверху вниз"
+ },
+ {
+  "name": "wma_cross_up_8_26",
+  "group": "ma_cross",
+  "kind": "event",
+  "description": "WMA 8 пересекает 26 снизу вверх"
+ },
+ {
+  "name": "wma_cross_dn_8_26",
+  "group": "ma_cross",
+  "kind": "event",
+  "description": "WMA 8 пересекает 26 сверху вниз"
+ },
+ {
+  "name": "wma_cross_up_8_30",
+  "group": "ma_cross",
+  "kind": "event",
+  "description": "WMA 8 пересекает 30 снизу вверх"
+ },
+ {
+  "name": "wma_cross_dn_8_30",
+  "group": "ma_cross",
+  "kind": "event",
+  "description": "WMA 8 пересекает 30 сверху вниз"
+ },
+ {
+  "name": "wma_cross_up_8_50",
+  "group": "ma_cross",
+  "kind": "event",
+  "description": "WMA 8 пересекает 50 снизу вверх"
+ },
+ {
+  "name": "wma_cross_dn_8_50",
+  "group": "ma_cross",
+  "kind": "event",
+  "description": "WMA 8 пересекает 50 сверху вниз"
+ },
+ {
+  "name": "wma_cross_up_8_100",
+  "group": "ma_cross",
+  "kind": "event",
+  "description": "WMA 8 пересекает 100 снизу вверх"
+ },
+ {
+  "name": "wma_cross_dn_8_100",
+  "group": "ma_cross",
+  "kind": "event",
+  "description": "WMA 8 пересекает 100 сверху вниз"
+ },
+ {
+  "name": "wma_cross_up_9_20",
+  "group": "ma_cross",
+  "kind": "event",
+  "description": "WMA 9 пересекает 20 снизу вверх"
+ },
+ {
+  "name": "wma_cross_dn_9_20",
+  "group": "ma_cross",
+  "kind": "event",
+  "description": "WMA 9 пересекает 20 сверху вниз"
+ },
+ {
+  "name": "wma_cross_up_9_26",
+  "group": "ma_cross",
+  "kind": "event",
+  "description": "WMA 9 пересекает 26 снизу вверх"
+ },
+ {
+  "name": "wma_cross_dn_9_26",
+  "group": "ma_cross",
+  "kind": "event",
+  "description": "WMA 9 пересекает 26 сверху вниз"
+ },
+ {
+  "name": "wma_cross_up_9_30",
+  "group": "ma_cross",
+  "kind": "event",
+  "description": "WMA 9 пересекает 30 снизу вверх"
+ },
+ {
+  "name": "wma_cross_dn_9_30",
+  "group": "ma_cross",
+  "kind": "event",
+  "description": "WMA 9 пересекает 30 сверху вниз"
+ },
+ {
+  "name": "wma_cross_up_9_50",
+  "group": "ma_cross",
+  "kind": "event",
+  "description": "WMA 9 пересекает 50 снизу вверх"
+ },
+ {
+  "name": "wma_cross_dn_9_50",
+  "group": "ma_cross",
+  "kind": "event",
+  "description": "WMA 9 пересекает 50 сверху вниз"
+ },
+ {
+  "name": "wma_cross_up_9_100",
+  "group": "ma_cross",
+  "kind": "event",
+  "description": "WMA 9 пересекает 100 снизу вверх"
+ },
+ {
+  "name": "wma_cross_dn_9_100",
+  "group": "ma_cross",
+  "kind": "event",
+  "description": "WMA 9 пересекает 100 сверху вниз"
+ },
+ {
+  "name": "wma_cross_up_10_20",
+  "group": "ma_cross",
+  "kind": "event",
+  "description": "WMA 10 пересекает 20 снизу вверх"
+ },
+ {
+  "name": "wma_cross_dn_10_20",
+  "group": "ma_cross",
+  "kind": "event",
+  "description": "WMA 10 пересекает 20 сверху вниз"
+ },
+ {
+  "name": "wma_cross_up_10_26",
+  "group": "ma_cross",
+  "kind": "event",
+  "description": "WMA 10 пересекает 26 снизу вверх"
+ },
+ {
+  "name": "wma_cross_dn_10_26",
+  "group": "ma_cross",
+  "kind": "event",
+  "description": "WMA 10 пересекает 26 сверху вниз"
+ },
+ {
+  "name": "wma_cross_up_10_30",
+  "group": "ma_cross",
+  "kind": "event",
+  "description": "WMA 10 пересекает 30 снизу вверх"
+ },
+ {
+  "name": "wma_cross_dn_10_30",
+  "group": "ma_cross",
+  "kind": "event",
+  "description": "WMA 10 пересекает 30 сверху вниз"
+ },
+ {
+  "name": "wma_cross_up_10_50",
+  "group": "ma_cross",
+  "kind": "event",
+  "description": "WMA 10 пересекает 50 снизу вверх"
+ },
+ {
+  "name": "wma_cross_dn_10_50",
+  "group": "ma_cross",
+  "kind": "event",
+  "description": "WMA 10 пересекает 50 сверху вниз"
+ },
+ {
+  "name": "wma_cross_up_10_100",
+  "group": "ma_cross",
+  "kind": "event",
+  "description": "WMA 10 пересекает 100 снизу вверх"
+ },
+ {
+  "name": "wma_cross_dn_10_100",
+  "group": "ma_cross",
+  "kind": "event",
+  "description": "WMA 10 пересекает 100 сверху вниз"
+ },
+ {
+  "name": "wma_cross_up_12_20",
+  "group": "ma_cross",
+  "kind": "event",
+  "description": "WMA 12 пересекает 20 снизу вверх"
+ },
+ {
+  "name": "wma_cross_dn_12_20",
+  "group": "ma_cross",
+  "kind": "event",
+  "description": "WMA 12 пересекает 20 сверху вниз"
+ },
+ {
+  "name": "wma_cross_up_12_26",
+  "group": "ma_cross",
+  "kind": "event",
+  "description": "WMA 12 пересекает 26 снизу вверх"
+ },
+ {
+  "name": "wma_cross_dn_12_26",
+  "group": "ma_cross",
+  "kind": "event",
+  "description": "WMA 12 пересекает 26 сверху вниз"
+ },
+ {
+  "name": "wma_cross_up_12_30",
+  "group": "ma_cross",
+  "kind": "event",
+  "description": "WMA 12 пересекает 30 снизу вверх"
+ },
+ {
+  "name": "wma_cross_dn_12_30",
+  "group": "ma_cross",
+  "kind": "event",
+  "description": "WMA 12 пересекает 30 сверху вниз"
+ },
+ {
+  "name": "wma_cross_up_12_50",
+  "group": "ma_cross",
+  "kind": "event",
+  "description": "WMA 12 пересекает 50 снизу вверх"
+ },
+ {
+  "name": "wma_cross_dn_12_50",
+  "group": "ma_cross",
+  "kind": "event",
+  "description": "WMA 12 пересекает 50 сверху вниз"
+ },
+ {
+  "name": "wma_cross_up_12_100",
+  "group": "ma_cross",
+  "kind": "event",
+  "description": "WMA 12 пересекает 100 снизу вверх"
+ },
+ {
+  "name": "wma_cross_dn_12_100",
+  "group": "ma_cross",
+  "kind": "event",
+  "description": "WMA 12 пересекает 100 сверху вниз"
+ },
+ {
+  "name": "wma_cross_up_21_26",
+  "group": "ma_cross",
+  "kind": "event",
+  "description": "WMA 21 пересекает 26 снизу вверх"
+ },
+ {
+  "name": "wma_cross_dn_21_26",
+  "group": "ma_cross",
+  "kind": "event",
+  "description": "WMA 21 пересекает 26 сверху вниз"
+ },
+ {
+  "name": "wma_cross_up_21_30",
+  "group": "ma_cross",
+  "kind": "event",
+  "description": "WMA 21 пересекает 30 снизу вверх"
+ },
+ {
+  "name": "wma_cross_dn_21_30",
+  "group": "ma_cross",
+  "kind": "event",
+  "description": "WMA 21 пересекает 30 сверху вниз"
+ },
+ {
+  "name": "wma_cross_up_21_50",
+  "group": "ma_cross",
+  "kind": "event",
+  "description": "WMA 21 пересекает 50 снизу вверх"
+ },
+ {
+  "name": "wma_cross_dn_21_50",
+  "group": "ma_cross",
+  "kind": "event",
+  "description": "WMA 21 пересекает 50 сверху вниз"
+ },
+ {
+  "name": "wma_cross_up_21_100",
+  "group": "ma_cross",
+  "kind": "event",
+  "description": "WMA 21 пересекает 100 снизу вверх"
+ },
+ {
+  "name": "wma_cross_dn_21_100",
+  "group": "ma_cross",
+  "kind": "event",
+  "description": "WMA 21 пересекает 100 сверху вниз"
+ },
+ {
+  "name": "ema_cross_up_8_24",
+  "group": "ma_cross",
+  "kind": "event",
+  "description": "EMA 8 пересекает 24 снизу вверх"
+ },
+ {
+  "name": "ema_cross_dn_8_24",
+  "group": "ma_cross",
+  "kind": "event",
+  "description": "EMA 8 пересекает 24 сверху вниз"
+ },
+ {
+  "name": "ema_cross_up_9_25",
+  "group": "ma_cross",
+  "kind": "event",
+  "description": "EMA 9 пересекает 25 снизу вверх"
+ },
+ {
+  "name": "ema_cross_dn_9_25",
+  "group": "ma_cross",
+  "kind": "event",
+  "description": "EMA 9 пересекает 25 сверху вниз"
+ },
+ {
+  "name": "bars_since_ema_cross_9_26",
+  "group": "ma_cross",
+  "kind": "numeric",
+  "description": "свечей после последнего пересечения EMA 9/26"
+ },
+ {
+  "name": "ema_9_slope_up",
+  "group": "ma_slope",
+  "kind": "event",
+  "description": "наклон EMA 9 вверх"
+ },
+ {
+  "name": "ema_9_slope_dn",
+  "group": "ma_slope",
+  "kind": "event",
+  "description": "наклон EMA 9 вниз"
+ },
+ {
+  "name": "ema_20_slope_up",
+  "group": "ma_slope",
+  "kind": "event",
+  "description": "наклон EMA 20 вверх"
+ },
+ {
+  "name": "ema_20_slope_dn",
+  "group": "ma_slope",
+  "kind": "event",
+  "description": "наклон EMA 20 вниз"
+ },
+ {
+  "name": "ema_26_slope_up",
+  "group": "ma_slope",
+  "kind": "event",
+  "description": "наклон EMA 26 вверх"
+ },
+ {
+  "name": "ema_26_slope_dn",
+  "group": "ma_slope",
+  "kind": "event",
+  "description": "наклон EMA 26 вниз"
+ },
+ {
+  "name": "ema_50_slope_up",
+  "group": "ma_slope",
+  "kind": "event",
+  "description": "наклон EMA 50 вверх"
+ },
+ {
+  "name": "ema_50_slope_dn",
+  "group": "ma_slope",
+  "kind": "event",
+  "description": "наклон EMA 50 вниз"
+ },
+ {
+  "name": "sma_9_slope_up",
+  "group": "ma_slope",
+  "kind": "event",
+  "description": "наклон SMA 9 вверх"
+ },
+ {
+  "name": "sma_9_slope_dn",
+  "group": "ma_slope",
+  "kind": "event",
+  "description": "наклон SMA 9 вниз"
+ },
+ {
+  "name": "sma_20_slope_up",
+  "group": "ma_slope",
+  "kind": "event",
+  "description": "наклон SMA 20 вверх"
+ },
+ {
+  "name": "sma_20_slope_dn",
+  "group": "ma_slope",
+  "kind": "event",
+  "description": "наклон SMA 20 вниз"
+ },
+ {
+  "name": "sma_26_slope_up",
+  "group": "ma_slope",
+  "kind": "event",
+  "description": "наклон SMA 26 вверх"
+ },
+ {
+  "name": "sma_26_slope_dn",
+  "group": "ma_slope",
+  "kind": "event",
+  "description": "наклон SMA 26 вниз"
+ },
+ {
+  "name": "sma_50_slope_up",
+  "group": "ma_slope",
+  "kind": "event",
+  "description": "наклон SMA 50 вверх"
+ },
+ {
+  "name": "sma_50_slope_dn",
+  "group": "ma_slope",
+  "kind": "event",
+  "description": "наклон SMA 50 вниз"
+ },
+ {
+  "name": "wma_9_slope_up",
+  "group": "ma_slope",
+  "kind": "event",
+  "description": "наклон WMA 9 вверх"
+ },
+ {
+  "name": "wma_9_slope_dn",
+  "group": "ma_slope",
+  "kind": "event",
+  "description": "наклон WMA 9 вниз"
+ },
+ {
+  "name": "wma_20_slope_up",
+  "group": "ma_slope",
+  "kind": "event",
+  "description": "наклон WMA 20 вверх"
+ },
+ {
+  "name": "wma_20_slope_dn",
+  "group": "ma_slope",
+  "kind": "event",
+  "description": "наклон WMA 20 вниз"
+ },
+ {
+  "name": "wma_26_slope_up",
+  "group": "ma_slope",
+  "kind": "event",
+  "description": "наклон WMA 26 вверх"
+ },
+ {
+  "name": "wma_26_slope_dn",
+  "group": "ma_slope",
+  "kind": "event",
+  "description": "наклон WMA 26 вниз"
+ },
+ {
+  "name": "wma_50_slope_up",
+  "group": "ma_slope",
+  "kind": "event",
+  "description": "наклон WMA 50 вверх"
+ },
+ {
+  "name": "wma_50_slope_dn",
+  "group": "ma_slope",
+  "kind": "event",
+  "description": "наклон WMA 50 вниз"
+ },
+ {
+  "name": "rebound_up_ema_9",
+  "group": "ma_price",
+  "kind": "event",
+  "description": "откат к EMA 9 и удержание выше (низ касается, закрытие выше)"
+ },
+ {
+  "name": "reclaim_ema_9",
+  "group": "ma_price",
+  "kind": "event",
+  "description": "возврат цены выше EMA 9"
+ },
+ {
+  "name": "rebound_up_ema_20",
+  "group": "ma_price",
+  "kind": "event",
+  "description": "откат к EMA 20 и удержание выше (низ касается, закрытие выше)"
+ },
+ {
+  "name": "reclaim_ema_20",
+  "group": "ma_price",
+  "kind": "event",
+  "description": "возврат цены выше EMA 20"
+ },
+ {
+  "name": "rebound_up_ema_26",
+  "group": "ma_price",
+  "kind": "event",
+  "description": "откат к EMA 26 и удержание выше (низ касается, закрытие выше)"
+ },
+ {
+  "name": "reclaim_ema_26",
+  "group": "ma_price",
+  "kind": "event",
+  "description": "возврат цены выше EMA 26"
+ },
+ {
+  "name": "rebound_up_ema_50",
+  "group": "ma_price",
+  "kind": "event",
+  "description": "откат к EMA 50 и удержание выше (низ касается, закрытие выше)"
+ },
+ {
+  "name": "reclaim_ema_50",
+  "group": "ma_price",
+  "kind": "event",
+  "description": "возврат цены выше EMA 50"
+ },
+ {
+  "name": "rebound_up_ema_100",
+  "group": "ma_price",
+  "kind": "event",
+  "description": "откат к EMA 100 и удержание выше (низ касается, закрытие выше)"
+ },
+ {
+  "name": "reclaim_ema_100",
+  "group": "ma_price",
+  "kind": "event",
+  "description": "возврат цены выше EMA 100"
+ },
+ {
+  "name": "dist_pct_ema_9_26",
+  "group": "ma_dist",
+  "kind": "numeric",
+  "description": "расстояние EMA9-EMA26 в %"
+ },
+ {
+  "name": "dist_atr_ema_9_26",
+  "group": "ma_dist",
+  "kind": "numeric",
+  "description": "расстояние EMA9-EMA26 в ATR"
+ },
+ {
+  "name": "dist_pct_ema_20_50",
+  "group": "ma_dist",
+  "kind": "numeric",
+  "description": "расстояние EMA20-EMA50 в %"
+ },
+ {
+  "name": "rsi7_cross_up_30",
+  "group": "rsi",
+  "kind": "event",
+  "description": "RSI7 пересекает 30 снизу вверх"
+ },
+ {
+  "name": "rsi7_cross_up_50",
+  "group": "rsi",
+  "kind": "event",
+  "description": "RSI7 пересекает 50 снизу вверх"
+ },
+ {
+  "name": "rsi7_cross_up_60",
+  "group": "rsi",
+  "kind": "event",
+  "description": "RSI7 пересекает 60 снизу вверх"
+ },
+ {
+  "name": "rsi7_rising",
+  "group": "rsi",
+  "kind": "event",
+  "description": "RSI7 растёт (1 и 3 свечи)"
+ },
+ {
+  "name": "rsi7_falling",
+  "group": "rsi",
+  "kind": "event",
+  "description": "RSI7 падает"
+ },
+ {
+  "name": "rsi7_rev_up",
+  "group": "rsi",
+  "kind": "event",
+  "description": "разворот RSI7 вверх"
+ },
+ {
+  "name": "rsi7_speed_hi",
+  "group": "rsi",
+  "kind": "event",
+  "description": "скорость роста RSI7 за 3 свечи >= 5 пунктов"
+ },
+ {
+  "name": "rsi14_cross_up_30",
+  "group": "rsi",
+  "kind": "event",
+  "description": "RSI14 пересекает 30 снизу вверх"
+ },
+ {
+  "name": "rsi14_cross_up_50",
+  "group": "rsi",
+  "kind": "event",
+  "description": "RSI14 пересекает 50 снизу вверх"
+ },
+ {
+  "name": "rsi14_cross_up_60",
+  "group": "rsi",
+  "kind": "event",
+  "description": "RSI14 пересекает 60 снизу вверх"
+ },
+ {
+  "name": "rsi14_rising",
+  "group": "rsi",
+  "kind": "event",
+  "description": "RSI14 растёт (1 и 3 свечи)"
+ },
+ {
+  "name": "rsi14_falling",
+  "group": "rsi",
+  "kind": "event",
+  "description": "RSI14 падает"
+ },
+ {
+  "name": "rsi14_rev_up",
+  "group": "rsi",
+  "kind": "event",
+  "description": "разворот RSI14 вверх"
+ },
+ {
+  "name": "rsi14_speed_hi",
+  "group": "rsi",
+  "kind": "event",
+  "description": "скорость роста RSI14 за 3 свечи >= 5 пунктов"
+ },
+ {
+  "name": "rsi21_cross_up_30",
+  "group": "rsi",
+  "kind": "event",
+  "description": "RSI21 пересекает 30 снизу вверх"
+ },
+ {
+  "name": "rsi21_cross_up_50",
+  "group": "rsi",
+  "kind": "event",
+  "description": "RSI21 пересекает 50 снизу вверх"
+ },
+ {
+  "name": "rsi21_cross_up_60",
+  "group": "rsi",
+  "kind": "event",
+  "description": "RSI21 пересекает 60 снизу вверх"
+ },
+ {
+  "name": "rsi21_rising",
+  "group": "rsi",
+  "kind": "event",
+  "description": "RSI21 растёт (1 и 3 свечи)"
+ },
+ {
+  "name": "rsi21_falling",
+  "group": "rsi",
+  "kind": "event",
+  "description": "RSI21 падает"
+ },
+ {
+  "name": "rsi21_rev_up",
+  "group": "rsi",
+  "kind": "event",
+  "description": "разворот RSI21 вверх"
+ },
+ {
+  "name": "rsi21_speed_hi",
+  "group": "rsi",
+  "kind": "event",
+  "description": "скорость роста RSI21 за 3 свечи >= 5 пунктов"
+ },
+ {
+  "name": "rsi_14",
+  "group": "rsi",
+  "kind": "numeric",
+  "description": "RSI14"
+ },
+ {
+  "name": "st_flip_up_7_1_5",
+  "group": "supertrend",
+  "kind": "event",
+  "description": "Supertrend(7,1.5) сменил направление вверх"
+ },
+ {
+  "name": "st_flip_dn_7_1_5",
+  "group": "supertrend",
+  "kind": "event",
+  "description": "Supertrend(7,1.5) сменил направление вниз"
+ },
+ {
+  "name": "st_state_up_7_1_5",
+  "group": "supertrend",
+  "kind": "event",
+  "description": "Supertrend(7,1.5) в положительном состоянии (фильтр)"
+ },
+ {
+  "name": "st_state_dn_7_1_5",
+  "group": "supertrend",
+  "kind": "event",
+  "description": "Supertrend(7,1.5) в отрицательном состоянии (фильтр)"
+ },
+ {
+  "name": "st_flip_up_7_2",
+  "group": "supertrend",
+  "kind": "event",
+  "description": "Supertrend(7,2.0) сменил направление вверх"
+ },
+ {
+  "name": "st_flip_dn_7_2",
+  "group": "supertrend",
+  "kind": "event",
+  "description": "Supertrend(7,2.0) сменил направление вниз"
+ },
+ {
+  "name": "st_state_up_7_2",
+  "group": "supertrend",
+  "kind": "event",
+  "description": "Supertrend(7,2.0) в положительном состоянии (фильтр)"
+ },
+ {
+  "name": "st_state_dn_7_2",
+  "group": "supertrend",
+  "kind": "event",
+  "description": "Supertrend(7,2.0) в отрицательном состоянии (фильтр)"
+ },
+ {
+  "name": "st_flip_up_7_2_5",
+  "group": "supertrend",
+  "kind": "event",
+  "description": "Supertrend(7,2.5) сменил направление вверх"
+ },
+ {
+  "name": "st_flip_dn_7_2_5",
+  "group": "supertrend",
+  "kind": "event",
+  "description": "Supertrend(7,2.5) сменил направление вниз"
+ },
+ {
+  "name": "st_state_up_7_2_5",
+  "group": "supertrend",
+  "kind": "event",
+  "description": "Supertrend(7,2.5) в положительном состоянии (фильтр)"
+ },
+ {
+  "name": "st_state_dn_7_2_5",
+  "group": "supertrend",
+  "kind": "event",
+  "description": "Supertrend(7,2.5) в отрицательном состоянии (фильтр)"
+ },
+ {
+  "name": "st_flip_up_7_3",
+  "group": "supertrend",
+  "kind": "event",
+  "description": "Supertrend(7,3.0) сменил направление вверх"
+ },
+ {
+  "name": "st_flip_dn_7_3",
+  "group": "supertrend",
+  "kind": "event",
+  "description": "Supertrend(7,3.0) сменил направление вниз"
+ },
+ {
+  "name": "st_state_up_7_3",
+  "group": "supertrend",
+  "kind": "event",
+  "description": "Supertrend(7,3.0) в положительном состоянии (фильтр)"
+ },
+ {
+  "name": "st_state_dn_7_3",
+  "group": "supertrend",
+  "kind": "event",
+  "description": "Supertrend(7,3.0) в отрицательном состоянии (фильтр)"
+ },
+ {
+  "name": "st_flip_up_7_3_5",
+  "group": "supertrend",
+  "kind": "event",
+  "description": "Supertrend(7,3.5) сменил направление вверх"
+ },
+ {
+  "name": "st_flip_dn_7_3_5",
+  "group": "supertrend",
+  "kind": "event",
+  "description": "Supertrend(7,3.5) сменил направление вниз"
+ },
+ {
+  "name": "st_state_up_7_3_5",
+  "group": "supertrend",
+  "kind": "event",
+  "description": "Supertrend(7,3.5) в положительном состоянии (фильтр)"
+ },
+ {
+  "name": "st_state_dn_7_3_5",
+  "group": "supertrend",
+  "kind": "event",
+  "description": "Supertrend(7,3.5) в отрицательном состоянии (фильтр)"
+ },
+ {
+  "name": "st_flip_up_7_4",
+  "group": "supertrend",
+  "kind": "event",
+  "description": "Supertrend(7,4.0) сменил направление вверх"
+ },
+ {
+  "name": "st_flip_dn_7_4",
+  "group": "supertrend",
+  "kind": "event",
+  "description": "Supertrend(7,4.0) сменил направление вниз"
+ },
+ {
+  "name": "st_state_up_7_4",
+  "group": "supertrend",
+  "kind": "event",
+  "description": "Supertrend(7,4.0) в положительном состоянии (фильтр)"
+ },
+ {
+  "name": "st_state_dn_7_4",
+  "group": "supertrend",
+  "kind": "event",
+  "description": "Supertrend(7,4.0) в отрицательном состоянии (фильтр)"
+ },
+ {
+  "name": "st_flip_up_10_1_5",
+  "group": "supertrend",
+  "kind": "event",
+  "description": "Supertrend(10,1.5) сменил направление вверх"
+ },
+ {
+  "name": "st_flip_dn_10_1_5",
+  "group": "supertrend",
+  "kind": "event",
+  "description": "Supertrend(10,1.5) сменил направление вниз"
+ },
+ {
+  "name": "st_state_up_10_1_5",
+  "group": "supertrend",
+  "kind": "event",
+  "description": "Supertrend(10,1.5) в положительном состоянии (фильтр)"
+ },
+ {
+  "name": "st_state_dn_10_1_5",
+  "group": "supertrend",
+  "kind": "event",
+  "description": "Supertrend(10,1.5) в отрицательном состоянии (фильтр)"
+ },
+ {
+  "name": "st_flip_up_10_2",
+  "group": "supertrend",
+  "kind": "event",
+  "description": "Supertrend(10,2.0) сменил направление вверх"
+ },
+ {
+  "name": "st_flip_dn_10_2",
+  "group": "supertrend",
+  "kind": "event",
+  "description": "Supertrend(10,2.0) сменил направление вниз"
+ },
+ {
+  "name": "st_state_up_10_2",
+  "group": "supertrend",
+  "kind": "event",
+  "description": "Supertrend(10,2.0) в положительном состоянии (фильтр)"
+ },
+ {
+  "name": "st_state_dn_10_2",
+  "group": "supertrend",
+  "kind": "event",
+  "description": "Supertrend(10,2.0) в отрицательном состоянии (фильтр)"
+ },
+ {
+  "name": "st_flip_up_10_2_5",
+  "group": "supertrend",
+  "kind": "event",
+  "description": "Supertrend(10,2.5) сменил направление вверх"
+ },
+ {
+  "name": "st_flip_dn_10_2_5",
+  "group": "supertrend",
+  "kind": "event",
+  "description": "Supertrend(10,2.5) сменил направление вниз"
+ },
+ {
+  "name": "st_state_up_10_2_5",
+  "group": "supertrend",
+  "kind": "event",
+  "description": "Supertrend(10,2.5) в положительном состоянии (фильтр)"
+ },
+ {
+  "name": "st_state_dn_10_2_5",
+  "group": "supertrend",
+  "kind": "event",
+  "description": "Supertrend(10,2.5) в отрицательном состоянии (фильтр)"
+ },
+ {
+  "name": "st_flip_up_10_3",
+  "group": "supertrend",
+  "kind": "event",
+  "description": "Supertrend(10,3.0) сменил направление вверх"
+ },
+ {
+  "name": "st_flip_dn_10_3",
+  "group": "supertrend",
+  "kind": "event",
+  "description": "Supertrend(10,3.0) сменил направление вниз"
+ },
+ {
+  "name": "st_state_up_10_3",
+  "group": "supertrend",
+  "kind": "event",
+  "description": "Supertrend(10,3.0) в положительном состоянии (фильтр)"
+ },
+ {
+  "name": "st_state_dn_10_3",
+  "group": "supertrend",
+  "kind": "event",
+  "description": "Supertrend(10,3.0) в отрицательном состоянии (фильтр)"
+ },
+ {
+  "name": "st_flip_up_10_3_5",
+  "group": "supertrend",
+  "kind": "event",
+  "description": "Supertrend(10,3.5) сменил направление вверх"
+ },
+ {
+  "name": "st_flip_dn_10_3_5",
+  "group": "supertrend",
+  "kind": "event",
+  "description": "Supertrend(10,3.5) сменил направление вниз"
+ },
+ {
+  "name": "st_state_up_10_3_5",
+  "group": "supertrend",
+  "kind": "event",
+  "description": "Supertrend(10,3.5) в положительном состоянии (фильтр)"
+ },
+ {
+  "name": "st_state_dn_10_3_5",
+  "group": "supertrend",
+  "kind": "event",
+  "description": "Supertrend(10,3.5) в отрицательном состоянии (фильтр)"
+ },
+ {
+  "name": "st_flip_up_10_4",
+  "group": "supertrend",
+  "kind": "event",
+  "description": "Supertrend(10,4.0) сменил направление вверх"
+ },
+ {
+  "name": "st_flip_dn_10_4",
+  "group": "supertrend",
+  "kind": "event",
+  "description": "Supertrend(10,4.0) сменил направление вниз"
+ },
+ {
+  "name": "st_state_up_10_4",
+  "group": "supertrend",
+  "kind": "event",
+  "description": "Supertrend(10,4.0) в положительном состоянии (фильтр)"
+ },
+ {
+  "name": "st_state_dn_10_4",
+  "group": "supertrend",
+  "kind": "event",
+  "description": "Supertrend(10,4.0) в отрицательном состоянии (фильтр)"
+ },
+ {
+  "name": "st_flip_up_14_1_5",
+  "group": "supertrend",
+  "kind": "event",
+  "description": "Supertrend(14,1.5) сменил направление вверх"
+ },
+ {
+  "name": "st_flip_dn_14_1_5",
+  "group": "supertrend",
+  "kind": "event",
+  "description": "Supertrend(14,1.5) сменил направление вниз"
+ },
+ {
+  "name": "st_state_up_14_1_5",
+  "group": "supertrend",
+  "kind": "event",
+  "description": "Supertrend(14,1.5) в положительном состоянии (фильтр)"
+ },
+ {
+  "name": "st_state_dn_14_1_5",
+  "group": "supertrend",
+  "kind": "event",
+  "description": "Supertrend(14,1.5) в отрицательном состоянии (фильтр)"
+ },
+ {
+  "name": "st_flip_up_14_2",
+  "group": "supertrend",
+  "kind": "event",
+  "description": "Supertrend(14,2.0) сменил направление вверх"
+ },
+ {
+  "name": "st_flip_dn_14_2",
+  "group": "supertrend",
+  "kind": "event",
+  "description": "Supertrend(14,2.0) сменил направление вниз"
+ },
+ {
+  "name": "st_state_up_14_2",
+  "group": "supertrend",
+  "kind": "event",
+  "description": "Supertrend(14,2.0) в положительном состоянии (фильтр)"
+ },
+ {
+  "name": "st_state_dn_14_2",
+  "group": "supertrend",
+  "kind": "event",
+  "description": "Supertrend(14,2.0) в отрицательном состоянии (фильтр)"
+ },
+ {
+  "name": "st_flip_up_14_2_5",
+  "group": "supertrend",
+  "kind": "event",
+  "description": "Supertrend(14,2.5) сменил направление вверх"
+ },
+ {
+  "name": "st_flip_dn_14_2_5",
+  "group": "supertrend",
+  "kind": "event",
+  "description": "Supertrend(14,2.5) сменил направление вниз"
+ },
+ {
+  "name": "st_state_up_14_2_5",
+  "group": "supertrend",
+  "kind": "event",
+  "description": "Supertrend(14,2.5) в положительном состоянии (фильтр)"
+ },
+ {
+  "name": "st_state_dn_14_2_5",
+  "group": "supertrend",
+  "kind": "event",
+  "description": "Supertrend(14,2.5) в отрицательном состоянии (фильтр)"
+ },
+ {
+  "name": "st_flip_up_14_3",
+  "group": "supertrend",
+  "kind": "event",
+  "description": "Supertrend(14,3.0) сменил направление вверх"
+ },
+ {
+  "name": "st_flip_dn_14_3",
+  "group": "supertrend",
+  "kind": "event",
+  "description": "Supertrend(14,3.0) сменил направление вниз"
+ },
+ {
+  "name": "st_state_up_14_3",
+  "group": "supertrend",
+  "kind": "event",
+  "description": "Supertrend(14,3.0) в положительном состоянии (фильтр)"
+ },
+ {
+  "name": "st_state_dn_14_3",
+  "group": "supertrend",
+  "kind": "event",
+  "description": "Supertrend(14,3.0) в отрицательном состоянии (фильтр)"
+ },
+ {
+  "name": "st_flip_up_14_3_5",
+  "group": "supertrend",
+  "kind": "event",
+  "description": "Supertrend(14,3.5) сменил направление вверх"
+ },
+ {
+  "name": "st_flip_dn_14_3_5",
+  "group": "supertrend",
+  "kind": "event",
+  "description": "Supertrend(14,3.5) сменил направление вниз"
+ },
+ {
+  "name": "st_state_up_14_3_5",
+  "group": "supertrend",
+  "kind": "event",
+  "description": "Supertrend(14,3.5) в положительном состоянии (фильтр)"
+ },
+ {
+  "name": "st_state_dn_14_3_5",
+  "group": "supertrend",
+  "kind": "event",
+  "description": "Supertrend(14,3.5) в отрицательном состоянии (фильтр)"
+ },
+ {
+  "name": "st_flip_up_14_4",
+  "group": "supertrend",
+  "kind": "event",
+  "description": "Supertrend(14,4.0) сменил направление вверх"
+ },
+ {
+  "name": "st_flip_dn_14_4",
+  "group": "supertrend",
+  "kind": "event",
+  "description": "Supertrend(14,4.0) сменил направление вниз"
+ },
+ {
+  "name": "st_state_up_14_4",
+  "group": "supertrend",
+  "kind": "event",
+  "description": "Supertrend(14,4.0) в положительном состоянии (фильтр)"
+ },
+ {
+  "name": "st_state_dn_14_4",
+  "group": "supertrend",
+  "kind": "event",
+  "description": "Supertrend(14,4.0) в отрицательном состоянии (фильтр)"
+ },
+ {
+  "name": "st_flip_up_21_1_5",
+  "group": "supertrend",
+  "kind": "event",
+  "description": "Supertrend(21,1.5) сменил направление вверх"
+ },
+ {
+  "name": "st_flip_dn_21_1_5",
+  "group": "supertrend",
+  "kind": "event",
+  "description": "Supertrend(21,1.5) сменил направление вниз"
+ },
+ {
+  "name": "st_state_up_21_1_5",
+  "group": "supertrend",
+  "kind": "event",
+  "description": "Supertrend(21,1.5) в положительном состоянии (фильтр)"
+ },
+ {
+  "name": "st_state_dn_21_1_5",
+  "group": "supertrend",
+  "kind": "event",
+  "description": "Supertrend(21,1.5) в отрицательном состоянии (фильтр)"
+ },
+ {
+  "name": "st_flip_up_21_2",
+  "group": "supertrend",
+  "kind": "event",
+  "description": "Supertrend(21,2.0) сменил направление вверх"
+ },
+ {
+  "name": "st_flip_dn_21_2",
+  "group": "supertrend",
+  "kind": "event",
+  "description": "Supertrend(21,2.0) сменил направление вниз"
+ },
+ {
+  "name": "st_state_up_21_2",
+  "group": "supertrend",
+  "kind": "event",
+  "description": "Supertrend(21,2.0) в положительном состоянии (фильтр)"
+ },
+ {
+  "name": "st_state_dn_21_2",
+  "group": "supertrend",
+  "kind": "event",
+  "description": "Supertrend(21,2.0) в отрицательном состоянии (фильтр)"
+ },
+ {
+  "name": "st_flip_up_21_2_5",
+  "group": "supertrend",
+  "kind": "event",
+  "description": "Supertrend(21,2.5) сменил направление вверх"
+ },
+ {
+  "name": "st_flip_dn_21_2_5",
+  "group": "supertrend",
+  "kind": "event",
+  "description": "Supertrend(21,2.5) сменил направление вниз"
+ },
+ {
+  "name": "st_state_up_21_2_5",
+  "group": "supertrend",
+  "kind": "event",
+  "description": "Supertrend(21,2.5) в положительном состоянии (фильтр)"
+ },
+ {
+  "name": "st_state_dn_21_2_5",
+  "group": "supertrend",
+  "kind": "event",
+  "description": "Supertrend(21,2.5) в отрицательном состоянии (фильтр)"
+ },
+ {
+  "name": "st_flip_up_21_3",
+  "group": "supertrend",
+  "kind": "event",
+  "description": "Supertrend(21,3.0) сменил направление вверх"
+ },
+ {
+  "name": "st_flip_dn_21_3",
+  "group": "supertrend",
+  "kind": "event",
+  "description": "Supertrend(21,3.0) сменил направление вниз"
+ },
+ {
+  "name": "st_state_up_21_3",
+  "group": "supertrend",
+  "kind": "event",
+  "description": "Supertrend(21,3.0) в положительном состоянии (фильтр)"
+ },
+ {
+  "name": "st_state_dn_21_3",
+  "group": "supertrend",
+  "kind": "event",
+  "description": "Supertrend(21,3.0) в отрицательном состоянии (фильтр)"
+ },
+ {
+  "name": "st_flip_up_21_3_5",
+  "group": "supertrend",
+  "kind": "event",
+  "description": "Supertrend(21,3.5) сменил направление вверх"
+ },
+ {
+  "name": "st_flip_dn_21_3_5",
+  "group": "supertrend",
+  "kind": "event",
+  "description": "Supertrend(21,3.5) сменил направление вниз"
+ },
+ {
+  "name": "st_state_up_21_3_5",
+  "group": "supertrend",
+  "kind": "event",
+  "description": "Supertrend(21,3.5) в положительном состоянии (фильтр)"
+ },
+ {
+  "name": "st_state_dn_21_3_5",
+  "group": "supertrend",
+  "kind": "event",
+  "description": "Supertrend(21,3.5) в отрицательном состоянии (фильтр)"
+ },
+ {
+  "name": "st_flip_up_21_4",
+  "group": "supertrend",
+  "kind": "event",
+  "description": "Supertrend(21,4.0) сменил направление вверх"
+ },
+ {
+  "name": "st_flip_dn_21_4",
+  "group": "supertrend",
+  "kind": "event",
+  "description": "Supertrend(21,4.0) сменил направление вниз"
+ },
+ {
+  "name": "st_state_up_21_4",
+  "group": "supertrend",
+  "kind": "event",
+  "description": "Supertrend(21,4.0) в положительном состоянии (фильтр)"
+ },
+ {
+  "name": "st_state_dn_21_4",
+  "group": "supertrend",
+  "kind": "event",
+  "description": "Supertrend(21,4.0) в отрицательном состоянии (фильтр)"
+ },
+ {
+  "name": "st_dist_10_3",
+  "group": "supertrend",
+  "kind": "numeric",
+  "description": "расстояние цены до линии Supertrend(10,3.0) в ATR"
+ },
+ {
+  "name": "st_dist_hi_10_3",
+  "group": "supertrend",
+  "kind": "event",
+  "description": "цена выше линии Supertrend(10,3.0) минимум на 1 ATR"
+ },
+ {
+  "name": "bars_since_st_flip_10_3",
+  "group": "supertrend",
+  "kind": "numeric",
+  "description": "свечей после смены направления Supertrend(10,3.0)"
+ },
+ {
+  "name": "st_dist_14_2",
+  "group": "supertrend",
+  "kind": "numeric",
+  "description": "расстояние цены до линии Supertrend(14,2.0) в ATR"
+ },
+ {
+  "name": "st_dist_hi_14_2",
+  "group": "supertrend",
+  "kind": "event",
+  "description": "цена выше линии Supertrend(14,2.0) минимум на 1 ATR"
+ },
+ {
+  "name": "bars_since_st_flip_14_2",
+  "group": "supertrend",
+  "kind": "numeric",
+  "description": "свечей после смены направления Supertrend(14,2.0)"
+ },
+ {
+  "name": "adx10_gt_15",
+  "group": "adx",
+  "kind": "event",
+  "description": "ADX10 выше 15"
+ },
+ {
+  "name": "adx10_gt_20",
+  "group": "adx",
+  "kind": "event",
+  "description": "ADX10 выше 20"
+ },
+ {
+  "name": "adx10_gt_25",
+  "group": "adx",
+  "kind": "event",
+  "description": "ADX10 выше 25"
+ },
+ {
+  "name": "adx10_gt_30",
+  "group": "adx",
+  "kind": "event",
+  "description": "ADX10 выше 30"
+ },
+ {
+  "name": "adx10_rising",
+  "group": "adx",
+  "kind": "event",
+  "description": "ADX10 растёт"
+ },
+ {
+  "name": "adx10_falling",
+  "group": "adx",
+  "kind": "event",
+  "description": "ADX10 падает"
+ },
+ {
+  "name": "di_cross_up_10",
+  "group": "adx",
+  "kind": "event",
+  "description": "+DI10 пересекает -DI снизу вверх"
+ },
+ {
+  "name": "pdi_gt_ndi_10",
+  "group": "adx",
+  "kind": "event",
+  "description": "+DI10 выше -DI (фильтр)"
+ },
+ {
+  "name": "adx14_gt_15",
+  "group": "adx",
+  "kind": "event",
+  "description": "ADX14 выше 15"
+ },
+ {
+  "name": "adx14_gt_20",
+  "group": "adx",
+  "kind": "event",
+  "description": "ADX14 выше 20"
+ },
+ {
+  "name": "adx14_gt_25",
+  "group": "adx",
+  "kind": "event",
+  "description": "ADX14 выше 25"
+ },
+ {
+  "name": "adx14_gt_30",
+  "group": "adx",
+  "kind": "event",
+  "description": "ADX14 выше 30"
+ },
+ {
+  "name": "adx14_rising",
+  "group": "adx",
+  "kind": "event",
+  "description": "ADX14 растёт"
+ },
+ {
+  "name": "adx14_falling",
+  "group": "adx",
+  "kind": "event",
+  "description": "ADX14 падает"
+ },
+ {
+  "name": "di_cross_up_14",
+  "group": "adx",
+  "kind": "event",
+  "description": "+DI14 пересекает -DI снизу вверх"
+ },
+ {
+  "name": "pdi_gt_ndi_14",
+  "group": "adx",
+  "kind": "event",
+  "description": "+DI14 выше -DI (фильтр)"
+ },
+ {
+  "name": "adx_14",
+  "group": "adx",
+  "kind": "numeric",
+  "description": "ADX14"
+ },
+ {
+  "name": "pdi_14",
+  "group": "adx",
+  "kind": "numeric",
+  "description": "+DI14"
+ },
+ {
+  "name": "ndi_14",
+  "group": "adx",
+  "kind": "numeric",
+  "description": "-DI14"
+ },
+ {
+  "name": "adx20_gt_15",
+  "group": "adx",
+  "kind": "event",
+  "description": "ADX20 выше 15"
+ },
+ {
+  "name": "adx20_gt_20",
+  "group": "adx",
+  "kind": "event",
+  "description": "ADX20 выше 20"
+ },
+ {
+  "name": "adx20_gt_25",
+  "group": "adx",
+  "kind": "event",
+  "description": "ADX20 выше 25"
+ },
+ {
+  "name": "adx20_gt_30",
+  "group": "adx",
+  "kind": "event",
+  "description": "ADX20 выше 30"
+ },
+ {
+  "name": "adx20_rising",
+  "group": "adx",
+  "kind": "event",
+  "description": "ADX20 растёт"
+ },
+ {
+  "name": "adx20_falling",
+  "group": "adx",
+  "kind": "event",
+  "description": "ADX20 падает"
+ },
+ {
+  "name": "di_cross_up_20",
+  "group": "adx",
+  "kind": "event",
+  "description": "+DI20 пересекает -DI снизу вверх"
+ },
+ {
+  "name": "pdi_gt_ndi_20",
+  "group": "adx",
+  "kind": "event",
+  "description": "+DI20 выше -DI (фильтр)"
+ },
+ {
+  "name": "rvol_10",
+  "group": "volume",
+  "kind": "numeric",
+  "description": "RVOL: объём к среднему объёму предыдущих 10 свечей"
+ },
+ {
+  "name": "rvol10_ge_1_2",
+  "group": "volume",
+  "kind": "event",
+  "description": "RVOL10 >= 1.2"
+ },
+ {
+  "name": "rvol10_ge_1_5",
+  "group": "volume",
+  "kind": "event",
+  "description": "RVOL10 >= 1.5"
+ },
+ {
+  "name": "rvol10_ge_1_8",
+  "group": "volume",
+  "kind": "event",
+  "description": "RVOL10 >= 1.8"
+ },
+ {
+  "name": "rvol10_ge_2_0",
+  "group": "volume",
+  "kind": "event",
+  "description": "RVOL10 >= 2.0"
+ },
+ {
+  "name": "rvol10_ge_2_5",
+  "group": "volume",
+  "kind": "event",
+  "description": "RVOL10 >= 2.5"
+ },
+ {
+  "name": "rvol10_ge_3_0",
+  "group": "volume",
+  "kind": "event",
+  "description": "RVOL10 >= 3.0"
+ },
+ {
+  "name": "rvol_20",
+  "group": "volume",
+  "kind": "numeric",
+  "description": "RVOL: объём к среднему объёму предыдущих 20 свечей"
+ },
+ {
+  "name": "rvol20_ge_1_2",
+  "group": "volume",
+  "kind": "event",
+  "description": "RVOL20 >= 1.2"
+ },
+ {
+  "name": "rvol20_ge_1_5",
+  "group": "volume",
+  "kind": "event",
+  "description": "RVOL20 >= 1.5"
+ },
+ {
+  "name": "rvol20_ge_1_8",
+  "group": "volume",
+  "kind": "event",
+  "description": "RVOL20 >= 1.8"
+ },
+ {
+  "name": "rvol20_ge_2_0",
+  "group": "volume",
+  "kind": "event",
+  "description": "RVOL20 >= 2.0"
+ },
+ {
+  "name": "rvol20_ge_2_5",
+  "group": "volume",
+  "kind": "event",
+  "description": "RVOL20 >= 2.5"
+ },
+ {
+  "name": "rvol20_ge_3_0",
+  "group": "volume",
+  "kind": "event",
+  "description": "RVOL20 >= 3.0"
+ },
+ {
+  "name": "rvol_30",
+  "group": "volume",
+  "kind": "numeric",
+  "description": "RVOL: объём к среднему объёму предыдущих 30 свечей"
+ },
+ {
+  "name": "rvol30_ge_1_2",
+  "group": "volume",
+  "kind": "event",
+  "description": "RVOL30 >= 1.2"
+ },
+ {
+  "name": "rvol30_ge_1_5",
+  "group": "volume",
+  "kind": "event",
+  "description": "RVOL30 >= 1.5"
+ },
+ {
+  "name": "rvol30_ge_1_8",
+  "group": "volume",
+  "kind": "event",
+  "description": "RVOL30 >= 1.8"
+ },
+ {
+  "name": "rvol30_ge_2_0",
+  "group": "volume",
+  "kind": "event",
+  "description": "RVOL30 >= 2.0"
+ },
+ {
+  "name": "rvol30_ge_2_5",
+  "group": "volume",
+  "kind": "event",
+  "description": "RVOL30 >= 2.5"
+ },
+ {
+  "name": "rvol30_ge_3_0",
+  "group": "volume",
+  "kind": "event",
+  "description": "RVOL30 >= 3.0"
+ },
+ {
+  "name": "rvol_50",
+  "group": "volume",
+  "kind": "numeric",
+  "description": "RVOL: объём к среднему объёму предыдущих 50 свечей"
+ },
+ {
+  "name": "rvol50_ge_1_2",
+  "group": "volume",
+  "kind": "event",
+  "description": "RVOL50 >= 1.2"
+ },
+ {
+  "name": "rvol50_ge_1_5",
+  "group": "volume",
+  "kind": "event",
+  "description": "RVOL50 >= 1.5"
+ },
+ {
+  "name": "rvol50_ge_1_8",
+  "group": "volume",
+  "kind": "event",
+  "description": "RVOL50 >= 1.8"
+ },
+ {
+  "name": "rvol50_ge_2_0",
+  "group": "volume",
+  "kind": "event",
+  "description": "RVOL50 >= 2.0"
+ },
+ {
+  "name": "rvol50_ge_2_5",
+  "group": "volume",
+  "kind": "event",
+  "description": "RVOL50 >= 2.5"
+ },
+ {
+  "name": "rvol50_ge_3_0",
+  "group": "volume",
+  "kind": "event",
+  "description": "RVOL50 >= 3.0"
+ },
+ {
+  "name": "rvol_100",
+  "group": "volume",
+  "kind": "numeric",
+  "description": "RVOL: объём к среднему объёму предыдущих 100 свечей"
+ },
+ {
+  "name": "rvol100_ge_1_2",
+  "group": "volume",
+  "kind": "event",
+  "description": "RVOL100 >= 1.2"
+ },
+ {
+  "name": "rvol100_ge_1_5",
+  "group": "volume",
+  "kind": "event",
+  "description": "RVOL100 >= 1.5"
+ },
+ {
+  "name": "rvol100_ge_1_8",
+  "group": "volume",
+  "kind": "event",
+  "description": "RVOL100 >= 1.8"
+ },
+ {
+  "name": "rvol100_ge_2_0",
+  "group": "volume",
+  "kind": "event",
+  "description": "RVOL100 >= 2.0"
+ },
+ {
+  "name": "rvol100_ge_2_5",
+  "group": "volume",
+  "kind": "event",
+  "description": "RVOL100 >= 2.5"
+ },
+ {
+  "name": "rvol100_ge_3_0",
+  "group": "volume",
+  "kind": "event",
+  "description": "RVOL100 >= 3.0"
+ },
+ {
+  "name": "vol_rising3",
+  "group": "volume",
+  "kind": "event",
+  "description": "объём растёт три свечи подряд"
+ },
+ {
+  "name": "p_up_vol_up",
+  "group": "volume",
+  "kind": "event",
+  "description": "рост цены при росте объёма"
+ },
+ {
+  "name": "p_up_vol_dn",
+  "group": "volume",
+  "kind": "event",
+  "description": "рост цены при падении объёма"
+ },
+ {
+  "name": "p_dn_vol_up",
+  "group": "volume",
+  "kind": "event",
+  "description": "падение цены при росте объёма"
+ },
+ {
+  "name": "green_rvol",
+  "group": "volume",
+  "kind": "event",
+  "description": "растущая свеча с RVOL20 >= 1.5"
+ },
+ {
+  "name": "red_rvol",
+  "group": "volume",
+  "kind": "event",
+  "description": "падающая свеча с RVOL20 >= 2"
+ },
+ {
+  "name": "up_vol_share20",
+  "group": "volume_proxy",
+  "kind": "numeric",
+  "description": "PROXY доля объёма растущих свечей за 20 свечей"
+ },
+ {
+  "name": "upshare20_ge_60",
+  "group": "volume_proxy",
+  "kind": "event",
+  "description": "PROXY доля объёма растущих свечей >= 60%"
+ },
+ {
+  "name": "cvd20",
+  "group": "volume_proxy",
+  "kind": "numeric",
+  "description": "PROXY кумулятивный объёмно-дельта за 20 свечей"
+ },
+ {
+  "name": "cvd20_pos",
+  "group": "volume_proxy",
+  "kind": "event",
+  "description": "PROXY CVD20 положительный"
+ },
+ {
+  "name": "atr_7",
+  "group": "volatility",
+  "kind": "numeric",
+  "description": "ATR7"
+ },
+ {
+  "name": "atr_7_pct",
+  "group": "volatility",
+  "kind": "numeric",
+  "description": "ATR7 в % от цены"
+ },
+ {
+  "name": "atr_7_ratio",
+  "group": "volatility",
+  "kind": "numeric",
+  "description": "ATR7 к среднему ATR7 за 100 свечей"
+ },
+ {
+  "name": "atr7_rising",
+  "group": "volatility",
+  "kind": "event",
+  "description": "ATR7 растёт"
+ },
+ {
+  "name": "atr7_expanding",
+  "group": "volatility",
+  "kind": "event",
+  "description": "ATR7 растёт и выше среднего"
+ },
+ {
+  "name": "atr7_contracting",
+  "group": "volatility",
+  "kind": "event",
+  "description": "ATR7 падает и ниже среднего"
+ },
+ {
+  "name": "atr7_ratio_hi",
+  "group": "volatility",
+  "kind": "event",
+  "description": "ATR7 >= 130% среднего"
+ },
+ {
+  "name": "atr7_ratio_lo",
+  "group": "volatility",
+  "kind": "event",
+  "description": "ATR7 <= 80% среднего"
+ },
+ {
+  "name": "range_exp_7",
+  "group": "volatility",
+  "kind": "event",
+  "description": "диапазон свечи в 1.5 раза больше среднего за 20 свечей (ATR7)"
+ },
+ {
+  "name": "atr_14",
+  "group": "volatility",
+  "kind": "numeric",
+  "description": "ATR14"
+ },
+ {
+  "name": "atr_14_pct",
+  "group": "volatility",
+  "kind": "numeric",
+  "description": "ATR14 в % от цены"
+ },
+ {
+  "name": "atr_14_ratio",
+  "group": "volatility",
+  "kind": "numeric",
+  "description": "ATR14 к среднему ATR14 за 100 свечей"
+ },
+ {
+  "name": "atr14_rising",
+  "group": "volatility",
+  "kind": "event",
+  "description": "ATR14 растёт"
+ },
+ {
+  "name": "atr14_expanding",
+  "group": "volatility",
+  "kind": "event",
+  "description": "ATR14 растёт и выше среднего"
+ },
+ {
+  "name": "atr14_contracting",
+  "group": "volatility",
+  "kind": "event",
+  "description": "ATR14 падает и ниже среднего"
+ },
+ {
+  "name": "atr14_ratio_hi",
+  "group": "volatility",
+  "kind": "event",
+  "description": "ATR14 >= 130% среднего"
+ },
+ {
+  "name": "atr14_ratio_lo",
+  "group": "volatility",
+  "kind": "event",
+  "description": "ATR14 <= 80% среднего"
+ },
+ {
+  "name": "range_exp_14",
+  "group": "volatility",
+  "kind": "event",
+  "description": "диапазон свечи в 1.5 раза больше среднего за 20 свечей (ATR14)"
+ },
+ {
+  "name": "atr_21",
+  "group": "volatility",
+  "kind": "numeric",
+  "description": "ATR21"
+ },
+ {
+  "name": "atr_21_pct",
+  "group": "volatility",
+  "kind": "numeric",
+  "description": "ATR21 в % от цены"
+ },
+ {
+  "name": "atr_21_ratio",
+  "group": "volatility",
+  "kind": "numeric",
+  "description": "ATR21 к среднему ATR21 за 100 свечей"
+ },
+ {
+  "name": "atr21_rising",
+  "group": "volatility",
+  "kind": "event",
+  "description": "ATR21 растёт"
+ },
+ {
+  "name": "atr21_expanding",
+  "group": "volatility",
+  "kind": "event",
+  "description": "ATR21 растёт и выше среднего"
+ },
+ {
+  "name": "atr21_contracting",
+  "group": "volatility",
+  "kind": "event",
+  "description": "ATR21 падает и ниже среднего"
+ },
+ {
+  "name": "atr21_ratio_hi",
+  "group": "volatility",
+  "kind": "event",
+  "description": "ATR21 >= 130% среднего"
+ },
+ {
+  "name": "atr21_ratio_lo",
+  "group": "volatility",
+  "kind": "event",
+  "description": "ATR21 <= 80% среднего"
+ },
+ {
+  "name": "range_exp_21",
+  "group": "volatility",
+  "kind": "event",
+  "description": "диапазон свечи в 1.5 раза больше среднего за 20 свечей (ATR21)"
+ },
+ {
+  "name": "atr_ratio_14",
+  "group": "volatility",
+  "kind": "numeric",
+  "description": "ATR14 к среднему (дубль для сопоставления)"
+ },
+ {
+  "name": "bb10_close_above_upper",
+  "group": "bollinger",
+  "kind": "event",
+  "description": "закрытие выше верхней полосы BB10/2_0"
+ },
+ {
+  "name": "bb10_back_inside",
+  "group": "bollinger",
+  "kind": "event",
+  "description": "возврат цены внутрь диапазона BB10"
+ },
+ {
+  "name": "bb10_squeeze",
+  "group": "bollinger",
+  "kind": "event",
+  "description": "сжатие полос BB10 (ширина <= 20-перцентиль за 100)"
+ },
+ {
+  "name": "bb10_squeeze_break",
+  "group": "bollinger",
+  "kind": "event",
+  "description": "пробой верхней полосы BB10 после сжатия за последние 10 свечей"
+ },
+ {
+  "name": "bb10_expand",
+  "group": "bollinger",
+  "kind": "event",
+  "description": "расширение полос BB10"
+ },
+ {
+  "name": "bb10_width_lo",
+  "group": "bollinger",
+  "kind": "event",
+  "description": "ширина BB10 ниже 80% средней"
+ },
+ {
+  "name": "bb20_close_above_upper",
+  "group": "bollinger",
+  "kind": "event",
+  "description": "закрытие выше верхней полосы BB20/2_0"
+ },
+ {
+  "name": "bb20_back_inside",
+  "group": "bollinger",
+  "kind": "event",
+  "description": "возврат цены внутрь диапазона BB20"
+ },
+ {
+  "name": "bb20_squeeze",
+  "group": "bollinger",
+  "kind": "event",
+  "description": "сжатие полос BB20 (ширина <= 20-перцентиль за 100)"
+ },
+ {
+  "name": "bb20_squeeze_break",
+  "group": "bollinger",
+  "kind": "event",
+  "description": "пробой верхней полосы BB20 после сжатия за последние 10 свечей"
+ },
+ {
+  "name": "bb20_expand",
+  "group": "bollinger",
+  "kind": "event",
+  "description": "расширение полос BB20"
+ },
+ {
+  "name": "bb20_width_lo",
+  "group": "bollinger",
+  "kind": "event",
+  "description": "ширина BB20 ниже 80% средней"
+ },
+ {
+  "name": "bb_width_20",
+  "group": "bollinger",
+  "kind": "numeric",
+  "description": "ширина BB20 в % от средней"
+ },
+ {
+  "name": "bb30_close_above_upper",
+  "group": "bollinger",
+  "kind": "event",
+  "description": "закрытие выше верхней полосы BB30/2_0"
+ },
+ {
+  "name": "bb30_back_inside",
+  "group": "bollinger",
+  "kind": "event",
+  "description": "возврат цены внутрь диапазона BB30"
+ },
+ {
+  "name": "bb30_squeeze",
+  "group": "bollinger",
+  "kind": "event",
+  "description": "сжатие полос BB30 (ширина <= 20-перцентиль за 100)"
+ },
+ {
+  "name": "bb30_squeeze_break",
+  "group": "bollinger",
+  "kind": "event",
+  "description": "пробой верхней полосы BB30 после сжатия за последние 10 свечей"
+ },
+ {
+  "name": "bb30_expand",
+  "group": "bollinger",
+  "kind": "event",
+  "description": "расширение полос BB30"
+ },
+ {
+  "name": "bb30_width_lo",
+  "group": "bollinger",
+  "kind": "event",
+  "description": "ширина BB30 ниже 80% средней"
+ },
+ {
+  "name": "bo_high_5",
+  "group": "structure",
+  "kind": "event",
+  "description": "пробой максимума предыдущих 5 свечей по закрытию"
+ },
+ {
+  "name": "bo_high_10",
+  "group": "structure",
+  "kind": "event",
+  "description": "пробой максимума предыдущих 10 свечей по закрытию"
+ },
+ {
+  "name": "bo_high_20",
+  "group": "structure",
+  "kind": "event",
+  "description": "пробой максимума предыдущих 20 свечей по закрытию"
+ },
+ {
+  "name": "bo_high_30",
+  "group": "structure",
+  "kind": "event",
+  "description": "пробой максимума предыдущих 30 свечей по закрытию"
+ },
+ {
+  "name": "bo_close_10",
+  "group": "structure",
+  "kind": "event",
+  "description": "пробой максимума закрытий за 10 свечей"
+ },
+ {
+  "name": "higher_highs_2",
+  "group": "structure",
+  "kind": "event",
+  "description": "повышающиеся максимумы (2 свечи подряд)"
+ },
+ {
+  "name": "higher_lows_2",
+  "group": "structure",
+  "kind": "event",
+  "description": "повышающиеся минимумы (2 свечи подряд)"
+ },
+ {
+  "name": "up_series_3",
+  "group": "structure",
+  "kind": "event",
+  "description": "серия из 3 растущих свечей"
+ },
+ {
+  "name": "up_series_5",
+  "group": "structure",
+  "kind": "event",
+  "description": "серия из 5 растущих свечей"
+ },
+ {
+  "name": "body_atr",
+  "group": "structure",
+  "kind": "numeric",
+  "description": "размер тела свечи относительно ATR14"
+ },
+ {
+  "name": "impulse_15",
+  "group": "structure",
+  "kind": "event",
+  "description": "импульсная растущая свеча (тело >= 1.5 ATR14)"
+ },
+ {
+  "name": "impulse_20",
+  "group": "structure",
+  "kind": "event",
+  "description": "сильная импульсная свеча (тело >= 2 ATR14)"
+ },
+ {
+  "name": "pullback_ema20_trend",
+  "group": "structure",
+  "kind": "event",
+  "description": "откат к EMA20 в восходящем тренде (EMA20 > EMA50) с закрытием выше"
+ },
+ {
+  "name": "gap_up",
+  "group": "structure",
+  "kind": "event",
+  "description": "гэп вверх (открытие выше максимума прошлой свечи)"
+ },
+ {
+  "name": "gap_dn",
+  "group": "structure",
+  "kind": "event",
+  "description": "гэп вниз"
+ },
+ {
+  "name": "close_pos",
+  "group": "structure",
+  "kind": "numeric",
+  "description": "положение закрытия внутри диапазона свечи (0..1)"
+ },
+ {
+  "name": "close_pos_hi",
+  "group": "structure",
+  "kind": "event",
+  "description": "закрытие в верхних 20% диапазона свечи"
+ },
+ {
+  "name": "close_pos_lo",
+  "group": "structure",
+  "kind": "event",
+  "description": "закрытие в нижних 20% диапазона свечи"
+ }
+]

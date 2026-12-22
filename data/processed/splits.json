@@ -1,0 +1,8 @@
+{
+ "train_end": "2026-03-06",
+ "val_end": "2026-07-29",
+ "n_days": 507,
+ "n_train_days": 304,
+ "n_val_days": 101,
+ "n_test_days": 102
+}
